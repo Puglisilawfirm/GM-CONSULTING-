@@ -119,7 +119,7 @@ export default async function RassegnaPage() {
           {digest ? (
             <>
               <div className="flex flex-wrap items-baseline justify-between gap-4 border-b border-border pb-6">
-                <p className="font-mono text-mono-label uppercase text-ink-scale-400">
+                <p className="font-mono text-mono-label uppercase text-steel">
                   {digest.slot === "morning"
                     ? "Edizione delle 08:00"
                     : "Edizione delle 20:00"}{" "}

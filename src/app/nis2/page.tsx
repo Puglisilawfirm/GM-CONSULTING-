@@ -241,7 +241,7 @@ export default function Nis2PerimetroPage() {
           <div className="grid gap-6 md:grid-cols-3">
             {passi.map((passo) => (
               <div key={passo.numero} className="rounded-md border border-border bg-surface p-6 hover:border-gold-500 transition-colors">
-                <span className="font-mono text-mono-label text-gold-600">{passo.numero}</span>
+                <span className="font-mono text-mono-label text-gold-800">{passo.numero}</span>
                 <h3 className="font-display font-semibold text-h3 text-navy-950 mt-3 mb-3">{passo.titolo}</h3>
                 <p className="text-body text-ink-scale-700">{passo.testo}</p>
               </div>
@@ -346,7 +346,7 @@ export default function Nis2PerimetroPage() {
                   "Il collegamento per il tramite di enti pubblici (art. 3, par. 4 dell'allegato) non si applica ai fini NIS (D.Lgs. 138/2024, art. 3, c. 3).",
                 ].map((voce) => (
                   <li key={voce} className="flex gap-3 text-body text-ink-scale-700">
-                    <Check className="mt-1 h-4 w-4 shrink-0 text-gold-600" aria-hidden />
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-gold-800" aria-hidden />
                     <span>{voce}</span>
                   </li>
                 ))}
@@ -366,7 +366,7 @@ export default function Nis2PerimetroPage() {
                   "gli fornisce servizi TIC o di sicurezza, anche gestiti, anche in forma residuale.",
                 ].map((voce) => (
                   <li key={voce} className="flex gap-3 text-body text-ink-scale-700">
-                    <Check className="mt-1 h-4 w-4 shrink-0 text-gold-600" aria-hidden />
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-gold-800" aria-hidden />
                     <span>{voce}</span>
                   </li>
                 ))}
@@ -387,11 +387,11 @@ export default function Nis2PerimetroPage() {
       <section className="bg-paper-50 py-16 md:py-24 border-t border-gold-500/30" aria-labelledby="tandem-studio">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7">
-            <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-600">
+            <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
               CONSULENZA E DIRITTO
             </p>
             <h2 id="tandem-studio" className="mt-4 font-display font-bold text-display-md text-navy-950">
-              Consulenza e diritto, <span className="italic text-gold-600">in tandem</span>.
+              Consulenza e diritto, <span className="italic text-gold-800">in tandem</span>.
             </h2>
             <p className="mt-6 text-body-lg text-ink-scale-700 max-w-2xl">
               La qualificazione NIS2 è una valutazione giuridica prima che tecnica: la lettura
@@ -408,7 +408,7 @@ export default function Nis2PerimetroPage() {
             </p>
           </div>
           <aside className="lg:col-span-5 rounded-md border border-border bg-surface p-8 hover:border-gold-500 transition-colors">
-            <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-600">
+            <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
               IN CONVENZIONE
             </p>
             <p className="mt-4 font-display font-semibold text-h3 text-navy-950">
@@ -523,7 +523,7 @@ export default function Nis2PerimetroPage() {
                   <tr key={riga.titolo} className="border-t border-border align-top">
                     <td className="px-4 py-3 font-semibold text-navy-950">
                       {riga.href ? (
-                        <a href={riga.href} className="text-gold-700 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
+                        <a href={riga.href} className="text-gold-800 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
                           {riga.titolo}
                         </a>
                       ) : (
@@ -565,19 +565,19 @@ export default function Nis2PerimetroPage() {
           <h2 className="font-display font-semibold text-h3 text-navy-950 mb-4">Fonti</h2>
           <ul className="space-y-2 text-sm text-ink-scale-500">
             <li>
-              <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-04;138" className="text-gold-700 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
+              <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-04;138" className="text-gold-800 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
                 D.Lgs. 4 settembre 2024, n. 138
               </a>
               , art. 3 (ambito di applicazione) e art. 6 (soggetti essenziali e importanti).
             </li>
             <li>
-              <a href="https://www.normattiva.it/eli/id/2025/02/10/25G00017/ORIGINAL" className="text-gold-700 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
+              <a href="https://www.normattiva.it/eli/id/2025/02/10/25G00017/ORIGINAL" className="text-gold-800 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
                 DPCM 9 dicembre 2024, n. 221
               </a>
               , criteri per l&apos;applicazione della clausola di salvaguardia.
             </li>
             <li>
-              <a href="https://www.acn.gov.it/portale/faq/nis/ambito" className="text-gold-700 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
+              <a href="https://www.acn.gov.it/portale/faq/nis/ambito" className="text-gold-800 underline underline-offset-4" rel="noopener noreferrer" target="_blank">
                 ACN, FAQ sull&apos;ambito di applicazione
               </a>
               (AMB.GE e AMB.DI), e determinazioni del Direttore Generale sulla piattaforma NIS.

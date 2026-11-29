@@ -101,9 +101,9 @@ const stats = [
     caption: "Da GDPR e NIS2 a ISO 27001, sino al D.Lgs. 231/2001 e a ISO 22301.",
   },
   {
-    value: "3",
+    value: "4",
     label: "PRODOTTI VERTICALI",
-    caption: "Compliance Suite e Protocollo 23 disponibili; Healthcare Continuity Toolkit work in progress.",
+    caption: "Pragma DIS Automotive, Compliance Suite e Protocollo 23 disponibili; Healthcare Continuity Toolkit work in progress.",
   },
 ]
 
@@ -456,7 +456,7 @@ export default function HomePage() {
                 INSIGHTS
               </p>
               <h2 className="mt-4 font-display font-bold text-display-md text-navy-950">
-                Analisi e prese di posizione.
+                Analisi e approfondimenti.
               </h2>
             </div>
             <a

@@ -4,11 +4,12 @@ import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { Hero } from "@/components/ui/Hero"
 import { solutionLandings } from "@/lib/landings/solutions"
+import { pragmaDisAutomotive } from "@/lib/pragma-product"
 
 export const metadata: Metadata = withPageSocial({
-  title: "Soluzioni: quattro linee di intervento",
+  title: "Soluzioni e prodotti per l'impresa",
   description:
-    "Le quattro linee di intervento di GM Consulting: finanza agevolata per gli investimenti, pianificazione strategica, business intelligence e adempimenti NIS2.",
+    "Compliance Suite, Pragma DIS Automotive e consulenza su investimenti, pianificazione strategica, business intelligence e cybersecurity NIS2.",
   alternates: { canonical: "https://www.gmconsulting.one/soluzioni" },
 })
 
@@ -18,8 +19,8 @@ export default function SoluzioniPage() {
       <Hero
         variant="compact"
         eyebrow="Soluzioni"
-        title="Quattro linee di intervento, un unico impianto"
-        lead="Ogni linea risponde a una domanda che l'impresa si pone in un momento preciso: come finanziare un investimento, come pianificare e dimostrare di averlo fatto, come misurare ciò che accade, come reggere un incidente informatico e i suoi obblighi."
+        title="Soluzioni e prodotti per l'impresa"
+        lead="Programmi di compliance, supporto alle decisioni per il settore automotive e quattro linee di consulenza su investimenti, pianificazione, dati e cybersecurity."
       />
 
       <section className="bg-paper py-16 lg:py-24">
@@ -42,6 +43,15 @@ export default function SoluzioniPage() {
               </Link>
             </div>
           </div>
+          <article className="mb-10 rounded-lg border border-mist bg-white p-8">
+            <p className="text-eyebrow uppercase tracking-[0.12em] text-brand mb-3">Decision Intelligence · Automotive</p>
+            <h2 className="text-h3 text-ink mb-3">{pragmaDisAutomotive.name}</h2>
+            <p className="text-body text-steel mb-6">{pragmaDisAutomotive.description}</p>
+            <a href={pragmaDisAutomotive.href} className="inline-flex items-center gap-2 text-body text-brand underline underline-offset-2">
+              Visita il sito Pragma DIS Automotive
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </a>
+          </article>
           <div className="grid gap-8 lg:grid-cols-2">
             {solutionLandings.map((landing) => (
               <article key={landing.slug} className="rounded-lg border border-mist bg-white p-8">

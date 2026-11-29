@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import React, { useState } from "react"
+import { pragmaDisAutomotive } from "@/lib/pragma-product"
 
 interface Prodotto {
   slug: string
@@ -16,6 +17,17 @@ interface Prodotto {
 }
 
 const PRODOTTI: Prodotto[] = [
+  {
+    slug: "pragma-dis-automotive",
+    nome: pragmaDisAutomotive.name,
+    claim: null,
+    subclaim: null,
+    tagline: pragmaDisAutomotive.tagline,
+    eyebrow: null,
+    statoLabel: "Disponibile",
+    statoTone: "attivo",
+    href: pragmaDisAutomotive.href,
+  },
   {
     slug: "nis2-perimetro",
     nome: "Calcolatore NIS2",
@@ -106,6 +118,7 @@ function LayersIcon() {
 }
 
 const glyphs: Record<string, () => React.JSX.Element> = {
+  "pragma-dis-automotive": RadarIcon,
   "nis2-perimetro": RadarIcon,
   "compliance-suite": LayersIcon,
   "protocollo-23": ShieldIcon,

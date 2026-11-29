@@ -123,6 +123,7 @@ function ProdottoCard({ item, duplicate = false }: { item: Prodotto; duplicate?:
   return (
     <Link
       href={item.href}
+      prefetch={false}
       className={`flex w-[calc(100vw-2rem)] shrink-0 items-center gap-3 px-4 md:w-auto md:gap-5 md:px-8 group ${cardMinWidth(item)}`}
       tabIndex={duplicate ? -1 : undefined}
     >

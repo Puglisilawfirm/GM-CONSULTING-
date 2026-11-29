@@ -127,6 +127,9 @@ function articleJsonLd(frontmatter: Frontmatter, slug: string) {
  * quindi l'articolo era illeggibile e per i motori una pagina sottile.
  */
 const articleComponents = {
+  pre: (props: React.ComponentProps<"pre">) => (
+    <pre className="mb-6 max-w-full overflow-x-auto rounded bg-navy-950 p-4 text-sm text-paper-50" {...props} />
+  ),
   h2: (props: React.ComponentProps<"h2">) => (
     <h2 className="font-display text-h3 text-ink mt-12 mb-4" {...props} />
   ),
@@ -230,7 +233,7 @@ export default function InsightArticlePage({
             </span>
           </div>
 
-          <article>
+          <article className="[overflow-wrap:anywhere]">
             <MDXRemote source={content} components={articleComponents} />
           </article>
 

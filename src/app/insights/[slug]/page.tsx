@@ -165,7 +165,7 @@ const articleComponents = {
         height={614}
         className="h-auto w-full rounded-lg"
       />
-      <span className="text-caption text-fog mt-2 block">{alt}</span>
+      <span className="text-caption text-steel mt-2 block">{alt}</span>
     </span>
   ),
   blockquote: (props: React.ComponentProps<"blockquote">) => (
@@ -225,7 +225,7 @@ export default function InsightArticlePage({
       <section className="bg-paper py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-6 lg:px-12">
           <div className="flex items-center gap-4 mb-10">
-            <span className="text-caption text-fog">
+            <span className="text-caption text-steel">
               {frontmatter.datePublished}
             </span>
             <span className="inline-block text-caption text-brand bg-brand-soft px-2.5 py-1 rounded">

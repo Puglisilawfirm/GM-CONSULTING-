@@ -93,7 +93,7 @@ export function NewsBoard({ digest }: { digest: NewsDigest }) {
                 {item.publishedAt && (
                   <time
                     dateTime={item.publishedAt}
-                    className="font-mono text-mono-label text-fog"
+                    className="font-mono text-mono-label text-steel"
                   >
                     {formatMoment(item.publishedAt)}
                   </time>
@@ -114,7 +114,7 @@ export function NewsBoard({ digest }: { digest: NewsDigest }) {
                   {cardSummary(item.summary)}
                 </p>
               )}
-              <p className="mt-auto flex items-center gap-1.5 pt-4 font-mono text-mono-label uppercase text-ink-scale-400">
+              <p className="mt-auto flex items-center gap-1.5 pt-4 font-mono text-mono-label uppercase text-steel">
                 <ExternalLink size={12} strokeWidth={1.5} aria-hidden="true" />
                 <span className="truncate">{item.sourceName}</span>
               </p>

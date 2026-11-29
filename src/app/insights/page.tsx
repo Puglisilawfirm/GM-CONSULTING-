@@ -30,7 +30,7 @@ export default function InsightsPage() {
                 href={`/insights/${article.slug}`}
                 className="group block border border-mist rounded-lg p-6 bg-white hover:shadow-md transition-shadow"
               >
-                <p className="text-caption text-fog mb-3">{article.date}</p>
+                <p className="text-caption text-steel mb-3">{article.date}</p>
                 <h2 className="text-h4 text-ink mb-2 group-hover:text-brand transition-colors">
                   {article.title}
                 </h2>

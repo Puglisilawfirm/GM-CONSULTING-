@@ -28,7 +28,7 @@ export function Nis2Gantt() {
         <div className="grid gap-2" style={{ gridTemplateColumns: "18rem 1fr" }}>
           <div />
           <div
-            className="grid text-caption text-fog"
+            className="grid text-caption text-steel"
             style={{ gridTemplateColumns: `repeat(${nis2TimelineYears.length}, 1fr)` }}
           >
             {nis2TimelineYears.map((anno) => (
@@ -40,7 +40,7 @@ export function Nis2Gantt() {
 
           <div />
           <div
-            className="grid text-[0.65rem] text-fog"
+            className="grid text-[0.65rem] text-steel"
             style={{ gridTemplateColumns: `repeat(${nis2TimelineMonths}, 1fr)` }}
           >
             {Array.from({ length: nis2TimelineMonths }, (_, indice) => (

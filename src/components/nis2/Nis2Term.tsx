@@ -84,7 +84,7 @@ export function Nis2Term({
           <button
             type="button"
             onClick={() => setOpen(false)}
-            className="absolute right-3 top-3 text-caption text-fog hover:text-ink"
+            className="absolute right-3 top-3 text-caption text-steel hover:text-ink"
             aria-label="Chiudi la scheda"
           >
             ✕

@@ -328,7 +328,7 @@ export default function ComplianceSuitePage() {
                 key={f.title}
                 className={`rounded-lg bg-white p-8 border-t-4 ${i === fasi.length - 1 ? "border-[#EA9A25]" : "border-[#011333]"}`}
               >
-                <p className="text-3xl font-bold text-[#EA9A25]">{String(i + 1).padStart(2, "0")}</p>
+                <p className="text-3xl font-bold text-gold-800">{String(i + 1).padStart(2, "0")}</p>
                 <h3 className="text-h3 text-ink mt-2 mb-3">{f.title}</h3>
                 <p className="text-body text-graphite">{f.text}</p>
               </li>

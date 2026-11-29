@@ -117,14 +117,14 @@ export default function AziendaPage() {
           </h2>
           <dl className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {numeri.map((n) => (
-              <div key={n.etichetta} className="border-l border-gold-500/40 pl-6">
-                <dd className="font-display font-bold text-display-md text-gold-400 leading-none">
-                  {n.valore}
-                </dd>
-                <dt className="mt-3 font-mono text-mono-label uppercase tracking-[0.18em] text-paper-100">
+              <div key={n.etichetta} className="flex flex-col border-l border-gold-500/40 pl-6">
+                <dt className="order-2 mt-3 font-mono text-mono-label uppercase tracking-[0.18em] text-paper-100">
                   {n.etichetta}
                 </dt>
-                <p className="mt-2 text-sm text-paper-200">{n.dettaglio}</p>
+                <dd className="order-1 font-display font-bold text-display-md text-gold-400 leading-none">
+                  {n.valore}
+                </dd>
+                <dd className="order-3 mt-2 text-sm text-paper-200">{n.dettaglio}</dd>
               </div>
             ))}
           </dl>
@@ -172,7 +172,7 @@ export default function AziendaPage() {
           <ol className="mt-16 grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
             {valori.map((v, i) => (
               <li key={v.titolo} className="bg-white p-8 lg:p-10">
-                <span className="font-mono text-mono-label text-gold-600">
+                <span className="font-mono text-mono-label text-gold-800">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-4 font-display text-xl font-semibold text-ink">

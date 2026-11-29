@@ -1,6 +1,7 @@
 import Image from "next/image"
 import { Mail } from "lucide-react"
 import { NewsletterSignup } from "@/components/newsletter/NewsletterSignup"
+import { pragmaDisAutomotive } from "@/lib/pragma-product"
 
 const navigazione = [
   { href: "/azienda", label: "Azienda" },
@@ -27,6 +28,7 @@ const complianceLinks = [
 ]
 
 const soluzioniLinks = [
+  { href: pragmaDisAutomotive.href, label: pragmaDisAutomotive.name },
   { href: "/compliance-suite", label: "Compliance Suite" },
   { href: "/protocollo-23", label: "Protocollo 23" },
   { href: "/soluzioni/finanziamenti-pubblici-investimenti", label: "Finanziamenti per investimenti" },

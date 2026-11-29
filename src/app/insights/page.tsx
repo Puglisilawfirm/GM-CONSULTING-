@@ -5,7 +5,7 @@ import { Hero } from "@/components/ui/Hero"
 import { insights } from "@/lib/insights"
 
 export const metadata: Metadata = withPageSocial({
-  title: "Insights — Analisi e position paper",
+  title: "Insights — Analisi e approfondimenti",
   description:
     "Note metodologiche e analisi normative su compliance, governance e automazione dei processi.",
   alternates: { canonical: "https://www.gmconsulting.one/insights" },
@@ -17,7 +17,7 @@ export default function InsightsPage() {
       <Hero
         variant="compact"
         eyebrow="Insights"
-        title="Analisi e position paper su compliance, governance, automazione"
+        title="Analisi e approfondimenti su compliance, governance, automazione"
         lead="Pubblichiamo periodicamente note metodologiche e analisi normative sui temi al centro della nostra pratica professionale."
       />
 
@@ -31,9 +31,9 @@ export default function InsightsPage() {
                 className="group block border border-mist rounded-lg p-6 bg-white hover:shadow-md transition-shadow"
               >
                 <p className="text-caption text-fog mb-3">{article.date}</p>
-                <h3 className="text-h4 text-ink mb-2 group-hover:text-brand transition-colors">
+                <h2 className="text-h4 text-ink mb-2 group-hover:text-brand transition-colors">
                   {article.title}
-                </h3>
+                </h2>
                 <p className="text-body-lg text-steel mb-4">
                   {article.subtitle}
                 </p>

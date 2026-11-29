@@ -49,7 +49,9 @@ async function main() {
   }
   const runtimeBytes = initialBytes(entry)
   assert.ok(runtimeBytes < 20_000, `Homepage runtime grew to ${runtimeBytes} bytes`)
-  assert.ok(!Object.keys(result.metafile!.inputs).some((name) => /react-dom|react-hook-form/.test(name)), "Homepage controller must not bundle React or the form framework")
+  // pnpm stores peer dependency names in directory suffixes; inspect the actual
+  // package segment rather than mistaking that metadata for a bundled module.
+  assert.ok(!Object.keys(result.metafile!.inputs).some((name) => /(?:^|\/)node_modules\/(?:react|react-dom|react-hook-form)(?:\/|$)/.test(name.replaceAll("\\", "/"))), "Homepage controller must not bundle React or the form framework")
 
   const original = fs.readFileSync(path.join(root, ".next", "server", "app", "index.html"), "utf8")
   const dom = new JSDOM(original)

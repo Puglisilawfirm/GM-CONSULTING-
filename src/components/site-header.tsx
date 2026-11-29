@@ -20,7 +20,7 @@ export function SiteHeader({ initialDrawerOpen = false }: { initialDrawerOpen?: 
 
   return (
     <header className="sticky top-0 z-50 bg-paper-50 md:bg-paper-50/95 md:backdrop-blur-md border-b border-border">
-      <div className="max-w-7xl mx-auto h-[72px] md:h-[88px] px-6 md:px-10 lg:px-14 flex items-center gap-2 md:gap-6">
+      <div className="max-w-[1600px] mx-auto h-[72px] md:h-[88px] px-6 md:px-10 lg:px-14 flex items-center gap-2 md:gap-6">
         {/* Logo lockup */}
         <Link href="/" className="flex min-w-0 items-center gap-2 md:gap-3 group xl:shrink-0">
           <Image
@@ -36,8 +36,8 @@ export function SiteHeader({ initialDrawerOpen = false }: { initialDrawerOpen?: 
               GM Consulting
             </span>
             <span className="font-sans font-medium text-[9.5px] md:text-[10.5px] uppercase tracking-[0.16em] text-gold-800 mt-1">
-              <span className="xl:hidden">S.r.l. · Strategic Planning</span>
-              <span className="hidden xl:inline">S.r.l. · Strategic Planning &amp; Business Transformation</span>
+              <span className="2xl:hidden">S.r.l. · Strategic Planning</span>
+              <span className="hidden 2xl:inline">S.r.l. · Strategic Planning &amp; Business Transformation</span>
             </span>
           </div>
         </Link>

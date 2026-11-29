@@ -22,7 +22,7 @@ export function Hero({ variant, eyebrow, title, lead, children }: HeroProps) {
         </p>
         <h1
           className={cn(
-            "text-ink",
+            "text-ink [overflow-wrap:anywhere]",
             variant === "full" ? "text-display" : "text-h1"
           )}
         >

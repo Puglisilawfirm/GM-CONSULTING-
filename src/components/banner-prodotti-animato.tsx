@@ -170,7 +170,7 @@ export function BannerProdottiAnimato() {
     <section
       aria-label="Prodotti verticali di GM Consulting"
       tabIndex={0}
-      className="product-banner relative h-32 md:h-28 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 border-y border-gold-700/40 overflow-x-auto md:overflow-hidden focus-within:overflow-x-auto group"
+      className="product-banner relative min-h-32 py-3 md:min-h-0 md:h-28 md:py-0 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 border-y border-gold-700/40 overflow-x-auto md:overflow-hidden focus-within:overflow-x-auto group"
     >
       <button
         type="button"

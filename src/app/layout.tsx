@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { Playfair_Display, Inter, JetBrains_Mono } from "next/font/google"
+import localFont from "next/font/local"
 import "./globals.css"
 import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
@@ -9,24 +9,29 @@ import { SiteAnalytics } from "@/components/SiteAnalytics"
 import { VercelWebAnalytics } from "@/components/VercelWebAnalytics"
 import { getCookieConsentBootstrapScript } from "@/lib/cookie-consent"
 
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "900"],
-  style: ["normal", "italic"],
+const playfair = localFont({
+  src: [
+    { path: "./fonts/playfair-latin.woff2", weight: "400 900", style: "normal" },
+    { path: "./fonts/playfair-italic-latin.woff2", weight: "400 900", style: "italic" },
+  ],
+  fallback: ["GM Playfair Fallback", "Times New Roman", "serif"],
+  adjustFontFallback: false,
   variable: "--font-playfair",
   display: "swap",
 })
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+const inter = localFont({
+  src: [{ path: "./fonts/inter-latin.woff2", weight: "300 700", style: "normal" }],
+  fallback: ["GM Inter Fallback", "Arial", "sans-serif"],
+  adjustFontFallback: false,
   variable: "--font-inter",
   display: "swap",
 })
 
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const jetbrains = localFont({
+  src: [{ path: "./fonts/jetbrains-mono-latin.woff2", weight: "400 500", style: "normal" }],
+  fallback: ["GM Mono Fallback", "monospace"],
+  adjustFontFallback: false,
   variable: "--font-jetbrains",
   display: "swap",
 })

@@ -51,9 +51,9 @@ function Toggle({
 /*  CookieBanner                                                       */
 /* ------------------------------------------------------------------ */
 
-export function CookieBanner() {
+export function CookieBanner({ initialPreferences = false }: { initialPreferences?: boolean } = {}) {
   const [showBanner, setShowBanner] = useState(true)
-  const [showPreferences, setShowPreferences] = useState(false)
+  const [showPreferences, setShowPreferences] = useState(initialPreferences)
   const [analyticsToggle, setAnalyticsToggle] = useState(false)
 
   const dialogRef = useRef<HTMLDivElement>(null)
@@ -200,6 +200,7 @@ export function CookieBanner() {
               <button
                 type="button"
                 onClick={acceptAll}
+                data-consent-action="accept"
                 className="bg-brand text-white px-6 py-3 rounded-md font-medium text-sm hover:bg-brand-dark transition-colors"
               >
                 Accetta tutti
@@ -207,6 +208,7 @@ export function CookieBanner() {
               <button
                 type="button"
                 onClick={rejectAll}
+                data-consent-action="reject"
                 className="bg-graphite text-white px-6 py-3 rounded-md font-medium text-sm hover:opacity-90 transition-colors"
               >
                 Rifiuta tutti
@@ -214,6 +216,7 @@ export function CookieBanner() {
               <button
                 type="button"
                 onClick={openPreferences}
+                data-consent-action="preferences"
                 className="text-brand underline text-sm font-medium hover:text-brand-dark transition-colors"
               >
                 Personalizza
@@ -226,6 +229,7 @@ export function CookieBanner() {
       {/* ---- Preferences dialog ---- */}
       {showPreferences && (
         <div
+          data-static-cookie-overlay
           className="fixed inset-0 z-[60] flex items-center justify-center bg-black/50"
           onClick={(e) => {
             if (e.target === e.currentTarget) setShowPreferences(false)
@@ -290,6 +294,7 @@ export function CookieBanner() {
               <button
                 type="button"
                 onClick={savePreferences}
+                data-consent-action="save"
                 className="bg-brand text-white px-6 py-3 rounded-md font-medium text-sm hover:bg-brand-dark transition-colors"
               >
                 Salva preferenze
@@ -297,6 +302,7 @@ export function CookieBanner() {
               <button
                 type="button"
                 onClick={acceptAll}
+                data-consent-action="accept"
                 className="bg-graphite text-white px-6 py-3 rounded-md font-medium text-sm hover:opacity-90 transition-colors"
               >
                 Accetta tutti

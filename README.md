@@ -72,6 +72,16 @@ pnpm format     # Formattazione (richiede prettier)
 
 Dominio di produzione: `www.gmconsulting.one`
 
+### Homepage statica
+
+`pnpm build` genera prima il sito Next.js, poi ricava `public/gm-home.html` dal rendering completo della homepage. Testi, grafica, canonical e dati strutturati restano quelli dei componenti sorgente. Gli stili sono incorporati e lo script iniziale gestisce soltanto cookie, menu, pausa prodotti e newsletter; la validazione e gli analytics restano caricati quando necessari. Il generatore impone un limite di 20 kB al JavaScript iniziale e impedisce di includervi React o la libreria dei moduli.
+
+Le richieste HTML iniziali a `/` ricevono questa pagina; le richieste RSC e tutte le altre pagine continuano a usare Next.js. `pnpm dev` mantiene il normale rendering di sviluppo. I file in `public/gm-home*` sono generati e non vanno modificati a mano. Le preferenze e il menu sono renderizzati dagli stessi componenti usati nell'applicazione; i comportamenti del piccolo script sono verificati dai test DOM.
+
+Nella sola homepage statica i font locali precaricati usano `font-display: optional`: se una prima visita lenta non li rende disponibili in tempo, il browser mantiene il fallback con metriche adattate invece di spostare il contenuto con una sostituzione tardiva. Le altre pagine conservano `swap`.
+
+Il generatore usa soltanto le tre variabili `NEXT_PUBLIC_*` già previste per la misurazione interna. Non include variabili riservate. Gli analytics richiedono sempre il consenso analitico; una revoca blocca i nuovi eventi.
+
 ## Struttura del progetto
 
 ```

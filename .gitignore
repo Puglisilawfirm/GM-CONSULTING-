@@ -34,3 +34,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Homepage generated from the production render
+/public/gm-home.html
+/public/gm-home/

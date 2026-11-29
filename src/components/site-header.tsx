@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import React, { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
 import { ArrowRight, Menu, X } from "lucide-react"
@@ -15,23 +15,23 @@ const NAV_ITEMS = [
   { href: "/rassegna", label: "Cosa Accade" },
 ]
 
-export function SiteHeader() {
-  const [drawerOpen, setDrawerOpen] = useState(false)
+export function SiteHeader({ initialDrawerOpen = false }: { initialDrawerOpen?: boolean } = {}) {
+  const [drawerOpen, setDrawerOpen] = useState(initialDrawerOpen)
 
   return (
     <header className="sticky top-0 z-50 bg-paper-50/95 backdrop-blur-md border-b border-border">
-      <div className="max-w-7xl mx-auto h-[72px] md:h-[88px] px-6 md:px-10 lg:px-14 flex items-center gap-6">
+      <div className="max-w-7xl mx-auto h-[72px] md:h-[88px] px-6 md:px-10 lg:px-14 flex items-center gap-2 md:gap-6">
         {/* Logo lockup */}
-        <Link href="/" className="flex items-center gap-3 group shrink-0">
+        <Link href="/" className="flex min-w-0 items-center gap-2 md:gap-3 group xl:shrink-0">
           <Image
             src="/logo-gmconsulting-72.webp"
             alt=""
             width={72}
             height={72}
             priority
-            className="h-14 w-14 md:h-[72px] md:w-[72px] transition-transform group-hover:scale-[1.02]"
+            className="h-14 w-14 shrink-0 md:h-[72px] md:w-[72px] transition-transform group-hover:scale-[1.02]"
           />
-          <div className="flex flex-col leading-none">
+          <div className="flex min-w-0 flex-col leading-none">
             <span className="font-display font-medium text-[18px] md:text-[22px] text-ink tracking-[-0.01em]">
               GM Consulting
             </span>
@@ -67,8 +67,9 @@ export function SiteHeader() {
         {/* Mobile hamburger */}
         <button
           type="button"
-          className="xl:hidden ml-auto p-2 text-ink hover:text-navy-700 transition-colors"
+          className="xl:hidden ml-auto shrink-0 p-2 text-ink hover:text-navy-700 transition-colors"
           onClick={() => setDrawerOpen(!drawerOpen)}
+          data-static-mobile-toggle
           aria-expanded={drawerOpen}
           aria-label={drawerOpen ? "Chiudi menu" : "Apri menu"}
         >
@@ -79,6 +80,7 @@ export function SiteHeader() {
       {/* Mobile drawer */}
       {drawerOpen && (
         <div
+          data-static-mobile-menu
           className="xl:hidden absolute left-0 right-0 top-full z-40 max-h-[calc(100vh-72px)] overflow-y-auto bg-paper-50 border-b border-border shadow-lg"
           role="dialog"
           aria-modal="true"

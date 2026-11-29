@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { useState } from "react"
+import React, { useState } from "react"
 
 interface Prodotto {
   slug: string
@@ -176,6 +176,7 @@ export function BannerProdottiAnimato() {
       <button
         type="button"
         aria-pressed={paused}
+        data-static-products-pause
         onClick={() => setPaused(!paused)}
         className="hidden md:block absolute right-2 top-1 z-10 rounded bg-navy-900 px-2 py-1 text-xs text-paper-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-300"
       >

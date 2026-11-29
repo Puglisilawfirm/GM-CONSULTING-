@@ -1,6 +1,6 @@
 "use client"
 
-import { useRef, useState, type FormEvent } from "react"
+import React, { useRef, useState, type FormEvent } from "react"
 import { Mail } from "lucide-react"
 import type { NewsletterInput, NewsletterSource } from "@/lib/newsletter"
 import { validateNewsletterForm } from "@/lib/newsletter-form"
@@ -107,7 +107,7 @@ export function NewsletterSignup({ source, variant = "panel" }: NewsletterSignup
         disiscrizione in ogni momento.
       </p>
 
-      <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
+      <form method="post" action="/api/newsletter" data-newsletter-form data-newsletter-source={source} onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
         <div className="hidden" aria-hidden="true">
           <label htmlFor={`${fieldId}-website`}>Website</label>
           <input type="text" name="website" id={`${fieldId}-website`} autoComplete="off" tabIndex={-1} />

@@ -117,7 +117,7 @@ export default function RootLayout({
   return (
     <html lang="it" className={`${playfair.variable} ${inter.variable} ${jetbrains.variable}`}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: getCookieConsentBootstrapScript() }} />
+        <script data-gm-consent-bootstrap dangerouslySetInnerHTML={{ __html: getCookieConsentBootstrapScript() }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

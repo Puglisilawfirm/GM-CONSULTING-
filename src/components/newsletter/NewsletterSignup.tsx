@@ -1,26 +1,9 @@
 "use client"
 
-import { useState } from "react"
-import { useForm, type Resolver } from "react-hook-form"
-import Link from "next/link"
+import { useRef, useState, type FormEvent } from "react"
 import { Mail } from "lucide-react"
 import type { NewsletterInput, NewsletterSource } from "@/lib/newsletter"
-
-// The same shared validation is needed at submission, not on every page load.
-const newsletterResolver: Resolver<NewsletterInput> = async (values, context, options) => {
-  try {
-    const [{ zodResolver }, { newsletterSchema }] = await Promise.all([
-      import("@hookform/resolvers/zod"),
-      import("@/lib/newsletter"),
-    ])
-    return zodResolver(newsletterSchema)(values, context, options)
-  } catch {
-    return {
-      values: {},
-      errors: { email: { type: "validate", message: "Impossibile verificare il modulo. Riprova tra poco." } },
-    }
-  }
-}
+import { validateNewsletterForm } from "@/lib/newsletter-form"
 
 interface NewsletterSignupProps {
   source: NewsletterSource
@@ -30,19 +13,46 @@ interface NewsletterSignupProps {
 export function NewsletterSignup({ source, variant = "panel" }: NewsletterSignupProps) {
   const [serverError, setServerError] = useState<string | null>(null)
   const [subscribed, setSubscribed] = useState(false)
+  const [errors, setErrors] = useState<Record<string, { message: string } | undefined>>({})
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const submitting = useRef(false)
   const isFooter = variant === "footer"
 
-  const {
-    register,
-    handleSubmit,
-    formState: { errors, isSubmitting },
-  } = useForm<NewsletterInput>({
-    resolver: newsletterResolver,
-    defaultValues: { source, consensoNewsletter: undefined, website: "" },
-  })
-
-  async function onSubmit(data: NewsletterInput) {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    if (submitting.current) return
+    const form = event.currentTarget
+    submitting.current = true
+    setIsSubmitting(true)
+    setErrors({})
     setServerError(null)
+    try {
+      let parsed
+      try {
+        parsed = await validateNewsletterForm(new FormData(form), source)
+      } catch {
+        setServerError("Impossibile verificare il modulo. Riprova tra poco.")
+        return
+      }
+      if (!parsed.success) {
+        const nextErrors: Record<string, { message: string }> = {}
+        for (const issue of parsed.error.issues) {
+          const field = String(issue.path[0])
+          nextErrors[field] ??= { message: issue.message }
+        }
+        setErrors(nextErrors)
+        const firstInvalid = form.elements.namedItem(Object.keys(nextErrors)[0])
+        if (firstInvalid instanceof HTMLInputElement && firstInvalid.name !== "website") firstInvalid.focus()
+        return
+      }
+      await sendSubscription(parsed.data)
+    } finally {
+      submitting.current = false
+      setIsSubmitting(false)
+    }
+  }
+
+  async function sendSubscription(data: NewsletterInput) {
     try {
       const res = await fetch("/api/newsletter", {
         method: "POST",
@@ -97,10 +107,10 @@ export function NewsletterSignup({ source, variant = "panel" }: NewsletterSignup
         disiscrizione in ogni momento.
       </p>
 
-      <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-6 space-y-4">
+      <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
         <div className="hidden" aria-hidden="true">
           <label htmlFor={`${fieldId}-website`}>Website</label>
-          <input type="text" id={`${fieldId}-website`} autoComplete="off" tabIndex={-1} {...register("website")} />
+          <input type="text" name="website" id={`${fieldId}-website`} autoComplete="off" tabIndex={-1} />
         </div>
 
         <div>
@@ -112,9 +122,13 @@ export function NewsletterSignup({ source, variant = "panel" }: NewsletterSignup
             id={`${fieldId}-email`}
             autoComplete="email"
             aria-required="true"
+            name="email"
+            required
+            maxLength={320}
+            aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? `${fieldId}-email-error` : undefined}
             className={inputClass}
-            {...register("email")}
+            onChange={() => setErrors((current) => ({ ...current, email: undefined }))}
           />
           {errors.email && (
             <p id={`${fieldId}-email-error`} role="alert" className="text-danger text-caption mt-1">
@@ -128,19 +142,25 @@ export function NewsletterSignup({ source, variant = "panel" }: NewsletterSignup
             type="checkbox"
             id={`${fieldId}-consenso`}
             aria-required="true"
+            name="consensoNewsletter"
+            required
+            aria-invalid={Boolean(errors.consensoNewsletter)}
+            aria-describedby={errors.consensoNewsletter ? `${fieldId}-consenso-error` : undefined}
             className="mt-1 h-4 w-4 shrink-0"
-            {...register("consensoNewsletter")}
+            onChange={(event) => {
+              if (event.currentTarget.checked) setErrors((current) => ({ ...current, consensoNewsletter: undefined }))
+            }}
           />
           <label htmlFor={`${fieldId}-consenso`} className={consentClass}>
             Acconsento a ricevere la newsletter di GM Consulting e ho letto l&apos;
-            <Link href="/note-legali#privacy" className="underline underline-offset-4">
+            <a href="/note-legali#privacy" className="underline underline-offset-4">
               informativa privacy
-            </Link>
+            </a>
             . <span className="text-danger">*</span>
           </label>
         </div>
         {errors.consensoNewsletter && (
-          <p role="alert" className="text-danger text-caption">
+          <p id={`${fieldId}-consenso-error`} role="alert" className="text-danger text-caption">
             {errors.consensoNewsletter.message}
           </p>
         )}

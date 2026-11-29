@@ -22,7 +22,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 bg-paper-50/95 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto h-[72px] md:h-[88px] px-6 md:px-10 lg:px-14 flex items-center gap-6">
         {/* Logo lockup */}
-        <Link href="/" className="flex items-center gap-3 group shrink-0" aria-label="GM Consulting — Home">
+        <Link href="/" className="flex items-center gap-3 group shrink-0">
           <Image
             src="/logo-gmconsulting-72.webp"
             alt=""
@@ -35,7 +35,7 @@ export function SiteHeader() {
             <span className="font-display font-medium text-[18px] md:text-[22px] text-ink tracking-[-0.01em]">
               GM Consulting
             </span>
-            <span className="font-sans font-medium text-[9.5px] md:text-[10.5px] uppercase tracking-[0.16em] text-gold-600 mt-1">
+            <span className="font-sans font-medium text-[9.5px] md:text-[10.5px] uppercase tracking-[0.16em] text-gold-800 mt-1">
               <span className="xl:hidden">S.r.l. · Strategic Planning</span>
               <span className="hidden xl:inline">S.r.l. · Strategic Planning &amp; Business Transformation</span>
             </span>

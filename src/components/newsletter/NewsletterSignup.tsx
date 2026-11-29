@@ -1,11 +1,26 @@
 "use client"
 
 import { useState } from "react"
-import { useForm } from "react-hook-form"
-import { zodResolver } from "@hookform/resolvers/zod"
+import { useForm, type Resolver } from "react-hook-form"
 import Link from "next/link"
 import { Mail } from "lucide-react"
-import { newsletterSchema, type NewsletterInput, type NewsletterSource } from "@/lib/newsletter"
+import type { NewsletterInput, NewsletterSource } from "@/lib/newsletter"
+
+// The same shared validation is needed at submission, not on every page load.
+const newsletterResolver: Resolver<NewsletterInput> = async (values, context, options) => {
+  try {
+    const [{ zodResolver }, { newsletterSchema }] = await Promise.all([
+      import("@hookform/resolvers/zod"),
+      import("@/lib/newsletter"),
+    ])
+    return zodResolver(newsletterSchema)(values, context, options)
+  } catch {
+    return {
+      values: {},
+      errors: { email: { type: "validate", message: "Impossibile verificare il modulo. Riprova tra poco." } },
+    }
+  }
+}
 
 interface NewsletterSignupProps {
   source: NewsletterSource
@@ -22,7 +37,7 @@ export function NewsletterSignup({ source, variant = "panel" }: NewsletterSignup
     handleSubmit,
     formState: { errors, isSubmitting },
   } = useForm<NewsletterInput>({
-    resolver: zodResolver(newsletterSchema),
+    resolver: newsletterResolver,
     defaultValues: { source, consensoNewsletter: undefined, website: "" },
   })
 

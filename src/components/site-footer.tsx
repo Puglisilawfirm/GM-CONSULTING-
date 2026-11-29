@@ -1,6 +1,3 @@
-"use client"
-
-import Link from "next/link"
 import Image from "next/image"
 import { Mail } from "lucide-react"
 import { NewsletterSignup } from "@/components/newsletter/NewsletterSignup"
@@ -54,9 +51,9 @@ function FooterColumn({ title, items }: { title: string; items: { href: string; 
       <ul className="space-y-2">
         {items.map((item) => (
           <li key={item.href}>
-            <Link href={item.href} className="text-sm text-paper-200 hover:text-paper-50 transition-colors">
+            <a href={item.href} className="text-sm text-paper-200 hover:text-paper-50 transition-colors">
               {item.label}
-            </Link>
+            </a>
           </li>
         ))}
       </ul>
@@ -65,12 +62,8 @@ function FooterColumn({ title, items }: { title: string; items: { href: string; 
 }
 
 export function SiteFooter() {
-  function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: "smooth" })
-  }
-
   return (
-    <footer className="bg-navy-900 text-paper-100">
+    <footer className="deferred-site-footer bg-navy-900 text-paper-100">
       <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14 pt-20 pb-10">
         {/* Logo lockup */}
         <div className="flex items-center gap-3">
@@ -99,13 +92,13 @@ export function SiteFooter() {
             <ul className="space-y-2">
               {legalLinks.map((item) => (
                 <li key={item.href}>
-                  <Link
+                  <a
                     href={item.href}
                     className="text-sm text-paper-200 hover:text-paper-50 transition-colors"
                     {...(item.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   >
                     {item.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
               <li>
@@ -152,9 +145,9 @@ export function SiteFooter() {
           <p>
             © 2026 GM Consulting S.r.l. — P.IVA 04006730875 — REA CT-268069 — Sede legale: Via Nuovalucello 81/C, 95126 Catania (CT) — Costituita nel 2002
           </p>
-          <button onClick={scrollToTop} className="hover:text-paper-100 transition-colors text-left md:text-right">
+          <a href="#main-content" className="hover:text-paper-100 transition-colors text-left md:text-right">
             Torna su ↑
-          </button>
+          </a>
         </div>
       </div>
     </footer>

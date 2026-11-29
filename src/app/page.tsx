@@ -241,7 +241,7 @@ export default function HomePage() {
       <section className="bg-paper-100 border-y border-gold-500/30" aria-labelledby="clusit-evidenza">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14 py-12 md:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-8">
-            <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-600">
+            <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
               IN EVIDENZA &middot; RAPPORTO CLUSIT 2026
             </p>
             <h2 id="clusit-evidenza" className="mt-4 font-display font-bold text-display-md text-navy-950">
@@ -296,7 +296,7 @@ export default function HomePage() {
       {/* 6.3 — Sei aree */}
       <section className="bg-paper-50 py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
-          <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-600">
+          <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
             CAPABILITIES
           </p>
           <h2 className="mt-4 font-display font-bold text-display-md text-navy-950">
@@ -313,7 +313,7 @@ export default function HomePage() {
                 href={area.href}
                 className="group border border-border rounded-md p-8 bg-surface hover:shadow-lg hover:-translate-y-1 hover:border-gold-500 transition-all"
               >
-                <span className="font-mono text-mono-label text-gold-600">
+                <span className="font-mono text-mono-label text-gold-800">
                   {area.number} / {area.total}
                 </span>
                 <h3 className="mt-4 font-display font-semibold text-h3 text-navy-950">
@@ -322,7 +322,7 @@ export default function HomePage() {
                 <p className="mt-3 text-body text-ink-scale-700">
                   {area.description}
                 </p>
-                <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-gold-700 group-hover:text-gold-600 transition-colors">
+                <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-gold-800 group-hover:text-gold-800 transition-colors">
                   Approfondisci
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </span>
@@ -376,7 +376,7 @@ export default function HomePage() {
       {/* 6.5 — Identità in numeri */}
       <section className="bg-paper-100 py-20 md:py-24 border-y border-gold-500/30">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
-          <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-600">
+          <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
             GM CONSULTING IN NUMERI
           </p>
 
@@ -386,7 +386,7 @@ export default function HomePage() {
                 <span className="block font-display font-bold text-[clamp(56px,5vw,72px)] text-navy-950 leading-none">
                   {stat.value}
                 </span>
-                <span className="mt-3 block font-mono text-mono-label uppercase text-gold-700">
+                <span className="mt-3 block font-mono text-mono-label uppercase text-gold-800">
                   {stat.label}
                 </span>
                 <p className="mt-2 text-sm text-ink-scale-700">
@@ -401,7 +401,7 @@ export default function HomePage() {
       {/* 6.6 — Standard */}
       <section className="bg-paper-50 py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
-          <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-600">
+          <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
             COMPLIANCE FRAMEWORK
           </p>
           <h2 className="mt-4 font-display font-bold text-display-md text-navy-950">
@@ -453,7 +453,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
             <div>
-              <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-600">
+              <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
                 INSIGHTS
               </p>
               <h2 className="mt-4 font-display font-bold text-display-md text-navy-950">
@@ -462,7 +462,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/insights"
-              className="inline-flex items-center gap-2 text-gold-700 font-semibold hover:text-gold-600 transition-colors shrink-0"
+              className="inline-flex items-center gap-2 text-gold-800 font-semibold hover:text-gold-800 transition-colors shrink-0"
             >
               Tutti gli articoli
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -475,7 +475,7 @@ export default function HomePage() {
                 {/* Dark cover */}
                 <div className="relative h-[200px] bg-navy-900 rounded-t-md overflow-hidden flex items-end p-6">
                   <span
-                    className="absolute top-4 right-4 font-display font-black text-[80px] leading-none text-gold-500/[0.08] select-none pointer-events-none"
+                    className="absolute top-4 right-4 font-display font-black text-[80px] leading-none text-gold-300 select-none pointer-events-none"
                     aria-hidden="true"
                   >
                     GM
@@ -487,12 +487,12 @@ export default function HomePage() {
                     <span className="font-mono text-mono-label text-ink-scale-500">
                       {article.date}
                     </span>
-                    <span className="font-mono text-mono-label text-gold-700">
+                    <span className="font-mono text-mono-label text-gold-800">
                       {article.category}
                     </span>
                   </div>
                   <h3 className="mt-3 font-display font-semibold text-h3 text-navy-950">
-                    <Link href={article.href} className="hover:text-gold-700 transition-colors">
+                    <Link href={article.href} className="hover:text-gold-800 transition-colors">
                       {article.title}
                     </Link>
                   </h3>
@@ -501,7 +501,7 @@ export default function HomePage() {
                   </p>
                   <Link
                     href={article.href}
-                    className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-gold-700 hover:text-gold-600 transition-colors"
+                    className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-gold-800 hover:text-gold-800 transition-colors"
                   >
                     Leggi
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

@@ -91,12 +91,20 @@ export async function POST(request: Request) {
       </table>
     `
 
-    await resend.emails.send({
+    const delivery = await resend.emails.send({
       from: "GM Consulting Assessment <assessment@gmconsulting.one>",
       to: [notifyEmail],
       subject: `Nuova richiesta assessment — ${data.organizzazione}`,
       html: htmlBody,
     })
+
+    if (delivery.error || !delivery.data?.id) {
+      console.error("Assessment email not accepted by provider")
+      return NextResponse.json(
+        { error: "Invio non riuscito. Riprova più tardi o scrivi a info@gmconsulting.one." },
+        { status: 502 }
+      )
+    }
 
     return NextResponse.json({ success: true })
   } catch (error) {

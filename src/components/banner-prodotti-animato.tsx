@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import { useState } from "react"
 
 interface Prodotto {
   slug: string
@@ -111,29 +112,21 @@ const glyphs: Record<string, () => React.JSX.Element> = {
   "healthcare-continuity": PulseIcon,
 }
 
-function buildAriaLabel(prodotto: Prodotto): string {
-  const parts = [`Vai a ${prodotto.nome}`]
-  if (prodotto.claim) parts.push(prodotto.claim)
-  if (prodotto.subclaim) parts.push(prodotto.subclaim)
-  parts.push(prodotto.tagline)
-  return parts.join(" — ")
-}
-
 function cardMinWidth(prodotto: Prodotto): string {
   if (prodotto.claim && prodotto.subclaim) return "min-w-[480px]"
   if (prodotto.claim) return "min-w-[420px]"
   return "min-w-[360px]"
 }
 
-function ProdottoCard({ item }: { item: Prodotto }) {
+function ProdottoCard({ item, duplicate = false }: { item: Prodotto; duplicate?: boolean }) {
   const Glyph = glyphs[item.slug]
   return (
     <Link
       href={item.href}
       className={`flex items-center gap-5 px-8 group ${cardMinWidth(item)}`}
-      aria-label={buildAriaLabel(item)}
+      tabIndex={duplicate ? -1 : undefined}
     >
-      <Glyph />
+      <span aria-hidden="true"><Glyph /></span>
       <div className="flex flex-col justify-center min-w-0">
         {item.eyebrow && (
           <span className="font-mono text-mono-label uppercase text-gold-400">
@@ -165,9 +158,10 @@ function ProdottoCard({ item }: { item: Prodotto }) {
 }
 
 export function BannerProdottiAnimato() {
-  const cards = PRODOTTI.map((item) => (
+  const [paused, setPaused] = useState(false)
+  const cards = (duplicate = false) => PRODOTTI.map((item) => (
     <div key={item.slug} className="flex items-center">
-      <ProdottoCard item={item} />
+      <ProdottoCard item={item} duplicate={duplicate} />
       <div className="w-px h-16 bg-gold-700/30 mx-4 shrink-0" aria-hidden="true" />
     </div>
   ))
@@ -175,11 +169,19 @@ export function BannerProdottiAnimato() {
   return (
     <section
       aria-label="Prodotti verticali di GM Consulting"
-      className="relative h-24 md:h-28 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 border-y border-gold-700/40 overflow-hidden group"
+      className="product-banner relative h-24 md:h-28 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 border-y border-gold-700/40 overflow-hidden focus-within:overflow-x-auto group"
     >
-      <div className="marquee-track animate-marquee group-hover:animate-marquee-slow h-full items-center">
-        <div className="flex items-center h-full">{cards}</div>
-        <div className="flex items-center h-full" aria-hidden="true">{cards}</div>
+      <button
+        type="button"
+        aria-pressed={paused}
+        onClick={() => setPaused(!paused)}
+        className="absolute right-2 top-1 z-10 rounded bg-navy-900 px-2 py-1 text-xs text-paper-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-300"
+      >
+        {paused ? "Riprendi scorrimento" : "Pausa scorrimento"}
+      </button>
+      <div className="marquee-track animate-marquee group-hover:animate-marquee-slow h-full items-center" style={{ animationPlayState: paused ? "paused" : "running" }}>
+        <div className="flex items-center h-full">{cards()}</div>
+        <div className="flex items-center h-full" aria-hidden="true">{cards(true)}</div>
       </div>
     </section>
   )

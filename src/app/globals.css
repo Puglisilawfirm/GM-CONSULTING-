@@ -51,7 +51,15 @@
     width: max-content;
   }
 
+  .product-banner:focus-within .marquee-track {
+    animation: none;
+    transform: none;
+  }
+
   @media (prefers-reduced-motion: reduce) {
+    .product-banner {
+      overflow-x: auto;
+    }
     .marquee-track {
       animation: none !important;
     }

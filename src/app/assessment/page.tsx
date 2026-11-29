@@ -53,7 +53,7 @@ const assessmentSchema = z.object({
   settore: z.string().min(1, "Seleziona un settore"),
   dipendenti: z.string().optional(),
   aree: z.array(z.string()).min(1, "Seleziona almeno un'area di interesse"),
-  urgenza: z.string().min(1, "Seleziona il livello di urgenza"),
+  urgenza: z.string({ error: "Seleziona il livello di urgenza" }).min(1, "Seleziona il livello di urgenza"),
   descrizione: z
     .string()
     .min(200, "Minimo 200 caratteri")
@@ -153,6 +153,8 @@ export default function AssessmentPage() {
               <input
                 type="text"
                 id="nome"
+                required
+                aria-invalid={!!errors.nome}
                 autoComplete="name"
                 aria-required="true"
                 aria-describedby={errors.nome ? "nome-error" : undefined}
@@ -177,6 +179,8 @@ export default function AssessmentPage() {
               <input
                 type="email"
                 id="email"
+                required
+                aria-invalid={!!errors.email}
                 autoComplete="email"
                 aria-required="true"
                 aria-describedby={errors.email ? "email-error" : undefined}
@@ -218,6 +222,8 @@ export default function AssessmentPage() {
               <input
                 type="text"
                 id="organizzazione"
+                required
+                aria-invalid={!!errors.organizzazione}
                 autoComplete="organization"
                 aria-required="true"
                 aria-describedby={errors.organizzazione ? "organizzazione-error" : undefined}
@@ -241,6 +247,8 @@ export default function AssessmentPage() {
               </label>
               <select
                 id="settore"
+                required
+                aria-invalid={!!errors.settore}
                 aria-required="true"
                 aria-describedby={errors.settore ? "settore-error" : undefined}
                 className="w-full border border-mist rounded-md px-4 py-3 text-body text-ink bg-white focus:ring-2 focus:ring-brand-light focus:border-brand outline-none transition-shadow"
@@ -287,7 +295,7 @@ export default function AssessmentPage() {
             </div>
 
             {/* Aree di interesse */}
-            <fieldset>
+            <fieldset aria-describedby={errors.aree ? "aree-error" : undefined}>
               <legend className="block text-caption text-graphite font-medium mb-3">
                 Aree di interesse <span className="text-danger">*</span>
               </legend>
@@ -300,6 +308,8 @@ export default function AssessmentPage() {
                     <input
                       type="checkbox"
                       value={area}
+                      aria-invalid={!!errors.aree}
+                      aria-describedby={errors.aree ? "aree-error" : undefined}
                       className="mt-1 h-4 w-4 rounded border-mist text-brand focus:ring-brand-light"
                       {...register("aree")}
                     />
@@ -315,7 +325,7 @@ export default function AssessmentPage() {
             </fieldset>
 
             {/* Livello di urgenza */}
-            <fieldset>
+            <fieldset aria-describedby={errors.urgenza ? "urgenza-error" : undefined}>
               <legend className="block text-caption text-graphite font-medium mb-3">
                 Livello di urgenza <span className="text-danger">*</span>
               </legend>
@@ -328,6 +338,8 @@ export default function AssessmentPage() {
                     <input
                       type="radio"
                       value={u}
+                      required
+                      aria-describedby={errors.urgenza ? "urgenza-error" : undefined}
                       className="h-4 w-4 border-mist text-brand focus:ring-brand-light"
                       {...register("urgenza")}
                     />
@@ -353,6 +365,10 @@ export default function AssessmentPage() {
               </label>
               <textarea
                 id="descrizione"
+                required
+                minLength={200}
+                maxLength={2000}
+                aria-invalid={!!errors.descrizione}
                 rows={8}
                 aria-required="true"
                 aria-describedby={`descrizione-counter${errors.descrizione ? " descrizione-error" : ""}`}
@@ -375,7 +391,7 @@ export default function AssessmentPage() {
                       ? "text-danger"
                       : descrizione.length >= 200
                         ? "text-success"
-                        : "text-fog"
+                        : "text-steel"
                   }`}
                 >
                   {descrizione.length}/2000
@@ -390,6 +406,10 @@ export default function AssessmentPage() {
                   type="checkbox"
                   className="mt-1 h-4 w-4 rounded border-mist text-brand focus:ring-brand-light"
                   {...register("consensoGdpr")}
+                  required
+                  aria-required="true"
+                  aria-invalid={!!errors.consensoGdpr}
+                  aria-describedby={errors.consensoGdpr ? "consensoGdpr-error" : undefined}
                 />
                 <span className="text-caption text-graphite">
                   Acconsento al trattamento dei dati personali per la finalità

@@ -64,12 +64,19 @@ async function main() {
   const originalCanonical = doc.querySelector('link[rel="canonical"]')!.getAttribute("href")
   const structuredData = Array.from(doc.querySelectorAll('script[type="application/ld+json"]')).map((x) => x.textContent)
   let cssBytes = 0
+  const criticalFonts = new Set<string>()
   for (const link of Array.from(doc.querySelectorAll<HTMLLinkElement>('link[rel="stylesheet"]'))) {
     const cssPath = new URL(link.getAttribute("href")!, "https://www.gmconsulting.one").pathname
     assert.ok(cssPath.startsWith("/_next/static/"), "Unexpected external stylesheet")
     // Keep the brand fonts preloaded, but don't trigger a late second layout on
     // a cold/slow visit. The existing metric-adjusted fallbacks remain readable.
     const css = fs.readFileSync(path.join(root, ".next", cssPath.slice("/_next/".length)), "utf8").replace(/font-display:swap/g, "font-display:optional")
+    for (const face of Array.from(css.matchAll(/@font-face\{([^}]+)\}/g))) {
+      if (/font-family:__(?:inter|playfair)_/.test(face[1]) && /font-style:normal/.test(face[1])) {
+        const href = face[1].match(/src:url\(([^)]+)\)/)?.[1]
+        if (href) criticalFonts.add(href)
+      }
+    }
     assert.ok(!css.toLowerCase().includes("</style"), "Unsafe stylesheet content")
     const style = doc.createElement("style")
     style.dataset.gmHomeStyles = ""
@@ -78,6 +85,12 @@ async function main() {
     link.replaceWith(style)
   }
   assert.ok(cssBytes > 0, "No stylesheet in production render")
+  // Reserve eager font loading for the initial body copy and normal headline.
+  // Italic and decorative mono fonts remain available through the same CSS.
+  assert.equal(criticalFonts.size, 2, "Review critical font discovery after a font change")
+  for (const preload of Array.from(doc.querySelectorAll('link[rel="preload"][as="font"]'))) {
+    if (!criticalFonts.has(preload.getAttribute("href")!)) preload.remove()
+  }
   for (const script of Array.from(doc.querySelectorAll("script"))) {
     if (script.type === "application/ld+json" || script.hasAttribute("data-gm-consent-bootstrap")) continue
     assert.ok(script.getAttribute("src")?.startsWith("/_next/") || script.textContent?.includes("self.__next_f"), "Unexpected script requires an explicit static-home integration")

@@ -5,12 +5,15 @@ import React from "react"
 import { renderToStaticMarkup } from "react-dom/server"
 import { build } from "esbuild"
 import { JSDOM } from "jsdom"
+import { loadEnvConfig } from "@next/env"
 import { CookieBanner } from "../src/components/CookieBanner"
 import { SiteHeader } from "../src/components/site-header"
 
 async function main() {
   const root = process.cwd()
   assert.equal(JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8")).name, "gm-consulting")
+  // Match Next's production .env precedence in this separate build process.
+  loadEnvConfig(root, false)
   const assetDirectory = path.join(root, "public", "gm-home")
   fs.mkdirSync(assetDirectory, { recursive: true })
   // Only remove this generator's hashed files; never recurse or touch source files.

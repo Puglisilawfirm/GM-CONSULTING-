@@ -36,6 +36,7 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@next/env": "14.2.35",
     "@types/jsdom": "21.1.7",
     "@types/node": "^20",
     "@types/react": "^18",

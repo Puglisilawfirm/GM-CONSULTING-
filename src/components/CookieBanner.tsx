@@ -1,6 +1,6 @@
 "use client"
 
-import { useCallback, useEffect, useRef, useState } from "react"
+import React, { useCallback, useEffect, useRef, useState } from "react"
 import { cn } from "@/lib/utils"
 import {
   getCookieConsent,
@@ -52,7 +52,7 @@ function Toggle({
 /* ------------------------------------------------------------------ */
 
 export function CookieBanner() {
-  const [showBanner, setShowBanner] = useState(false)
+  const [showBanner, setShowBanner] = useState(true)
   const [showPreferences, setShowPreferences] = useState(false)
   const [analyticsToggle, setAnalyticsToggle] = useState(false)
 
@@ -60,9 +60,7 @@ export function CookieBanner() {
 
   /* ---- mount: decide whether to show banner ---- */
   useEffect(() => {
-    if (shouldShowBanner()) {
-      setShowBanner(true)
-    }
+    setShowBanner(shouldShowBanner())
   }, [])
 
   /* ---- listen for external "open-preferences" triggers ---- */
@@ -171,6 +169,7 @@ export function CookieBanner() {
       {/* ---- Banner ---- */}
       {showBanner && !showPreferences && (
         <div
+          data-gm-cookie-banner
           className="fixed bottom-0 inset-x-0 z-50 border-t border-mist bg-white shadow-lg"
           role="region"
           aria-label="Cookie consent"

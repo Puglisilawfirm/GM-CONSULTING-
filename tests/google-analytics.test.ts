@@ -87,6 +87,17 @@ describe("consent-gated Google Analytics", () => {
     e.load(); assert.equal(await retry, true)
     e.dom.window.close()
   })
+  it("reads the actual public page title for each navigation", async () => {
+    const e = setup(); e.allow(true)
+    e.dom.window.document.title = "Assessment | Public site"
+    const first = e.api.pageView("/assessment"); e.load(); await first
+    assert.equal((e.events()[0][2] as Record<string, unknown>).page_title, "Assessment | Public site")
+    e.dom.window.history.pushState({}, "", "/thanks")
+    e.dom.window.document.title = "Request received | Public site"
+    await e.api.pageView("/thanks")
+    assert.equal((e.events()[1][2] as Record<string, unknown>).page_title, "Request received | Public site")
+    e.dom.window.close()
+  })
   it("preserves campaign context on SPA navigation but drops arbitrary query values", async () => {
     const e = setup(); e.allow(true)
     const sent = e.api.pageView("/assessment"); e.load(); await sent

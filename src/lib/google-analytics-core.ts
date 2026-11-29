@@ -71,7 +71,7 @@ export function createGoogleAnalytics(options: GoogleAnalyticsOptions) {
     try { referrer = view.document.referrer ? new URL(view.document.referrer).origin : "" } catch { /* omit */ }
     return {
       page_location: view.location.origin + path + (campaign.size ? "?" + campaign : ""),
-      page_referrer: referrer, page_title: options.title,
+      page_referrer: referrer, page_title: view.document.title.trim().slice(0, 200) || options.title,
       ...(debug ? { debug_mode: true } : {}),
     }
   }

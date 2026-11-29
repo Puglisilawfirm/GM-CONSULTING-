@@ -42,6 +42,7 @@ describe("pre-paint cookie preference", () => {
       "", "{bad json", JSON.stringify({ ...current, timestamp: now - 16_000_000_000 }),
       JSON.stringify({ ...current, timestamp: now + 100_000 }),
       JSON.stringify({ ...current, version: "1.0" }),
+      JSON.stringify({ ...current, version: "2.0", analytics: true }),
       JSON.stringify({ ...current, technical: false }),
       JSON.stringify({ ...current, analytics: "yes" }),
     ]) {

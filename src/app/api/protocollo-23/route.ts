@@ -98,12 +98,20 @@ export async function POST(request: Request) {
       </table>
     `
 
-    await resend.emails.send({
+    const delivery = await resend.emails.send({
       from: "GM Consulting Protocollo 23 <assessment@gmconsulting.one>",
       to: [notifyEmail],
       subject: `[Protocollo 23] Nuova richiesta di Diagnostico AML — ${data.studio}`,
       html: htmlBody,
     })
+
+    if (delivery.error || !delivery.data?.id) {
+      console.error("Protocollo 23 email not accepted by provider")
+      return NextResponse.json(
+        { error: "Invio non riuscito. Riprova più tardi o scrivi a info@gmconsulting.one." },
+        { status: 502 }
+      )
+    }
 
     return NextResponse.json({ success: true })
   } catch (error) {

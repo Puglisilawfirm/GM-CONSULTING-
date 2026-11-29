@@ -3,12 +3,17 @@ import { clearSiteAnalyticsSession, trackSiteEvent } from "../lib/site-analytics
 import { normalizeSiteAnalyticsTarget } from "../../supabase/functions/_shared/siteAnalyticsContract"
 
 let injected = false
+let google: typeof import("../lib/google-analytics") | undefined
 
 export async function syncHomeAnalytics() {
   if (!getCookieConsent()?.analytics) {
     clearSiteAnalyticsSession()
+    google?.googleAnalytics.syncConsent()
     return
   }
+  google ??= await import("../lib/google-analytics")
+  google.googleAnalytics.syncConsent()
+  void google.googleAnalytics.pageView("/")
   if (!injected) {
     const { inject } = await import("@vercel/analytics")
     if (!getCookieConsent()?.analytics) return

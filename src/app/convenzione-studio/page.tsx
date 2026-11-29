@@ -1,12 +1,13 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import { Hero } from "@/components/ui/Hero"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Convenzione con Studio Legale Puglisi",
   description:
     "Separazione strutturale fra attività consulenziale e legale. Termini della convenzione fra GM Consulting e Studio Legale Avv. Maria Puglisi.",
   alternates: { canonical: "https://www.gmconsulting.one/convenzione-studio" },
-}
+})
 
 const sections = [
   {

@@ -389,7 +389,7 @@ export function FormProtocollo23() {
                 href="/note-legali#privacy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-brand hover:underline"
+                className="text-brand underline underline-offset-2"
               >
                 Note legali
               </a>

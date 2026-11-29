@@ -47,7 +47,7 @@ const legalLinks = [
 function FooterColumn({ title, items }: { title: string; items: { href: string; label: string }[] }) {
   return (
     <div>
-      <h3 className="font-mono text-mono-label uppercase text-gold-400 mb-4">{title}</h3>
+      <h2 className="font-mono text-mono-label uppercase text-gold-400 mb-4">{title}</h2>
       <ul className="space-y-2">
         {items.map((item) => (
           <li key={item.href}>
@@ -88,7 +88,7 @@ export function SiteFooter() {
           <FooterColumn title="Soluzioni" items={soluzioniLinks} />
           <FooterColumn title="Compliance" items={complianceLinks} />
           <div>
-            <h3 className="font-mono text-mono-label uppercase text-gold-400 mb-4">Convenzione &amp; Legal</h3>
+            <h2 className="font-mono text-mono-label uppercase text-gold-400 mb-4">Convenzione &amp; Legal</h2>
             <ul className="space-y-2">
               {legalLinks.map((item) => (
                 <li key={item.href}>
@@ -113,7 +113,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <h3 className="font-mono text-mono-label uppercase text-gold-400 mb-4">Contatti</h3>
+            <h2 className="font-mono text-mono-label uppercase text-gold-400 mb-4">Contatti</h2>
             <ul className="space-y-2">
               <li>
                 <a href="mailto:info@gmconsulting.one" className="text-sm text-paper-200 hover:text-paper-50 transition-colors inline-flex items-center gap-2">

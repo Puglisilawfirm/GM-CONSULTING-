@@ -38,6 +38,7 @@ const jetbrains = localFont({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.gmconsulting.one"),
   title: {
     default: "GM Consulting S.r.l. — Consulenza direzionale e compliance",
     // Il suffisso pesa su ogni titolo: con la ragione sociale completa le
@@ -56,6 +57,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
+    url: "https://www.gmconsulting.one/",
     locale: "it_IT",
     siteName: "GM Consulting S.r.l.",
     title: "GM Consulting S.r.l. — Consulenza direzionale, compliance, automazione",

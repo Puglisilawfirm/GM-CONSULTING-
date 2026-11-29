@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { withPageSocial } from "@/lib/page-social-metadata"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { ArrowRight, Check } from "lucide-react"
@@ -22,7 +23,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!landing) return {}
 
   const url = `${baseUrl}/soluzioni/${landing.slug}`
-  return {
+  return withPageSocial({
     title: landing.metaTitle,
     description: landing.metaDescription,
     alternates: { canonical: url },
@@ -37,7 +38,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       title: landing.metaTitle,
       description: landing.metaDescription,
     },
-  }
+  })
 }
 
 export default function SolutionLandingPage({ params }: { params: { slug: string } }) {

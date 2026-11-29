@@ -1,14 +1,15 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import { Hero } from "@/components/ui/Hero"
 import { CTAButton } from "@/components/ui/CTAButton"
 import { ArrowRight } from "lucide-react"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Sistemi di gestione integrati — Dieci standard",
   description:
     "GDPR, NIS2, ISO 37001, 37301, 31000, 27001, 45001, 22301, UNI/PdR 125 e D.Lgs. 231/2001 come un unico sistema. Il programma gestito: Compliance Suite.",
   alternates: { canonical: "https://www.gmconsulting.one/compliance" },
-}
+})
 
 /* ------------------------------------------------------------------ */
 /*  Data                                                               */

@@ -1,3 +1,4 @@
+import { complianceReferenceCount } from "@/lib/compliance-catalog"
 import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -25,7 +26,7 @@ const numeri = [
     dettaglio: "integrate in un'unica architettura di rischio",
   },
   {
-    valore: "8",
+    valore: String(complianceReferenceCount),
     etichetta: "standard presidiati",
     dettaglio: "ISO, D.Lgs. 231/2001, UNI/PdR 125",
   },
@@ -153,7 +154,7 @@ export default function AziendaPage() {
             <p className="text-body text-graphite">
               Dal 2002 progettiamo architetture di rischio per imprese e
               organizzazioni complesse: sei aree di intervento integrate,
-              otto standard di compliance presidiati, prodotti verticali in
+              {complianceReferenceCount} standard di compliance presidiati, prodotti verticali in
               continua evoluzione. Il tutto reso con un metodo in quattro
               fasi che produce, a ogni passaggio, documentazione verificabile.
             </p>

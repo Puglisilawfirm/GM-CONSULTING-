@@ -1,3 +1,4 @@
+import { complianceCatalog as standards, complianceReferenceCount } from "@/lib/compliance-catalog"
 import type { Metadata } from "next"
 import Image from "next/image"
 import { ArrowRight } from "lucide-react"
@@ -96,7 +97,7 @@ const stats = [
     caption: "Capabilities integrate dalla compliance strategica all’emergency management.",
   },
   {
-    value: "10",
+    value: String(complianceReferenceCount),
     label: "STANDARD PRESIDIATI",
     caption: "Da GDPR e NIS2 a ISO 27001, sino al D.Lgs. 231/2001 e a ISO 22301.",
   },
@@ -105,19 +106,6 @@ const stats = [
     label: "PRODOTTI VERTICALI",
     caption: "Pragma DIS Automotive, Compliance Suite e Protocollo 23 disponibili; Healthcare Continuity Toolkit work in progress.",
   },
-]
-
-const standards = [
-  { sigla: "GDPR", description: "Reg. UE 2016/679 — Protezione dei dati personali", href: "/compliance#gdpr" },
-  { sigla: "NIS2", description: "Dir. UE 2022/2555 — Sicurezza reti e sistemi informativi", href: "/compliance#nis2" },
-  { sigla: "D.Lgs. 231/2001", description: "Modelli di organizzazione gestione e controllo", href: "/compliance#dlgs-231" },
-  { sigla: "ISO 27001", description: "Sicurezza delle informazioni", href: "/compliance#iso-27001" },
-  { sigla: "ISO 37001", description: "Sistema di gestione anti-corruzione", href: "/compliance#iso-37001" },
-  { sigla: "ISO 37301", description: "Compliance management system", href: "/compliance#iso-37301" },
-  { sigla: "ISO 31000", description: "Risk management", href: "/compliance#iso-31000" },
-  { sigla: "ISO 45001", description: "Salute e sicurezza sul lavoro", href: "/compliance#iso-45001" },
-  { sigla: "ISO 22301", description: "Business continuity management", href: "/compliance#iso-22301" },
-  { sigla: "UNI/PdR 125:2022", description: "Parità di genere", href: "/compliance#uni-pdr-125" },
 ]
 
 const articles = [
@@ -154,6 +142,7 @@ export default function HomePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "ProfessionalService",
+            "@id": "https://www.gmconsulting.one/#organization",
             name: "GM Consulting S.r.l.",
             alternateName: "GM Consulting",
             url: "https://www.gmconsulting.one/",
@@ -232,7 +221,7 @@ export default function HomePage() {
           style={{ writingMode: "vertical-rl" }}
           aria-hidden="true"
         >
-          Costituita 2002 — 23 anni di operatività continuativa
+          Costituita nel 2002 — oltre vent’anni di attività
         </span>
       </section>
 

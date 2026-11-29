@@ -1,14 +1,15 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Hero } from "@/components/ui/Hero"
 import { insights } from "@/lib/insights"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Insights — Analisi e position paper",
   description:
     "Note metodologiche e analisi normative su compliance, governance e automazione dei processi.",
   alternates: { canonical: "https://www.gmconsulting.one/insights" },
-}
+})
 
 export default function InsightsPage() {
   return (

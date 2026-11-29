@@ -1,3 +1,4 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
@@ -5,12 +6,12 @@ import { Hero } from "@/components/ui/Hero"
 import { SectionHeader } from "@/components/ui/SectionHeader"
 import { CTAButton } from "@/components/ui/CTAButton"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Azienda — Chi siamo, visione e valori",
   description:
     "GM Consulting S.r.l., Catania, dal 2002: visione, valori e impegni di una società che progetta architetture di rischio per imprese e organizzazioni.",
   alternates: { canonical: "https://www.gmconsulting.one/azienda" },
-}
+})
 
 const numeri = [
   {

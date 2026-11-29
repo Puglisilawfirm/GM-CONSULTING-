@@ -1,3 +1,4 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import { Hero } from "@/components/ui/Hero"
 import { SectionHeader } from "@/components/ui/SectionHeader"
@@ -9,12 +10,12 @@ import {
   ArrowRight,
 } from "lucide-react"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Aree di intervento — Sei aree, una logica",
   description:
     "Compliance strategica, automazione, finanza predittiva, governance, trasformazione digitale, healthcare. Le aree operative di GM Consulting.",
   alternates: { canonical: "https://www.gmconsulting.one/aree-di-intervento" },
-}
+})
 
 /* ------------------------------------------------------------------ */
 /*  Data                                                               */

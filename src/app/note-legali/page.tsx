@@ -1,13 +1,14 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import { GoogleAnalyticsNotice } from "@/components/GoogleAnalyticsNotice"
 import type { Metadata } from "next"
 import { Hero } from "@/components/ui/Hero"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Note legali, privacy e cookie policy",
   description:
     "Informativa privacy, cookie policy, note legali e condizioni d'uso del sito di GM Consulting S.r.l.",
   alternates: { canonical: "https://www.gmconsulting.one/note-legali" },
-}
+})
 
 const navItems = [
   { href: "#privacy", label: "Informativa privacy" },

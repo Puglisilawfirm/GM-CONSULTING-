@@ -1,15 +1,16 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { Hero } from "@/components/ui/Hero"
 import { solutionLandings } from "@/lib/landings/solutions"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Soluzioni: quattro linee di intervento",
   description:
     "Le quattro linee di intervento di GM Consulting: finanza agevolata per gli investimenti, pianificazione strategica, business intelligence e adempimenti NIS2.",
   alternates: { canonical: "https://www.gmconsulting.one/soluzioni" },
-}
+})
 
 export default function SoluzioniPage() {
   return (

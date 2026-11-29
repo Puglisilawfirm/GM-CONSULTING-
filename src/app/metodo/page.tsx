@@ -1,13 +1,14 @@
+import { withPageSocial } from "@/lib/page-social-metadata"
 import type { Metadata } from "next"
 import { Hero } from "@/components/ui/Hero"
 import { CTAButton } from "@/components/ui/CTAButton"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocial({
   title: "Il metodo GM — Quattro fasi verificabili",
   description:
     "Due diligence strategica, prototyping, implementazione con SLA e monitoraggio algoritmico. Il metodo operativo di GM Consulting.",
   alternates: { canonical: "https://www.gmconsulting.one/metodo" },
-}
+})
 
 const phases = [
   {

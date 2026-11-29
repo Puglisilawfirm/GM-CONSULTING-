@@ -19,7 +19,7 @@ export function SiteHeader({ initialDrawerOpen = false }: { initialDrawerOpen?: 
   const [drawerOpen, setDrawerOpen] = useState(initialDrawerOpen)
 
   return (
-    <header className="sticky top-0 z-50 bg-paper-50/95 backdrop-blur-md border-b border-border">
+    <header className="sticky top-0 z-50 bg-paper-50 md:bg-paper-50/95 md:backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto h-[72px] md:h-[88px] px-6 md:px-10 lg:px-14 flex items-center gap-2 md:gap-6">
         {/* Logo lockup */}
         <Link href="/" className="flex min-w-0 items-center gap-2 md:gap-3 group xl:shrink-0">

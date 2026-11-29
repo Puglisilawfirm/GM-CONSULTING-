@@ -14,24 +14,24 @@ export const COOKIE_CONSENT_CHANGED_EVENT = "gm:cookie-consent-changed"
 const MAX_AGE = 15778800 // 6 months in seconds
 const MAX_AGE_MS = MAX_AGE * 1000
 
-const isBoolean = (value: unknown): value is boolean =>
-  typeof value === "boolean"
-
-export function parseCookieConsentValue(
+// Self-contained validator: also serialized for the small pre-paint script.
+function parseConsent(
   rawValue: string,
-  now = Date.now(),
+  now: number,
+  version: string,
+  maxAgeMs: number,
 ): CookieConsent | null {
   try {
     const parsed = JSON.parse(rawValue) as Partial<CookieConsent>
     if (
       parsed.technical !== true ||
-      !isBoolean(parsed.analytics) ||
-      !isBoolean(parsed.profiling) ||
+      typeof parsed.analytics !== "boolean" ||
+      typeof parsed.profiling !== "boolean" ||
       typeof parsed.timestamp !== "number" ||
       !Number.isFinite(parsed.timestamp) ||
       parsed.timestamp > now ||
-      now - parsed.timestamp >= MAX_AGE_MS ||
-      parsed.version !== COOKIE_CONSENT_VERSION
+      now - parsed.timestamp >= maxAgeMs ||
+      parsed.version !== version
     ) {
       return null
     }
@@ -40,6 +40,15 @@ export function parseCookieConsentValue(
   } catch {
     return null
   }
+}
+
+export function parseCookieConsentValue(rawValue: string, now = Date.now()): CookieConsent | null {
+  return parseConsent(rawValue, now, COOKIE_CONSENT_VERSION, MAX_AGE_MS)
+}
+
+/** Apply an existing valid preference before the server-rendered banner paints. */
+export function getCookieConsentBootstrapScript(): string {
+  return `try{var saved=document.cookie.split('; ').find(function(row){return row.startsWith(${JSON.stringify(COOKIE_NAME + "=")})});if(saved&&(${parseConsent.toString()})(decodeURIComponent(saved.split('=').slice(1).join('=')),Date.now(),${JSON.stringify(COOKIE_CONSENT_VERSION)},${MAX_AGE_MS})){document.documentElement.setAttribute('data-gm-consent-current','true')}}catch(_){};`
 }
 
 /**

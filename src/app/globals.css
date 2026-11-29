@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Respect a current saved choice before hydration without hiding preferences. */
+html[data-gm-consent-current] [data-gm-cookie-banner] {
+  display: none;
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;

@@ -7,6 +7,7 @@ import { BannerProdottiAnimato } from "@/components/banner-prodotti-animato"
 import { CookieBanner } from "@/components/CookieBanner"
 import { SiteAnalytics } from "@/components/SiteAnalytics"
 import { VercelWebAnalytics } from "@/components/VercelWebAnalytics"
+import { getCookieConsentBootstrapScript } from "@/lib/cookie-consent"
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -111,6 +112,7 @@ export default function RootLayout({
   return (
     <html lang="it" className={`${playfair.variable} ${inter.variable} ${jetbrains.variable}`}>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: getCookieConsentBootstrapScript() }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

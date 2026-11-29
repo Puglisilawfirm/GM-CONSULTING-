@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import React, { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
 import { ArrowRight, Menu, X } from "lucide-react"
@@ -15,8 +15,8 @@ const NAV_ITEMS = [
   { href: "/rassegna", label: "Cosa Accade" },
 ]
 
-export function SiteHeader() {
-  const [drawerOpen, setDrawerOpen] = useState(false)
+export function SiteHeader({ initialDrawerOpen = false }: { initialDrawerOpen?: boolean } = {}) {
+  const [drawerOpen, setDrawerOpen] = useState(initialDrawerOpen)
 
   return (
     <header className="sticky top-0 z-50 bg-paper-50/95 backdrop-blur-md border-b border-border">
@@ -69,6 +69,7 @@ export function SiteHeader() {
           type="button"
           className="xl:hidden ml-auto p-2 text-ink hover:text-navy-700 transition-colors"
           onClick={() => setDrawerOpen(!drawerOpen)}
+          data-static-mobile-toggle
           aria-expanded={drawerOpen}
           aria-label={drawerOpen ? "Chiudi menu" : "Apri menu"}
         >
@@ -79,6 +80,7 @@ export function SiteHeader() {
       {/* Mobile drawer */}
       {drawerOpen && (
         <div
+          data-static-mobile-menu
           className="xl:hidden absolute left-0 right-0 top-full z-40 max-h-[calc(100vh-72px)] overflow-y-auto bg-paper-50 border-b border-border shadow-lg"
           role="dialog"
           aria-modal="true"

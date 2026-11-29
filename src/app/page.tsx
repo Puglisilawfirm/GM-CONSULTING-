@@ -191,7 +191,7 @@ export default function HomePage() {
             GM Consulting S.r.l. &middot; Catania &middot; dal 2002
           </p>
 
-          <h1 className="mt-6 font-display font-bold text-display-xl text-paper-50">
+          <h1 className="mt-6 font-display font-bold text-display-xl max-[374px]:text-[32px] break-words text-paper-50">
             <span className="block">Architettura di rischio.</span>
             <span className="block italic text-gold-400">Tecnicamente abilitata.</span>
             <span className="block italic text-gold-400">Continuamente verificabile.</span>

@@ -113,9 +113,9 @@ const glyphs: Record<string, () => React.JSX.Element> = {
 }
 
 function cardMinWidth(prodotto: Prodotto): string {
-  if (prodotto.claim && prodotto.subclaim) return "min-w-[480px]"
-  if (prodotto.claim) return "min-w-[420px]"
-  return "min-w-[360px]"
+  if (prodotto.claim && prodotto.subclaim) return "md:min-w-[480px]"
+  if (prodotto.claim) return "md:min-w-[420px]"
+  return "md:min-w-[360px]"
 }
 
 function ProdottoCard({ item, duplicate = false }: { item: Prodotto; duplicate?: boolean }) {
@@ -123,10 +123,10 @@ function ProdottoCard({ item, duplicate = false }: { item: Prodotto; duplicate?:
   return (
     <Link
       href={item.href}
-      className={`flex items-center gap-5 px-8 group ${cardMinWidth(item)}`}
+      className={`flex w-[calc(100vw-2rem)] shrink-0 items-center gap-3 px-4 md:w-auto md:gap-5 md:px-8 group ${cardMinWidth(item)}`}
       tabIndex={duplicate ? -1 : undefined}
     >
-      <span aria-hidden="true"><Glyph /></span>
+      <span aria-hidden="true" className="hidden md:block"><Glyph /></span>
       <div className="flex flex-col justify-center min-w-0">
         {item.eyebrow && (
           <span className="font-mono text-mono-label uppercase text-gold-400">
@@ -150,7 +150,7 @@ function ProdottoCard({ item, duplicate = false }: { item: Prodotto; duplicate?:
           {item.tagline}
         </span>
       </div>
-      <span className={`ml-4 shrink-0 text-[11px] font-mono px-2.5 py-1 rounded-full whitespace-nowrap ${statoStyles[item.statoTone]}`}>
+      <span className={`shrink-0 text-[11px] font-mono px-2.5 py-1 rounded-full whitespace-nowrap md:ml-4 ${statoStyles[item.statoTone]}`}>
         {item.statoLabel}
       </span>
     </Link>
@@ -169,19 +169,20 @@ export function BannerProdottiAnimato() {
   return (
     <section
       aria-label="Prodotti verticali di GM Consulting"
-      className="product-banner relative h-24 md:h-28 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 border-y border-gold-700/40 overflow-hidden focus-within:overflow-x-auto group"
+      tabIndex={0}
+      className="product-banner relative h-32 md:h-28 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 border-y border-gold-700/40 overflow-x-auto md:overflow-hidden focus-within:overflow-x-auto group"
     >
       <button
         type="button"
         aria-pressed={paused}
         onClick={() => setPaused(!paused)}
-        className="absolute right-2 top-1 z-10 rounded bg-navy-900 px-2 py-1 text-xs text-paper-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-300"
+        className="hidden md:block absolute right-2 top-1 z-10 rounded bg-navy-900 px-2 py-1 text-xs text-paper-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-300"
       >
         {paused ? "Riprendi scorrimento" : "Pausa scorrimento"}
       </button>
       <div className="marquee-track animate-marquee group-hover:animate-marquee-slow h-full items-center" style={{ animationPlayState: paused ? "paused" : "running" }}>
         <div className="flex items-center h-full">{cards()}</div>
-        <div className="flex items-center h-full" aria-hidden="true">{cards(true)}</div>
+        <div className="hidden md:flex items-center h-full" aria-hidden="true">{cards(true)}</div>
       </div>
     </section>
   )

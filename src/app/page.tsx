@@ -1,6 +1,5 @@
 import type { Metadata } from "next"
 import Image from "next/image"
-import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = {
@@ -203,27 +202,27 @@ export default function HomePage() {
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
-            <Link
+            <a
               href="/aree-di-intervento"
               className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-6 py-3 rounded-md transition-colors"
             >
               Esplora le aree di intervento
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <Link
+            </a>
+            <a
               href="/assessment"
               className="inline-flex items-center gap-2 border border-paper-200 text-paper-100 hover:bg-paper-50/10 font-semibold px-6 py-3 rounded-md transition-colors"
             >
               Richiedi un primo contatto
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <Link
+            </a>
+            <a
               href="/compliance-suite"
               className="inline-flex items-center gap-2 border border-gold-500/60 text-gold-300 hover:bg-gold-500/10 font-semibold px-6 py-3 rounded-md transition-colors"
             >
               Compliance Suite
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
 
@@ -252,20 +251,20 @@ export default function HomePage() {
             </p>
           </div>
           <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4">
-            <Link
+            <a
               href="/insights/rapporto-clusit-2026-pmi-presidio-cybersecurity"
               className="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-paper-50 font-semibold px-6 py-3 rounded-md transition-colors"
             >
               Leggi l&apos;analisi
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <Link
+            </a>
+            <a
               href="/nis2/calcolatore"
               className="inline-flex items-center justify-center gap-2 border border-navy-900 text-navy-900 hover:bg-navy-900/5 font-semibold px-6 py-3 rounded-md transition-colors"
             >
               Verifica se rientri nella NIS2
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>
@@ -294,7 +293,7 @@ export default function HomePage() {
       </section>
 
       {/* 6.3 — Sei aree */}
-      <section className="bg-paper-50 py-24 md:py-32">
+      <section className="deferred-home-section bg-paper-50 py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
           <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
             CAPABILITIES
@@ -308,7 +307,7 @@ export default function HomePage() {
 
           <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {areas.map((area) => (
-              <Link
+              <a
                 key={area.number}
                 href={area.href}
                 className="group border border-border rounded-md p-8 bg-surface hover:shadow-lg hover:-translate-y-1 hover:border-gold-500 transition-all"
@@ -326,14 +325,14 @@ export default function HomePage() {
                   Approfondisci
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </span>
-              </Link>
+              </a>
             ))}
           </div>
         </div>
       </section>
 
       {/* 6.4 — Metodo */}
-      <section className="bg-navy-900 text-paper-100 py-24 md:py-32">
+      <section className="deferred-home-section bg-navy-900 text-paper-100 py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
           <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-400">
             METODO
@@ -362,19 +361,19 @@ export default function HomePage() {
           </div>
 
           <div className="mt-14">
-            <Link
+            <a
               href="/metodo"
               className="inline-flex items-center gap-2 text-gold-400 font-semibold hover:text-gold-300 transition-colors"
             >
               Vedi il metodo in dettaglio
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>
 
       {/* 6.5 — Identità in numeri */}
-      <section className="bg-paper-100 py-20 md:py-24 border-y border-gold-500/30">
+      <section className="deferred-home-section bg-paper-100 py-20 md:py-24 border-y border-gold-500/30">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
           <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
             GM CONSULTING IN NUMERI
@@ -399,7 +398,7 @@ export default function HomePage() {
       </section>
 
       {/* 6.6 — Standard */}
-      <section className="bg-paper-50 py-24 md:py-32">
+      <section className="deferred-home-section bg-paper-50 py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
           <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
             COMPLIANCE FRAMEWORK
@@ -410,7 +409,7 @@ export default function HomePage() {
 
           <div className="mt-14 grid grid-cols-2 lg:grid-cols-5 gap-4">
             {standards.map((std) => (
-              <Link
+              <a
                 key={std.sigla}
                 href={std.href}
                 className="block p-6 bg-surface border border-border rounded-md hover:border-gold-500 transition-colors"
@@ -421,25 +420,25 @@ export default function HomePage() {
                 <p className="mt-2 text-[13px] text-ink-scale-700">
                   {std.description}
                 </p>
-              </Link>
+              </a>
             ))}
           </div>
 
           <div className="mt-10 flex flex-wrap gap-4">
-            <Link
+            <a
               href="/compliance"
               className="inline-flex items-center gap-2 border border-navy-900 text-navy-900 hover:bg-navy-900/5 font-semibold px-6 py-3 rounded-md transition-colors"
             >
               I sistemi di gestione integrati
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <Link
+            </a>
+            <a
               href="/compliance-suite"
               className="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-paper-50 font-semibold px-6 py-3 rounded-md transition-colors"
             >
               Il programma gestito: Compliance Suite
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
 
           <p className="mt-10 text-sm text-ink-scale-500 max-w-3xl">
@@ -449,7 +448,7 @@ export default function HomePage() {
       </section>
 
       {/* 6.7 — Insights */}
-      <section className="bg-paper-50 py-24 md:py-32 border-t border-border">
+      <section className="deferred-home-section bg-paper-50 py-24 md:py-32 border-t border-border">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
             <div>
@@ -460,13 +459,13 @@ export default function HomePage() {
                 Analisi e prese di posizione.
               </h2>
             </div>
-            <Link
+            <a
               href="/insights"
               className="inline-flex items-center gap-2 text-gold-800 font-semibold hover:text-gold-800 transition-colors shrink-0"
             >
               Tutti gli articoli
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
 
           <div className="mt-14 grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -492,20 +491,20 @@ export default function HomePage() {
                     </span>
                   </div>
                   <h3 className="mt-3 font-display font-semibold text-h3 text-navy-950">
-                    <Link href={article.href} className="hover:text-gold-800 transition-colors">
+                    <a href={article.href} className="hover:text-gold-800 transition-colors">
                       {article.title}
-                    </Link>
+                    </a>
                   </h3>
                   <p className="mt-3 text-sm text-ink-scale-700">
                     {article.excerpt}
                   </p>
-                  <Link
+                  <a
                     href={article.href}
                     className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-gold-800 hover:text-gold-800 transition-colors"
                   >
                     Leggi
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </Link>
+                  </a>
                 </div>
               </article>
             ))}
@@ -514,7 +513,7 @@ export default function HomePage() {
       </section>
 
       {/* 6.8 — CTA finale */}
-      <section className="bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 py-24 md:py-32">
+      <section className="deferred-home-section bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 py-24 md:py-32">
         <div className="max-w-3xl mx-auto px-6 md:px-10 lg:px-14 text-center">
           <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-400">
             PRIMO CONTATTO
@@ -526,13 +525,13 @@ export default function HomePage() {
             Trenta minuti in videoconferenza per inquadrare il perimetro di rischio della Sua organizzazione e indicarLe se e dove può esserLe utile il nostro intervento.
           </p>
           <div className="mt-10">
-            <Link
+            <a
               href="/assessment"
               className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-8 py-4 rounded-md transition-colors text-lg"
             >
               Richiedi l&apos;assessment
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>

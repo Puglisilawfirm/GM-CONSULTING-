@@ -7,6 +7,44 @@ html[data-gm-consent-current] [data-gm-cookie-banner] {
   display: none;
 }
 
+/* Distant sections and the footer keep their HTML and accessible content.
+   The browser can skip their layout until they approach the viewport. The
+   fallback content-box sizes approximate the existing responsive layout;
+   auto remembers each actual size after it has been rendered. */
+@supports (content-visibility: auto) {
+  .deferred-home-section,
+  .deferred-site-footer {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto var(--deferred-height);
+  }
+
+  .deferred-home-section { --deferred-height: 1300px; }
+  .deferred-home-section:nth-of-type(4) { --deferred-height: 2775px; }
+  .deferred-home-section:nth-of-type(5) { --deferred-height: 1730px; }
+  .deferred-home-section:nth-of-type(6) { --deferred-height: 575px; }
+  .deferred-home-section:nth-of-type(8) { --deferred-height: 1835px; }
+  .deferred-home-section:nth-of-type(9) { --deferred-height: 470px; }
+  .deferred-site-footer { --deferred-height: 2300px; }
+
+  @media (min-width: 1024px) {
+    .deferred-home-section { --deferred-height: 605px; }
+    .deferred-home-section:nth-of-type(4) { --deferred-height: 975px; }
+    .deferred-home-section:nth-of-type(5) { --deferred-height: 630px; }
+    .deferred-home-section:nth-of-type(6) { --deferred-height: 235px; }
+    .deferred-home-section:nth-of-type(8) { --deferred-height: 645px; }
+    .deferred-home-section:nth-of-type(9) { --deferred-height: 545px; }
+    .deferred-site-footer { --deferred-height: 1145px; }
+  }
+
+  @media print {
+    .deferred-home-section,
+    .deferred-site-footer {
+      content-visibility: visible;
+      contain-intrinsic-block-size: none;
+    }
+  }
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;
@@ -59,6 +97,13 @@ html[data-gm-consent-current] [data-gm-cookie-banner] {
   .product-banner:focus-within .marquee-track {
     animation: none;
     transform: none;
+  }
+
+  @media (max-width: 767px) {
+    .product-banner .marquee-track {
+      animation: none;
+      transform: none;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {

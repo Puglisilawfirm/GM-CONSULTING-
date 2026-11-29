@@ -24,5 +24,5 @@ export function VercelWebAnalytics() {
     return () => window.removeEventListener(COOKIE_CONSENT_CHANGED_EVENT, sync)
   }, [])
 
-  return allowed ? <Analytics /> : null
+  return allowed ? <Analytics beforeSend={(event) => getCookieConsent()?.analytics ? event : null} /> : null
 }

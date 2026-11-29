@@ -1,5 +1,7 @@
 "use client"
 
+import { trackGoogleContactSuccess } from "@/lib/google-analytics"
+
 import { useForm } from "react-hook-form"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { z } from "zod"
@@ -87,6 +89,7 @@ export function FormProtocollo23() {
       })
       const result = await res.json()
       if (res.ok && result.success) {
+        await trackGoogleContactSuccess('protocollo_23')
         await trackSiteEvent({
           eventName: "lead_submit",
           pagePath: "/protocollo-23",

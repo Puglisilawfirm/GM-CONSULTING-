@@ -1,3 +1,4 @@
+import { GoogleAnalyticsNotice } from "@/components/GoogleAnalyticsNotice"
 import type { Metadata } from "next"
 import { Hero } from "@/components/ui/Hero"
 
@@ -161,7 +162,8 @@ export default function NoteLegaliPage() {
                         alle funzioni strettamente necessarie.
                       </li>
                       <li>
-                        Responsabili esterni del trattamento: Vercel Inc.
+                        Responsabili esterni del trattamento: Google Ireland Limited / Google LLC
+                        (Google Analytics 4, solo previo consenso; dettagli nella Cookie Policy), Vercel Inc.
                         (hosting e misurazione aggregata delle visite,
                         esclusivamente previo consenso), Resend Inc. (servizio
                         email transazionale) e Supabase Inc. (raccolta e
@@ -302,6 +304,7 @@ export default function NoteLegaliPage() {
 
                   <div>
                     <h3 className="text-h4 text-ink mb-3">Cookie analitici</h3>
+                    <GoogleAnalyticsNotice />
                     <p>
                       Previo consenso esplicito, il sito utilizza una
                       misurazione first-party limitata a visualizzazioni di

@@ -176,9 +176,9 @@ export function CookieBanner({ initialPreferences = false }: { initialPreference
         >
           <div className="mx-auto max-w-[1200px] px-6 py-6 lg:px-12">
             <p className="text-body text-graphite mb-5">
-              Questo sito utilizza esclusivamente cookie tecnici strettamente
-              necessari al funzionamento. La misurazione analitica
-              privacy-first richiede il Suo consenso esplicito. Pu&ograve;
+              Questo sito utilizza cookie tecnici necessari. Solo con il Suo
+              consenso attiviamo misurazione interna, Vercel Web Analytics e
+              Google Analytics 4 per visite, invii riusciti e campagne. Pu&ograve;
               accettarli tutti, rifiutarli tutti o personalizzare le Sue
               preferenze in conformit&agrave; al{" "}
               <em>
@@ -275,9 +275,10 @@ export function CookieBanner({ initialPreferences = false }: { initialPreference
                     Cookie analitici
                   </label>
                   <p className="text-sm text-steel mt-1">
-                    Misurazione first-party con eventi minimizzati e statistiche
-                    aggregate. Non raccoglie IP, contatti, query string,
-                    referrer o contenuti inseriti nei moduli.
+                    Misurazione interna, Vercel Web Analytics e Google Analytics 4:
+                    pagine pubbliche, invii riusciti e UTM delle campagne. Cookie
+                    GA 60 giorni; dati utenti/eventi 2 mesi. Nessun contatto o
+                    messaggio inviato a Google. Consenso revocabile dal footer.
                   </p>
                 </div>
                 <Toggle

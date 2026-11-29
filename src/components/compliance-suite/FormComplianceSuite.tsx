@@ -1,5 +1,7 @@
 "use client"
 
+import { trackGoogleContactSuccess } from "@/lib/google-analytics"
+
 import { useForm } from "react-hook-form"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { z } from "zod"
@@ -80,9 +82,9 @@ export function FormComplianceSuite() {
       })
       const result = await res.json()
       if (res.ok && result.success) {
-        // Tracciamento lead non attivo: lo schema analytics (Supabase) ammette
-        // solo i target e i percorsi censiti; l'estensione a /compliance-suite
-        // richiede una migrazione dedicata.
+        await trackGoogleContactSuccess('compliance_suite')
+        // GA4 records the accepted submission above. The separate Supabase
+        // analytics contract stays unchanged and requires its own migration.
         router.push("/compliance-suite/inviato")
       } else {
         setServerError(

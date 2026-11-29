@@ -4,6 +4,7 @@ import "./globals.css"
 import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { BannerProdottiAnimato } from "@/components/banner-prodotti-animato"
+import { GoogleAnalytics } from "@/components/GoogleAnalytics"
 import { CookieBanner } from "@/components/CookieBanner"
 import { SiteAnalytics } from "@/components/SiteAnalytics"
 import { VercelWebAnalytics } from "@/components/VercelWebAnalytics"
@@ -135,6 +136,7 @@ export default function RootLayout({
         <main id="main-content">{children}</main>
         <SiteFooter />
         <SiteAnalytics />
+        <GoogleAnalytics />
         <VercelWebAnalytics />
         <CookieBanner />
       </body>

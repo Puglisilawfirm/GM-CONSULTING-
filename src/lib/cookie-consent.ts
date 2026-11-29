@@ -9,7 +9,7 @@ export interface CookieConsent {
 }
 
 const COOKIE_NAME = "GM_COOKIE_CONSENT"
-export const COOKIE_CONSENT_VERSION = "2.0"
+export const COOKIE_CONSENT_VERSION = "3.0"
 export const COOKIE_CONSENT_CHANGED_EVENT = "gm:cookie-consent-changed"
 const MAX_AGE = 15778800 // 6 months in seconds
 const MAX_AGE_MS = MAX_AGE * 1000

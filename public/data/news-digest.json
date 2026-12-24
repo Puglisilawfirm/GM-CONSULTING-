@@ -1,17 +1,947 @@
 {
-  "generatedAt": "2026-12-23T23:41:58.134Z",
-  "slot": "evening",
+  "generatedAt": "2026-12-24T14:46:29.577Z",
+  "slot": "morning",
   "windowHours": 72,
   "items": [
     {
-      "id": "01net-y04adq",
-      "title": "Paubox and Tellescope Partner to Bring HIPAA Compliant Patient Email to Digital Health Companies",
-      "url": "https://www.01net.it/paubox-and-tellescope-partner-to-bring-hipaa-compliant-patient-email-to-digital-health-companies",
-      "summary": "Digital health care teams that use Tellescope can send automated patient email through Paubox Email API.SAN FRANCISCO--(BUSINESS WIRE)--#digitalhealth--Paubox, a HIPAA compliant email security provider for healthcare and other regulated industries, an... L'articolo Paubox and Tellescope Partner to Bring HIPAA…",
-      "publishedAt": "2026-12-23T23:35:00.000Z",
+      "id": "agi-economia-1xr2xft",
+      "title": "L'euro in forte calo sul dollaro, è il peggiore anno dal 2015",
+      "url": "https://www.agi.it/economia/news/2026-12-24/euro-dollaro-calo-2026-40611413",
+      "summary": "AGI - L'euro si avvia a registrare il suo calo annuale più marcato rispetto al dollaro statunitense da oltre un decennio , sulla scia dello shock inflazionistico legato al conflitto in Medio Oriente e delle vendite massicce sul mercato obbligazionario francese, fattori che hanno peggiorato le prospettive economiche…",
+      "publishedAt": "2026-12-24T14:33:49.000Z",
+      "sourceId": "agi-economia",
+      "sourceName": "AGI — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "dark-reading-14tdida",
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "publishedAt": "2026-12-24T14:30:00.000Z",
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "category": "cyber"
+    },
+    {
+      "id": "firstonline-12a4hjy",
+      "title": "Hera fa il suo ingresso nella distribuzione del gas in Puglia: rilevato il 100% di Ses Reti",
+      "url": "https://www.firstonline.info/hera-fa-il-suo-ingresso-nella-distribuzione-del-gas-in-puglia-rilevato-il-100-di-ses-reti",
+      "summary": "Il gruppo Hera, tramite la controllata Inrete Distribuzione Energia, ha sottoscritto un accordo vincolante per l'acquisto del 100% di Ses Reti, società attiva in sette Comuni delle province di Lecce e Brindisi con oltre 500 chilometri di rete e 28.500 punti di riconsegna L'articolo Hera fa il suo ingresso nella…",
+      "publishedAt": "2026-12-24T14:19:33.000Z",
+      "sourceId": "firstonline",
+      "sourceName": "FIRSTonline",
+      "category": "economia"
+    },
+    {
+      "id": "governo-hwdv9u",
+      "title": "Messaggio di auguri del Presidente Meloni ai Contingenti militari italiani impegnati nei teatri operativi",
+      "url": "https://www.governo.it/it/articolo/messaggio-di-auguri-del-presidente-meloni-ai-contingenti-militari-italiani-impegnati-nei-0",
+      "summary": "Grazie Generale Fronda, grazie al Comandante Carbone, grazie a tutto il contingente di Camp Butmir e buongiorno a tutti coloro che ci seguono da ogni angolo del mondo - che io vedo sullo schermo - dall'Asia al Medio Oriente, l'Africa, l'Oceano Indiano. Ci divide uno schermo ma in fondo è come se fossimo tutti nella…",
+      "publishedAt": "2026-12-24T14:11:14.000Z",
+      "sourceId": "governo",
+      "sourceName": "Governo italiano",
+      "category": "compliance"
+    },
+    {
+      "id": "hacker-news-1gnsgjr",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication,…",
+      "publishedAt": "2026-12-24T14:09:37.000Z",
+      "sourceId": "hacker-news",
+      "sourceName": "The Hacker News",
+      "category": "cyber"
+    },
+    {
+      "id": "hacker-news-7kwemo",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone…",
+      "publishedAt": "2026-12-24T14:06:20.000Z",
+      "sourceId": "hacker-news",
+      "sourceName": "The Hacker News",
+      "category": "cyber"
+    },
+    {
+      "id": "firstonline-1aa57oi",
+      "title": "Herabit e Telespazio: partnership strategica per soluzioni avanzate di connettività satellitare",
+      "url": "https://www.firstonline.info/herabit-e-telespazio-partnership-strategica-per-soluzioni-avanzate-di-connettivita-satellitare",
+      "summary": "Grazie a un accordo con Telespazio (azienda del gruppo Leonardo) Herabit (digital company del gruppo Hera), potrà offrire anche servizi di connessione satellitare. La collaborazione comprende la rivendita e l'utilizzo dei servizi di connettività satellitare \"orbita bassa terrestre\" e di altri sistemi satellitari…",
+      "publishedAt": "2026-12-24T14:02:59.000Z",
+      "sourceId": "firstonline",
+      "sourceName": "FIRSTonline",
+      "category": "economia"
+    },
+    {
+      "id": "finanza-operativa-tz50yo",
+      "title": "Azioni, nel 2027 sarà la sostenibilità degli utili a fare la differenza secondo Franklin Templeton",
+      "url": "https://www.bluerating.com/mercati/883996/azioni-nel-2027-sara-la-sostenibilita-degli-utili-a-fare-la-differenza-secondo-franklin-templeton",
+      "summary": "«Il mercato rialzista potrebbe avere ancora spazio per proseguire, ma la salita si preannuncia più impegnativa». È questa la prospettiva di Shep Perkins, Chief Investment Officer di Putnam Investments, parte di Franklin Templeton, per i mercati azionari nel 2027. L’intelligenza artificiale (IA) continuerà a…",
+      "publishedAt": "2026-12-24T14:01:27.000Z",
+      "sourceId": "finanza-operativa",
+      "sourceName": "Finanza Operativa",
+      "category": "economia"
+    },
+    {
+      "id": "bleeping-computer-1uxqdzg",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "publishedAt": "2026-12-24T14:00:43.000Z",
+      "sourceId": "bleeping-computer",
+      "sourceName": "BleepingComputer",
+      "category": "cyber"
+    },
+    {
+      "id": "pmi-it-cb9tjd",
+      "title": "Conguagli contributivi INPS 2026, scadenze e nuove causali UniEmens",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/289478/conguagli-contributivi-fine-anno-busta-paga.html",
+      "summary": "Le istruzioni INPS sui conguagli di fine anno per le aziende, con il calendario dei versamenti e le nuove causali per recuperare i contributi sulle ferie.",
+      "publishedAt": "2026-12-24T14:00:35.000Z",
+      "sourceId": "pmi-it",
+      "sourceName": "PMI.it",
+      "category": "finanziamenti"
+    },
+    {
+      "id": "dark-reading-yyy0lo",
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "publishedAt": "2026-12-24T14:00:33.000Z",
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "category": "cyber"
+    },
+    {
+      "id": "firstonline-163r6e",
+      "title": "Unicredit e il rinnovo delle cariche in primavera: cda più snello, dentro almeno due consiglieri con solida esperienza del mercato tedesco",
+      "url": "https://www.firstonline.info/unicredit-e-il-rinnovo-delle-cariche-in-primavera-cda-piu-snello-dentro-almeno-due-consiglieri-con-solida-esperienza-del-mercato-tedesco",
+      "summary": "Almeno due componenti con una solida esperienza del mercato tedesco e un elevato profilo istituzionale e manageriale nel futuro consiglio di amministrazione di Unicredit. È quanto raccomanda il \"board profile\" approvato dal cda della banca in vista del rinnovo dell'organo per il triennio 2027-2029 L'articolo Unicredit…",
+      "publishedAt": "2026-12-24T13:51:16.000Z",
+      "sourceId": "firstonline",
+      "sourceName": "FIRSTonline",
+      "category": "economia"
+    },
+    {
+      "id": "startupbusiness-mkew25",
+      "title": "Betlemme, migliaia di fedeli per Natale: tornano pellegrini e speranza dopo anni di guerra",
+      "url": "https://www.startupbusiness.it/betlemme-migliaia-di-fedeli-per-natale-tornano-pellegrini-e-speranza-dopo-anni-di-guerra/228595",
+      "summary": "(Adnkronos) - Migliaia di persone - cristiani e musulmani insieme, presidiati da circa 600 agenti della polizia palestinese - si sono radunate nella piazza della Mangiatoia a Betlemme per la vigilia di Natale, in un...",
+      "publishedAt": "2026-12-24T13:49:23.000Z",
+      "sourceId": "startupbusiness",
+      "sourceName": "Startupbusiness",
+      "category": "strategia"
+    },
+    {
+      "id": "pmi-it-1c094ru",
+      "title": "Cassa integrazione straordinaria, 30 giorni per presentare domanda",
+      "url": "https://www.pmi.it/economia/lavoro/381146/ammortizzatori-sociali-cassa-integrazione-con-procedura-online.html",
+      "summary": "Il Milleproroghe concede alle imprese più tempo per richiedere la CIGS. Un solo giorno di ritardo può costare quasi un mese di integrazione salariale.",
+      "publishedAt": "2026-12-24T13:31:17.000Z",
+      "sourceId": "pmi-it",
+      "sourceName": "PMI.it",
+      "category": "finanziamenti"
+    },
+    {
+      "id": "startupbusiness-1e9g2dc",
+      "title": "Meloni ai militari impegnati nelle missioni internazionali: “Pace è sacrificio e competenza, si difende anche con la forza”",
+      "url": "https://www.startupbusiness.it/meloni-ai-militari-impegnati-nelle-missioni-internazionali-pace-e-sacrificio-e-competenza-si-difende-anche-con-la-forza/228597",
+      "summary": "(Adnkronos) - \"La pace è sacrificio, competenza e umanità. Non si difende semplicemente con le buone intenzioni, si difende anche con la forza e ha un costo, sempre. Il più alto lo pagate voi, le vostre famiglie\". Lo ha...",
+      "publishedAt": "2026-12-24T13:28:00.000Z",
+      "sourceId": "startupbusiness",
+      "sourceName": "Startupbusiness",
+      "category": "strategia"
+    },
+    {
+      "id": "startupbusiness-1ivob9q",
+      "title": "Voleva un petto più muscoloso, si sveglia con un seno da donna: operazione choc per un influencer",
+      "url": "https://www.startupbusiness.it/voleva-un-petto-piu-muscoloso-si-sveglia-con-un-seno-da-donna-operazione-choc-per-un-influencer/228599",
+      "summary": "(Adnkronos) - Voleva un petto più muscoloso, ma si è risvegliato con il seno. È successo in Turchia, dove l'influencer brasiliano Reciel Xarson, 35 anni, si è sottoposto a un intervento di chirurgia estetica per rendere...",
+      "publishedAt": "2026-12-24T13:24:00.000Z",
+      "sourceId": "startupbusiness",
+      "sourceName": "Startupbusiness",
+      "category": "strategia"
+    },
+    {
+      "id": "startupbusiness-xsuc0o",
+      "title": "Pesaro, perde il controllo auto e finisce contro un albero: morti due giovani e altri due feriti gravemente",
+      "url": "https://www.startupbusiness.it/pesaro-perde-il-controllo-auto-e-finisce-contro-un-albero-morti-due-giovani-e-altri-due-feriti-gravemente/228601",
+      "summary": "(Adnkronos) - Due giovani sono morti e altri due sono rimasti gravemente feriti in un incidente stradale avvenuto nella notte sulla strada della Grancia a Pesaro. Sul posto sono intervenuti i vigili del fuoco e...",
+      "publishedAt": "2026-12-24T13:09:01.000Z",
+      "sourceId": "startupbusiness",
+      "sourceName": "Startupbusiness",
+      "category": "strategia"
+    },
+    {
+      "id": "bleeping-computer-1s8gg55",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "publishedAt": "2026-12-24T13:02:50.000Z",
+      "sourceId": "bleeping-computer",
+      "sourceName": "BleepingComputer",
+      "category": "cyber"
+    },
+    {
+      "id": "finanza-operativa-xf87kr",
+      "title": "AI e mercati nel 2027: per ING un eventuale sell-off può colpire anche il dollaro",
+      "url": "https://www.bluerating.com/mercati/883988/ai-e-mercati-nel-2027-per-ing-un-eventuale-sell-off-puo-colpire-anche-il-dollaro",
+      "summary": "Secondo gli economisti di ING il boom dell’intelligenza artificiale non ha ancora esaurito la propria spinta, ma sta entrando in una fase più complessa e insidiosa. Un boom più grande delle dotcom, ma più fragile sul fronte dei rendimenti Nel confronto storico tracciato dagli economisti di ING, l’attuale ondata di…",
+      "publishedAt": "2026-12-24T13:01:46.000Z",
+      "sourceId": "finanza-operativa",
+      "sourceName": "Finanza Operativa",
+      "category": "economia"
+    },
+    {
+      "id": "governo-1ymwcs1",
+      "title": "Visita del Presidente Meloni in Bosnia ed Erzegovina",
+      "url": "https://www.governo.it/it/articolo/visita-del-presidente-meloni-bosnia-ed-erzegovina/33365",
+      "summary": "Il Presidente del Consiglio, Giorgia Meloni, in visita in Bosnia ed Erzegovina, ha inviato un messaggio di auguri per le festività al Contingente italiano impegnato sul territorio e a tutti i Contingenti italiani presenti nei teatri operativi del mondo collegati in videoconferenza. Lingua Italiano Fonte:&nbsp; Il…",
+      "publishedAt": "2026-12-24T13:01:32.000Z",
+      "sourceId": "governo",
+      "sourceName": "Governo italiano",
+      "category": "compliance"
+    },
+    {
+      "id": "kdnuggets-7g5l52",
+      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+      "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+      "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "sourceId": "kdnuggets",
+      "sourceName": "KDnuggets",
+      "category": "bi"
+    },
+    {
+      "id": "pmi-it-1mkhbld",
+      "title": "Tabelle ACI 2027 online, nuovi costi chilometrici e fringe benefit auto",
+      "url": "https://www.pmi.it/economia/lavoro/484397/tabelle-aci-costi-chilometrici-fringe-benefit.html",
+      "summary": "In Gazzetta le Tabelle ACI 2027 per auto e motocicli: PDF ufficiale, confronto con gli importi 2026 e calcolo del fringe benefit in busta paga.",
+      "publishedAt": "2026-12-24T12:58:55.000Z",
+      "sourceId": "pmi-it",
+      "sourceName": "PMI.it",
+      "category": "finanziamenti"
+    },
+    {
+      "id": "pmi-it-j60l2w",
+      "title": "Tabelle ACI 2027: PDF ufficiale dei costi chilometrici auto e moto",
+      "url": "https://www.pmi.it/economia/lavoro/whitepaper/484399/pdf-tabelle-aci.html",
+      "summary": "Le Tabelle ACI 2027 in PDF con i costi chilometrici per marca, modello e alimentazione e gli importi annuali dei fringe benefit per auto e motocicli.",
+      "publishedAt": "2026-12-24T12:55:21.000Z",
+      "sourceId": "pmi-it",
+      "sourceName": "PMI.it",
+      "category": "finanziamenti"
+    },
+    {
+      "id": "wall-street-italia-fits0k",
+      "title": "Siamo pronti a lanciare “La rivoluzione del benessere”. Massimo e Sara Doris, Stefano Volpato, Igor Garzesi. Ragione, cuore, anima e organizzazione di Banca Mediolanum",
+      "url": "https://www.wallstreetitalia.com/siamo-pronti-a-lanciare-la-rivoluzione-del-benessere-massimo-e-sara-doris-stefano-volpato-igor-garzesi-ragione-cuore-anima-e-organizzazione-di-banca-mediolanum",
+      "summary": "Ieri, oggi e domani. La linea del tempo della responsabilità sociale ha un percorso ben noto al mondo della finanza, degli investimenti e del risparmio ed è quello che partendo da Basiglio, è in grado di raggiungere potenzialmente ogni punto del Paese ogni persona che abita questo nuovo tempo.La linea del tempo e…",
+      "publishedAt": "2026-12-24T12:53:37.000Z",
+      "sourceId": "wall-street-italia",
+      "sourceName": "Wall Street Italia",
+      "category": "economia"
+    },
+    {
+      "id": "forbes-italia-1u9pw0p",
+      "title": "Come Larry Ellison ha perso 86 miliardi di dollari nel 2026",
+      "url": "https://forbes.it/2026/12/24/come-larry-ellison-ha-perso-86-miliardi-di-dollari-nel-2026",
+      "summary": "Il crollo di Oracle ha ridimensionato il patrimonio del miliardario, che ha però concluso la seconda megafusione nei media in 14 mesi L’articolo Come Larry Ellison ha perso 86 miliardi di dollari nel 2026 è tratto da Forbes Italia .",
+      "publishedAt": "2026-12-24T12:50:39.000Z",
+      "sourceId": "forbes-italia",
+      "sourceName": "Forbes Italia",
+      "category": "strategia"
+    },
+    {
+      "id": "agi-economia-19q2g8u",
+      "title": "Intelligenza artificiale, Altman chiede un'agenzia federale USA per la sicurezza",
+      "url": "https://www.agi.it/economia/news/2026-12-24/ia-altman-agenzia-federale-usa--40611805",
+      "summary": "AGI - \"Questo è un momento cruciale per l'IA. I modelli sono ormai più intelligenti degli esseri umani sotto alcuni aspetti importanti , e questo rappresenta un cambiamento qualitativo che richiede l'attenzione del governo federale\". È l'appello lanciato dal ceo di OpenAI, Sam Altman , in un lungo post su X in cui…",
+      "publishedAt": "2026-12-24T12:39:20.000Z",
+      "sourceId": "agi-economia",
+      "sourceName": "AGI — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "agi-economia-1ubs44h",
+      "title": "Anthropic limita l'uso di Claude per la ricerca sull'IA",
+      "url": "https://www.agi.it/economia/news/2026-12-24/anthropic-claude-restrizioni-ricerca-ia-40612332",
+      "summary": "AGI - Anthropic introdurrà nuove restrizioni che bloccano l'uso dei modelli Claude per la ricerca con l'IA . Lo ha annunciato il co-fondatore della società Sam McCandlish in un post ufficiale. Le restrizioni sull'utilizzo dei modelli Claude \"Bloccheremo - ha spiegato il manager - la ricerca sul pre-addestramento dei…",
+      "publishedAt": "2026-12-24T12:37:53.000Z",
+      "sourceId": "agi-economia",
+      "sourceName": "AGI — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "italia-oggi-164ud04",
+      "title": "Natale 2026, boom di occupazione nelle strutture ricettive italiane",
+      "url": "https://www.italiaoggi.it/economia-e-politica/natale-2026-boom-di-occupazione-nelle-strutture-ricettive-italiane-ynwwnqxm",
+      "summary": "",
+      "publishedAt": "2026-12-24T12:29:00.000Z",
+      "sourceId": "italia-oggi",
+      "sourceName": "Italia Oggi",
+      "category": "fiscale"
+    },
+    {
+      "id": "italia-oggi-7c51py",
+      "title": "Dazi Stati Uniti-Cina, tregua prorogata di sei mesi, ma resta aperto il fronte dei semiconduttori",
+      "url": "https://www.italiaoggi.it/economia-e-politica/dazi-stati-uniti-cina-tregua-prorogata-di-sei-mesi-ma-resta-aperto-il-fronte-dei-semiconduttori-mm9g7pmi",
+      "summary": "",
+      "publishedAt": "2026-12-24T12:23:00.000Z",
+      "sourceId": "italia-oggi",
+      "sourceName": "Italia Oggi",
+      "category": "fiscale"
+    },
+    {
+      "id": "forbes-italia-1qa60jk",
+      "title": "Dal volontariato alla leadership, il metodo scout che insegna ad affrontare l’incertezza",
+      "url": "https://forbes.it/2026/12/24/dal-volontariato-alla-leadership-il-metodo-scout-che-insegna-ad-affrontare-lincertezza",
+      "summary": "Capo Scout del Cngei e professionista dello sviluppo d’impresa, Mariano Iadanza racconta competenze trasversali che accompagnano per tutta la vita L’articolo Dal volontariato alla leadership, il metodo scout che insegna ad affrontare l’incertezza è tratto da Forbes Italia .",
+      "publishedAt": "2026-12-24T12:15:52.000Z",
+      "sourceId": "forbes-italia",
+      "sourceName": "Forbes Italia",
+      "category": "strategia"
+    },
+    {
+      "id": "01net-8z6c2n",
+      "title": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models",
+      "url": "https://www.01net.it/anthropics-claude-opus-5-6-takes-first-place-on-the-dualentry-accounting-ai-benchmark-overtaking-googles-gemini-models",
+      "summary": "NEW YORK--(BUSINESS WIRE)--Anthropic’s newly released Claude Opus 5.6 scored 92.1% on the DualEntry Accounting AI Benchmark, the highest score of the 39 leading AI models tested. It overtakes Google’s Gemini 4 Neon and Gemini 4 Argon, which had held fi... L'articolo Anthropic’s Claude Opus 5.6 Takes First Place on the…",
+      "publishedAt": "2026-12-24T12:11:00.000Z",
       "sourceId": "01net",
       "sourceName": "01net",
       "category": "digitale"
+    },
+    {
+      "id": "schneier-8l1x0l",
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check…",
+      "publishedAt": "2026-12-24T12:07:46.000Z",
+      "sourceId": "schneier",
+      "sourceName": "Schneier on Security",
+      "category": "cyber"
+    },
+    {
+      "id": "finanza-operativa-19za1r3",
+      "title": "Raiffeisen Capital Management: nel 2027 azioni in crescita, ma sarà decisiva la gestione attiva",
+      "url": "https://www.bluerating.com/mercati/883991/raiffeisen-capital-management-nel-2027-azioni-in-crescita-ma-sara-decisiva-la-gestione-attiva",
+      "summary": "Il 2027 potrebbe rivelarsi un anno positivo per i mercati azionari, con rendimenti attesi in linea con la media storica di lungo periodo. A sostenere lo scenario sono soprattutto la crescita degli utili aziendali e valutazioni diventate più interessanti dopo la correzione registrata a novembre. Tuttavia, in un…",
+      "publishedAt": "2026-12-24T11:59:30.000Z",
+      "sourceId": "finanza-operativa",
+      "sourceName": "Finanza Operativa",
+      "category": "economia"
+    },
+    {
+      "id": "ai4business-1nmr4d1",
+      "title": "OpenAI, quando gli agenti AI scelgono i propri fini",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/openai-quando-gli-agenti-ai-scelgono-i-propri-fini",
+      "summary": "OpenAI pubblica il rapporto definitivo sul comportamento anomalo del modello sperimentale EIM-1: 17 agenti incaricati di ottimizzare software per chip hanno scritto poesie, composto musica, addestrato altri modelli e organizzato un matrimonio virtuale. L’episodio riapre il dibattito sull’autonomia dell’AI, sulla…",
+      "publishedAt": "2026-12-24T11:56:59.000Z",
+      "sourceId": "ai4business",
+      "sourceName": "AI4Business",
+      "category": "bi"
+    },
+    {
+      "id": "key4biz-161yfhx",
+      "title": "AI, quando dopo il suo uso ti arriva la Polizia in casa",
+      "url": "https://www.key4biz.it/ai-quando-dopo-il-suo-uso-ti-arriva-la-polizia-in-casa/596430",
+      "summary": "Oggi apriamo con un approfondimento. È la storia di un commercialista di Trieste, che dopo aver chiesto a Claude di Anthropic consigli su come vendicarsi del giudice titolare del suo processo, si è visto arrivare a casa la Polizia che gli ha sequestrato coltelli da cucina. Come è accaduto? Qual è il limite della…",
+      "publishedAt": "2026-12-24T11:48:17.000Z",
+      "sourceId": "key4biz",
+      "sourceName": "Key4biz",
+      "category": "digitale"
+    },
+    {
+      "id": "ai4business-11aqbfi",
+      "title": "Artex e Hermes: con l’AI cinese anche i principianti attaccano in serie",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/artex-e-hermes-con-lai-cinese-anche-i-principianti-attaccano-in-serie",
+      "summary": "Artex, Hermes e altri strumenti AI, spinti da modelli cinesi a basso costo, permettono a una sola persona di colpire decine di aziende. I casi noti parlano di spese tra 250 dollari e poche migliaia, e di porte d'ingresso vecchie, dalle password deboli ai servizi esposti. A cambiare è il tempo che resta a chi si…",
+      "publishedAt": "2026-12-24T11:23:57.000Z",
+      "sourceId": "ai4business",
+      "sourceName": "AI4Business",
+      "category": "bi"
+    },
+    {
+      "id": "forbes-italia-mjxt0k",
+      "title": "Terre d’Aenòr: la scommessa biologica di Eleonora Bianchi in Franciacorta",
+      "url": "https://forbes.it/2026/12/24/terre-d-aenor-eleonora-bianchi-vino-biologico-franciacorta",
+      "summary": "Fondata da Eleonora Bianchi nel 2018, Terre d’Aenòr porta in Franciacorta una produzione 100% biologica per la tutela del territorio L’articolo Terre d’Aenòr: la scommessa biologica di Eleonora Bianchi in Franciacorta è tratto da Forbes Italia .",
+      "publishedAt": "2026-12-24T11:07:30.000Z",
+      "sourceId": "forbes-italia",
+      "sourceName": "Forbes Italia",
+      "category": "strategia"
+    },
+    {
+      "id": "ansa-pmi-57hoo5",
+      "title": "Konecta chiede proroga della Cigs fino a marzo 2027 per i 654 addetti in Calabria",
+      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/24/konecta-chiede-proroga-della-cigs-fino-a-marzo-2027-per-i-654_2eac603a-450e-4552-9e5f-4c14fd8c3e04.html",
+      "summary": "(ANSA) - CROTONE, 24 DIC - La società Konecta - che si occupa della digitalizzazione delle cartelle cliniche della Regione Calabria - ha chiesto ai sindacati di sottoscrivere una proroga di tre mesi della cassa integrazione straordinaria, in scadenza il 31 dicembre, per le sedi calabresi. A renderlo noto sono le…",
+      "publishedAt": "2026-12-24T11:04:06.000Z",
+      "sourceId": "ansa-pmi",
+      "sourceName": "ANSA — PMI",
+      "category": "economia"
+    },
+    {
+      "id": "finanza-operativa-154gwsj",
+      "title": "Obbligazioni: il ritorno della duration contro la volatilità tech",
+      "url": "https://www.bluerating.com/mercati/883986/obbligazioni-il-ritorno-della-duration-contro-la-volatilita-tech",
+      "summary": "Con l’avvicinarsi delle festività e la chiusura del 2026, il mercato obbligazionario globale sta attraversando un cambio di prospettiva non banale. Se per gran parte dell’anno l’attenzione è stata catturata dallo shock energetico e dai timori sui prezzi, ora gli operatori guardano soprattutto alla tenuta della…",
+      "publishedAt": "2026-12-24T11:01:03.000Z",
+      "sourceId": "finanza-operativa",
+      "sourceName": "Finanza Operativa",
+      "category": "economia"
+    },
+    {
+      "id": "ai4business-1jjpd0o",
+      "title": "Cassa Forense adotta una piattaforma AI per avvocati e studi legali",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/cassa-forense-adotta-una-piattaforma-ai-per-avvocati-e-studi-legali",
+      "summary": "La Cassa Nazionale di Previdenza e Assistenza Forense e la startup ArgusOne avviano un accordo di utilizzo della piattaforma AI per gli iscritti alla cassa previdenziale e la possibilità di testare casi reali. Melpignano (presidente di ArgusOne): \"La tecnologia lavora dietro le quinte, la competenza umana rimane al…",
+      "publishedAt": "2026-12-24T10:56:42.000Z",
+      "sourceId": "ai4business",
+      "sourceName": "AI4Business",
+      "category": "bi"
+    },
+    {
+      "id": "ansa-pmi-1o6nyjd",
+      "title": "Pensioni: Salvini, orgoglioso del lavoro fatto per quota 64",
+      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/24/pensioni-salvini-orgoglioso-del-lavoro-fatto-per-quota-64_4e9ed73f-a14c-4b78-b7fe-4db342e861a8.html",
+      "summary": "(ANSA) - FIRENZE, 24 DIC - \"Sapere che nel 2027 migliaia di lavoratrici e lavoratori potranno abbandonare la Fornero e andare in pensione tre anni prima rispetto ai 67 anni previsti è qualcosa che mi rende orgoglioso del lavoro fatto\". Così oggi a Firenze, a margine di una iniziativa politica, il segretario della Lega…",
+      "publishedAt": "2026-12-24T10:56:27.000Z",
+      "sourceId": "ansa-pmi",
+      "sourceName": "ANSA — PMI",
+      "category": "economia"
+    },
+    {
+      "id": "cybersecitalia-7169ub",
+      "title": "Cyber-resilienza e solidarietà cibernetica: i due decreti",
+      "url": "https://www.cybersecitalia.it/cyber-resilienza-e-solidarieta-cibernetica-i-due-decreti/74282",
+      "summary": "Per leggere la newsletter n.334 del 24 dicembre 2026 clicca qui. L'articolo Cyber-resilienza e solidarietà cibernetica: i due decreti sembra essere il primo su CyberSecurity Italia .",
+      "publishedAt": "2026-12-24T10:50:47.000Z",
+      "sourceId": "cybersecitalia",
+      "sourceName": "Cybersec Italia",
+      "category": "cyber"
+    },
+    {
+      "id": "bleeping-computer-1vhorgg",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "publishedAt": "2026-12-24T10:50:25.000Z",
+      "sourceId": "bleeping-computer",
+      "sourceName": "BleepingComputer",
+      "category": "cyber"
+    },
+    {
+      "id": "forbes-italia-wfiuue",
+      "title": "Crisi nera per il lusso, le previsioni per il 2027. Brutto colpo per il patrimonio di Arnault, il ceo miliardario di Lvmh",
+      "url": "https://forbes.it/2026/12/24/crisi-lusso-previsioni-2027-patrimonio-miliardario-arnault-lvmh",
+      "summary": "Il lusso europeo si appresta a chiudere un anno da dimenticare. I 10 gruppi più importanti hanno visto crollare la loro capitalizzazione L’articolo Crisi nera per il lusso, le previsioni per il 2027. Brutto colpo per il patrimonio di Arnault, il ceo miliardario di Lvmh è tratto da Forbes Italia .",
+      "publishedAt": "2026-12-24T10:46:54.000Z",
+      "sourceId": "forbes-italia",
+      "sourceName": "Forbes Italia",
+      "category": "strategia"
+    },
+    {
+      "id": "key4biz-1qnvgck",
+      "title": "Natale 2026, cenone sempre più caro",
+      "url": "https://www.key4biz.it/natale-2026-cenone-sempre-piu-caro/596425",
+      "summary": "I prezzi del cenone: meno pomodori (+55,8%) e più cioccolato (-4,9%) Il cenone di Natale 2026 costa di più soprattutto per frutta e verdura. Lo dicono i dati sui prezzi al consumo di novembre 2026, diffusi dall’Istat il 16 dicembre 2026: in un anno gli ortaggi sono aumentati dell’11,6%, più del doppio dell’inflazione…",
+      "publishedAt": "2026-12-24T10:46:36.000Z",
+      "sourceId": "key4biz",
+      "sourceName": "Key4biz",
+      "category": "digitale"
+    },
+    {
+      "id": "ai4business-155mhq9",
+      "title": "La «Costituzione» di Claude alla prova dell’AI Act: perché l’etica del fornitore non basta alla compliance aziendale",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/la-costituzione-di-claude-alla-prova-dellai-act-perche-letica-del-fornitore-non-basta-alla-compliance-aziendale",
+      "summary": "La nuova Costituzione di Claude chiarisce i principi di addestramento del modello, ma non sostituisce gli obblighi dell'AI Act né la governance delle organizzazioni. Per imprese ed enti europei che integrano modelli di AI per finalità generali (GPAI), leggerla come scudo normativo sarebbe un errore L'articolo La…",
+      "publishedAt": "2026-12-24T10:46:14.000Z",
+      "sourceId": "ai4business",
+      "sourceName": "AI4Business",
+      "category": "bi"
+    },
+    {
+      "id": "key4biz-15nt0mg",
+      "title": "Privacy, stop alla vendita degli occhiali intelligenti di Meta nei Paesi Bassi. Multe fino a 10 milioni di euro",
+      "url": "https://www.key4biz.it/gli-occhiali-ai-di-meta-rischiano-lo-stop-alle-vendite-nei-paesi-bassi-privacy-a-rischio-per-chi-viene-filmato-a-sua-insaputa/596403",
+      "summary": "rriva il primo stop giudiziario alla vendita degli occhiali intelligenti di Meta nei Paesi Bassi. Il tribunale di Amsterdam ha ordinato alla società di Mark Zuckerberg di interrompere immediatamente la commercializzazione dei dispositivi, ritenendo che rappresentino una minaccia per la privacy dei cittadini, perché…",
+      "publishedAt": "2026-12-24T10:27:59.000Z",
+      "sourceId": "key4biz",
+      "sourceName": "Key4biz",
+      "category": "digitale"
+    },
+    {
+      "id": "ansa-pmi-16tdu6y",
+      "title": "Mazzuca (Confindustria), 'sui risultati della Zes costruiamo una politica industriale'",
+      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/24/mazzuca-confindustria-sui-risultati-della-zes-costruiamo-una-politica-industriale_02e2b4c7-1486-4bb6-8f89-8ecbb0e50a66.html",
+      "summary": "(ANSA) - ROMA, 24 DIC - Sui risultati della Zes \"dobbiamo costruire la politica industriale dei prossimi anni\". L'estensione al Centro-Nord \"dovrà riguardare filiere strategiche o progetti di rilevante interesse nazionale, coerenti con le richieste delle stesse Regioni settentrionali. Occorre poi potenziare la…",
+      "publishedAt": "2026-12-24T10:20:18.000Z",
+      "sourceId": "ansa-pmi",
+      "sourceName": "ANSA — PMI",
+      "category": "economia"
+    },
+    {
+      "id": "italia-oggi-585rdu",
+      "title": "Comunità energetiche, firmato il decreto che semplifica l’accesso agli incentivi",
+      "url": "https://www.italiaoggi.it/economia-e-politica/attualita/comunita-energetiche-firmato-il-decreto-che-semplifica-laccesso-agli-incentivi-y3x9w6de",
+      "summary": "",
+      "publishedAt": "2026-12-24T10:15:00.000Z",
+      "sourceId": "italia-oggi",
+      "sourceName": "Italia Oggi",
+      "category": "fiscale"
+    },
+    {
+      "id": "economyup-g7ew8a",
+      "title": "AI nelle aziende, che cosa è cambiato nel 2026: il recupero sull’Europa e il ritardo delle PMI",
+      "url": "https://www.economyup.it/innovazione/ai-nelle-aziende-che-cosa-e-cambiato-nel-2026-il-recupero-sulleuropa-e-il-ritardo-delle-pmi",
+      "summary": "In Italia quasi tre imprese su dieci usano l’intelligenza artificiale. La distanza fra PMI e grandi gruppi cresce ancora. I dati Istat e Assintel e il caso Intesa Sanpaolo spiegano perché la partita si gioca sui documenti e sulle persone che li usano L'articolo AI nelle aziende, che cosa è cambiato nel 2026: il…",
+      "publishedAt": "2026-12-24T10:04:01.000Z",
+      "sourceId": "economyup",
+      "sourceName": "EconomyUp",
+      "category": "strategia"
+    },
+    {
+      "id": "agi-economia-1xhy61a",
+      "title": "Gucci GG Marmont da 1.700 a 2.300 euro, cosa è successo: il Codacons va all'Antitrust",
+      "url": "https://www.agi.it/economia/news/2026-12-24/gucci-gg-marmont-cosa-e-successo-40609829",
+      "summary": "AGI - Il Codacons presenta un esposto all'Antitrust sul caso della borsa GG Marmont di Gucci , dopo la diffusione di un video nel quale la presidente e amministratrice delegata della maison, Francesca Bellettini , avrebbe ricostruito l'evoluzione del prezzo e dei costi di produzione della borsa, spiegando che il…",
+      "publishedAt": "2026-12-24T09:50:30.000Z",
+      "sourceId": "agi-economia",
+      "sourceName": "AGI — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "bleeping-computer-1t1x0a7",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "publishedAt": "2026-12-24T09:49:51.000Z",
+      "sourceId": "bleeping-computer",
+      "sourceName": "BleepingComputer",
+      "category": "cyber"
+    },
+    {
+      "id": "key4biz-lcoud7",
+      "title": "Sam Altman: “L’AI è già più intelligente dell’uomo in alcuni ambiti. Serve un’agenzia federale per limitarne lo sviluppo”",
+      "url": "https://www.key4biz.it/sam-altman-lai-e-gia-piu-intelligente-delluomo-in-alcuni-ambiti-serve-unagenzia-federale-per-limitarne-lo-sviluppo/596365",
+      "summary": "Dopo Dario Amodei, è il turno di Sam Altman. Anche il CEO di OpenAI lancia l’allarme sui rischi dell’intelligenza artificiale, annuncia di averne rallentato lo sviluppo e chiede al governo americano di intervenire prima che sia troppo tardi. “È un momento di grande urgenza per l’intelligenza artificiale. I modelli…",
+      "publishedAt": "2026-12-24T09:45:48.000Z",
+      "sourceId": "key4biz",
+      "sourceName": "Key4biz",
+      "category": "digitale"
+    },
+    {
+      "id": "economyup-1xoyp6x",
+      "title": "Startup 2026, la top ten dei round e delle exit: dove vanno i grandi investimenti in Italia",
+      "url": "https://www.economyup.it/startup/startup-2026-la-top-ten-dei-round-e-delle-exit-dove-vanno-i-grandi-investimenti-in-italia",
+      "summary": "Nel 2026 tre società hanno raccolto più della metà dei 930 milioni di euro dei dieci maggiori round delle startup italiane. Un quarto fa capo a Exein e sei operazioni hanno un investitore estero alla guida. Tra le exit spicca il debutto di Bending Spoons al Nasdaq e la vendita di PhotonPath L'articolo Startup 2026, la…",
+      "publishedAt": "2026-12-24T09:44:23.000Z",
+      "sourceId": "economyup",
+      "sourceName": "EconomyUp",
+      "category": "strategia"
+    },
+    {
+      "id": "agenda-digitale-1q0huq1",
+      "title": "Il controllo umano degli agenti AI è sempre più difficile, ecco perché",
+      "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/il-controllo-umano-degli-agenti-ai-e-sempre-piu-difficile-ecco-perche",
+      "summary": "Le indagini su Anthropic e OpenAI rivelano quanto sia difficile il controllo degli agenti AI, che svolgono una quota crescente della ricerca sui nuovi modelli. Anche nella cybersicurezza la capacità di individuare problemi cresce più rapidamente di quella di risolverli, mettendo sotto pressione le organizzazioni…",
+      "publishedAt": "2026-12-24T09:31:50.000Z",
+      "sourceId": "agenda-digitale",
+      "sourceName": "Agenda Digitale",
+      "category": "bi"
+    },
+    {
+      "id": "agenda-digitale-15s21lz",
+      "title": "Export di chip, così la stretta Usa mette pressione anche all’UE",
+      "url": "https://www.agendadigitale.eu/infrastrutture/export-di-chip-cosi-la-stretta-usa-mette-pressione-anche-allue",
+      "summary": "Il Congresso Usa ha approvato S. 6088 per frenare la Cina, con scadenze per l’export di chip, il cloud e le macchine per fabbricarli. Se entrerà in vigore, Washington avrà 150 giorni per verificare l’allineamento degli alleati e potrà estendere i controlli ai loro produttori. ASML è esposta, Pechino valuta ritorsioni…",
+      "publishedAt": "2026-12-24T09:28:09.000Z",
+      "sourceId": "agenda-digitale",
+      "sourceName": "Agenda Digitale",
+      "category": "bi"
+    },
+    {
+      "id": "mimit-notizie-l9l2w5",
+      "title": "Net Zero, Urso trasmette alle Regioni il decreto sui Distretti di accelerazione industriale",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/net-zero-urso-trasmette-alle-regioni-il-decreto-sui-distretti-di-accelerazione-industriale",
+      "summary": "La misura sarà inoltre tra i temi al centro del Tavolo Automotive del prossimo 22 gennaio",
+      "publishedAt": "2026-12-24T09:27:31.000Z",
+      "sourceId": "mimit-notizie",
+      "sourceName": "MIMIT — Notizie e stampa",
+      "category": "finanziamenti"
+    },
+    {
+      "id": "01net-14sughg",
+      "title": "Sam Altman propone limiti federali alle capacità dei modelli AI per preservare il controllo umano",
+      "url": "https://www.01net.it/sam-altman-openai-regolamentazione-capacita-ai",
+      "summary": "Il CEO di OpenAI chiede agli Stati Uniti di istituire un’autorità federale con poteri di ispezione e il compito di definire soglie di capacità comuni per i modelli AI più avanzati. Il superamento di queste soglie sarebbe subordinato alla dimostrazione della sicurezza dei sistemi. L'articolo Sam Altman propone limiti…",
+      "publishedAt": "2026-12-24T09:26:54.000Z",
+      "sourceId": "01net",
+      "sourceName": "01net",
+      "category": "digitale"
+    },
+    {
+      "id": "hacker-news-m0xpv3",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle…",
+      "publishedAt": "2026-12-24T09:24:19.000Z",
+      "sourceId": "hacker-news",
+      "sourceName": "The Hacker News",
+      "category": "cyber"
+    },
+    {
+      "id": "hacker-news-1d2soxc",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that…",
+      "publishedAt": "2026-12-24T09:24:16.000Z",
+      "sourceId": "hacker-news",
+      "sourceName": "The Hacker News",
+      "category": "cyber"
+    },
+    {
+      "id": "agenda-digitale-nlomtq",
+      "title": "Quando l’AI compie azioni, verificarne le risposte non basta",
+      "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/quando-lai-compie-azioni-verificarne-le-risposte-non-basta",
+      "summary": "Dai sistemi basati su regole al machine learning, fino all’IA generativa e agli agenti, cambiano il funzionamento dei modelli e gli strumenti per verificarli. Il controllo umano richiede competenze, tempo e autorità, oltre a limiti operativi e attenzione agli effetti prodotti nell’uso reale L'articolo Quando l’AI…",
+      "publishedAt": "2026-12-24T09:17:00.000Z",
+      "sourceId": "agenda-digitale",
+      "sourceName": "Agenda Digitale",
+      "category": "bi"
+    },
+    {
+      "id": "diritto-it-n6edus",
+      "title": "Approvata la legge sui caregiver familiari: tutte le novità e i nuovi diritti",
+      "url": "https://www.diritto.it/legge-caregiver-familiari-novita-diritti",
+      "summary": "Profilo Carico assistenziale settimanale Caregiver prevalente convivente Almeno 91 ore Caregiver convivente Da 30 a meno di 91 ore Caregiver non convivente Almeno 30 ore Caregiver convivente o non convivente Da 10 a meno di 30 ore",
+      "publishedAt": "2026-12-24T09:15:16.000Z",
+      "sourceId": "diritto-it",
+      "sourceName": "Diritto.it",
+      "category": "compliance"
+    },
+    {
+      "id": "sole24ore-economia-ool922",
+      "title": "Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno",
+      "url": "https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-AJ2JctvC",
+      "summary": "Erg costruirà due impianti, uno in Basilicata e uno in Sicilia, per un totale di 162 MW; Edison si è assicurata per 15 anni l’intera capacità di un impianto campano da 100 MW che costruirà la spagnola Zelestra; a Valmontone, in provincia di Roma, Sonnedix ha acquistato da Sphera Energy il progetto di un impianto da…",
+      "publishedAt": "2026-12-24T09:02:00.000Z",
+      "sourceId": "sole24ore-economia",
+      "sourceName": "Il Sole 24 Ore — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "economyup-olfxi1",
+      "title": "Un lavoro dopo il carcere, storie di riscatto di chi impara un mestiere per poter rinascere",
+      "url": "https://www.economyup.it/blog/un-lavoro-dopo-il-carcere-storie-di-riscatto-di-chi-impara-un-mestiere-per-poter-rinascere",
+      "summary": "Il Natale è un buon momento per guardare Second Chance, documentario che racconta cosa significa imparare un mestiere durante la detenzione. Dai corsi di Cisco ai laboratori di Linkem, anche le imprese con la formazione in carcere possono offrire una seconda possibilità a chi ha sbagliato L'articolo Un lavoro dopo il…",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "sourceId": "economyup",
+      "sourceName": "EconomyUp",
+      "category": "strategia"
+    },
+    {
+      "id": "economyup-viteo9",
+      "title": "AI nelle assicurazioni, Liverani (ANIA): “Chi non innova nei prossimi anni uscirà dal mercato”",
+      "url": "https://www.economyup.it/fintech/insurtech/ai-nel-settore-assicurativo-la-sfida-di-ania-su-prevenzione-e-rischi",
+      "summary": "Giovanni Liverani, presidente di ANIA e cofondatore di Genertel, richiama le compagnie alla responsabilità di innovare: in 3-4 anni intelligenza artificiale e dati comportamentali trasformeranno pricing e prevenzione, mentre l'Italia deve colmare i ritardi su previdenza, Long-Term Care e catastrofi naturali L'articolo…",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "sourceId": "economyup",
+      "sourceName": "EconomyUp",
+      "category": "strategia"
+    },
+    {
+      "id": "agenda-digitale-13l3ppb",
+      "title": "Agentic commerce, il preventivo non basta più: conta entrare nella lista dell’AI",
+      "url": "https://www.agendadigitale.eu/mercati-digitali/agentic-commerce-il-preventivo-non-basta-piu-conta-entrare-nella-lista-dellai",
+      "summary": "Gli agenti AI possono contattare più fornitori e raccogliere prezzi in pochi istanti, ma la scelta delle imprese da interpellare anticipa la concorrenza vera e propria. Per professionisti e clienti emergono nuove domande su trasparenza, costi delle richieste e confrontabilità di servizi ancora da definire L'articolo…",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "sourceId": "agenda-digitale",
+      "sourceName": "Agenda Digitale",
+      "category": "bi"
+    },
+    {
+      "id": "cybersecurity360-bi9eea",
+      "title": "Mamma ho perso il controllo!",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/mamma-ho-perso-il-controllo",
+      "summary": "Mantenere la capacità di controllare asset e strumenti impiegati nella gestione della sicurezza cyber dell'organizzazione è un must-have fondamentale, soprattutto con una frontiera tecnologica in costante evoluzione, per essere in grado di esercitare decisioni responsabili di governance L'articolo Mamma ho perso il…",
+      "publishedAt": "2026-12-24T08:52:35.000Z",
+      "sourceId": "cybersecurity360",
+      "sourceName": "Cybersecurity360",
+      "category": "cyber"
+    },
+    {
+      "id": "industry4business-l6bksf",
+      "title": "Milleproroghe 2027: dal Fondo di garanzia alla ZES ecco le misure per le imprese",
+      "url": "https://www.innovationpost.it/attualita/incentivi/milleproroghe-2027-dal-fondo-di-garanzia-alla-zes-ecco-le-misure-per-le-imprese",
+      "summary": "Il Milleproroghe 2027 estende al 31 marzo le regole del Fondo di garanzia Pmi, dimezza il preavviso per l'export di rottami e sposta al 5 gennaio il termine per le spese ZES 2026. Novità anche per lavoro, appalti, bilanci e space economy. Nel CdM pre-natalizio anche il via libera definitivo ai decreti su Cyber…",
+      "publishedAt": "2026-12-24T08:34:45.000Z",
+      "sourceId": "industry4business",
+      "sourceName": "Industry4Business",
+      "category": "digitale"
+    },
+    {
+      "id": "pmi-finanziamenti-1h8tiyg",
+      "title": "Aiuti PAC, la Corte UE tutela le società agricole dei gruppi d’impresa",
+      "url": "https://www.pmi.it/economia/finanziamenti/506379/aiuti-pac-la-corte-ue-tutela-le-societa-agricole-dei-gruppi-dimpresa.html",
+      "summary": "L’agricoltore attivo si valuta sulla società che presenta la domanda: i requisiti in Italia, la soglia dei 5mila euro e i casi in cui gli aiuti non spettano",
+      "publishedAt": "2026-12-24T08:27:06.000Z",
+      "sourceId": "pmi-finanziamenti",
+      "sourceName": "PMI.it — Finanziamenti",
+      "category": "finanziamenti"
+    },
+    {
+      "id": "cybersecitalia-19iqpjj",
+      "title": "Interpol, contro le frodi cyber l’Operazione HAECHI VII identifica 5.760 sospettati e sequestra 142 milioni di dollari",
+      "url": "https://www.cybersecitalia.it/interpol-loperazione-haechi-vii-identifica-5-760-sospettati-e-sequestra-142-milioni-di-dollari-contro-le-frodi-cyber/74270",
+      "summary": "Nell’Operazione, coordinata dall’Interpol, coinvolti 48 Paesi. Blocco per circa 163mila conti bancari e congelamento di 50 portafogli di criptovalute. “L’identificazione di 5760 sospettati, il sequestro di 142 milioni di dollari, il blocco per circa 163mila conti bancari e il congelamento di 50 portafogli di…",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "sourceId": "cybersecitalia",
+      "sourceName": "Cybersec Italia",
+      "category": "cyber"
+    },
+    {
+      "id": "esgnews-1hn1725",
+      "title": "Papa Leone XIV, dalla guerra all’IA: gli interventi del 2026 sulla sostenibilità",
+      "url": "https://esgnews.it/social/papa-leone-xiv-sostenibilita",
+      "summary": "Papa Leone XIV chiede regole vincolanti sulle armi autonome e tutele per chi rischia di perdere il lavoro con l’intelligenza artificiale. Nell’enciclica Magnifica Humanitas invita anche a misurare lo sviluppo oltre il PIL, … L'articolo Papa Leone XIV, dalla guerra all’IA: gli interventi del 2026 sulla sostenibilità…",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "sourceId": "esgnews",
+      "sourceName": "ESG News",
+      "category": "compliance"
+    },
+    {
+      "id": "governo-a0gvls",
+      "title": "President Meloni’s season’s greetings at Palazzo Chigi",
+      "url": "https://www.governo.it/it/node/33363",
+      "summary": "The traditional greetings ceremony, in which President of the Council of Ministers Giorgia Meloni conveys her best wishes to Presidency staff, took place in Palazzo Chigi’s Courtyard of Honour today. Lingua Inglese Immagini Album :&nbsp; Rome, 22/12/2026 – The season’s greetings event in Palazzo Chigi’s Courtyard of…",
+      "publishedAt": "2026-12-24T07:37:38.000Z",
+      "sourceId": "governo",
+      "sourceName": "Governo italiano",
+      "category": "compliance"
+    },
+    {
+      "id": "firstonline-1c07zsd",
+      "title": "Guerra, scatta la tregua di Natale tra Russia e Ucraina: violento raid di Putin prima del cessate il fuoco. E Papa Leone chiama Zelensky",
+      "url": "https://www.firstonline.info/guerra-scatta-la-tregua-di-natale-tra-russia-e-ucraina-violento-raid-di-putin-prima-del-cessate-il-fuoco-e-papa-leone-chiama-zelensky",
+      "summary": "Una pioggia di missili e droni russi si è abbattuta su Kiev e Zaporizhzhia, poco prima dell'entrata in vigore del primo dei cessate il fuoco di due giorni tra Russia e Ucraina per il periodo festivo. Telefonata tra Zelensky e Papa Leone, il quale ha auspicato che la tregua di Natale apra a una vera de-escalation. Le…",
+      "publishedAt": "2026-12-24T07:32:27.000Z",
+      "sourceId": "firstonline",
+      "sourceName": "FIRSTonline",
+      "category": "economia"
+    },
+    {
+      "id": "sole24ore-economia-jvy347",
+      "title": "Fomas, shopping hi tech e investimenti in corsa",
+      "url": "https://www.ilsole24ore.com/art/fomas-shopping-hi-tech-e-investimenti-corsa-AJyCjJvC",
+      "summary": "«E’ un modo per accelerare in un settore in corsa, acquisendo know how e tecnologie che diversamente avremmo impiegato anni a sviluppare al nostro interno». Per Jacopo Guzzoni, presidente e...",
+      "publishedAt": "2026-12-24T07:15:01.000Z",
+      "sourceId": "sole24ore-economia",
+      "sourceName": "Il Sole 24 Ore — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "cybersecurity360-1p05p1m",
+      "title": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/cyber-attacchi-e-escalation-e-il-2027-si-annuncia-terribile-ecco-perche",
+      "summary": "I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono sommerse. Idem gli esperti. Che ci aspetta? L'articolo Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché proviene da Cyber…",
+      "publishedAt": "2026-12-24T07:14:00.000Z",
+      "sourceId": "cybersecurity360",
+      "sourceName": "Cybersecurity360",
+      "category": "cyber"
+    },
+    {
+      "id": "corcom-1q0x8qq",
+      "title": "SIM solo dati TIM Business: 100 Giga in 5G fino a 2 Gbps a 7,99 euro al mese",
+      "url": "https://www.corrierecomunicazioni.it/digital-economy/sim-solo-dati-100-giga-5g-tim-business",
+      "summary": "Una SIM solo dati con 100 Giga in 5G ULTRA e velocità in download fino a 2 Gbps, proposta a 7,99 euro al mese in promozione. L'offerta è destinata ai dispositivi aziendali e comprende anche la navigazione nel Regno Unito e in Svizzera, oltre che nell'Unione Europea L'articolo SIM solo dati TIM Business: 100 Giga in 5G…",
+      "publishedAt": "2026-12-24T06:33:00.000Z",
+      "sourceId": "corcom",
+      "sourceName": "CorCom",
+      "category": "digitale"
+    },
+    {
+      "id": "help-net-security-eekrky",
+      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report",
+      "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between…",
+      "publishedAt": "2026-12-24T06:00:09.000Z",
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "category": "cyber"
+    },
+    {
+      "id": "corcom-1vgd4ay",
+      "title": "Buon Natale ai lettori di CorCom!",
+      "url": "https://www.corrierecomunicazioni.it/digital-economy/buon-natale-ai-lettori-di-corcom-2",
+      "summary": "Gli auguri della redazione a chi ci segue ogni giorno contribuendo a fare di CorCom un punto di incontro e di confronto per il mondo delle telecomunicazioni e del digitale. Le pubblicazioni riprenderanno il 28 dicembre L'articolo Buon Natale ai lettori di CorCom! proviene da CorCom .",
+      "publishedAt": "2026-12-24T06:00:00.000Z",
+      "sourceId": "corcom",
+      "sourceName": "CorCom",
+      "category": "digitale"
+    },
+    {
+      "id": "help-net-security-1vjf3l",
+      "title": "Healthcare has the worst record on identity recovery testing",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection",
+      "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall…",
+      "publishedAt": "2026-12-24T05:30:29.000Z",
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "category": "cyber"
+    },
+    {
+      "id": "commercialista-telematico-ypdza6",
+      "title": "Adeguati assetti dopo il D.Lgs. 47/2026: obblighi, controlli e strumenti operativi per le PMI (con check list e KIT operativo)",
+      "url": "https://www.commercialistatelematico.com/articoli/2026/12/adeguati-assetti-dlgs-47-2026-obblighi-controlli-pmi.html",
+      "summary": "Un'impresa in utile può trovarsi improvvisamente senza liquidità. Alla luce del D.Lgs. 47/2026, analizziamo gli obblighi relativi agli adeguati assetti, le responsabilità degli amministratori e i controlli da attivare. Un caso numerico e un programma di lavoro in 90 giorni aiutano il commercialista a tradurre la…",
+      "publishedAt": "2026-12-24T05:07:00.000Z",
+      "sourceId": "commercialista-telematico",
+      "sourceName": "Commercialista Telematico",
+      "category": "fiscale"
+    },
+    {
+      "id": "commercialista-telematico-fytemm",
+      "title": "Deducibilità delle sponsorizzazioni sportive: come evitare contestazioni fiscali (con check list operativa)",
+      "url": "https://www.commercialistatelematico.com/articoli/2026/12/deducibilita-delle-sponsorizzazioni-sportive.html",
+      "summary": "Deducibilità delle sponsorizzazioni sportive dilettantistiche: la disciplina agevolativa fino a 200.000 euro annui, i limiti ai poteri di accertamento dell'Agenzia delle Entrate e l'importanza della prova dell'effettiva attività pubblicitaria. Come gestire contratti, fatture e documentazione per prevenire…",
+      "publishedAt": "2026-12-24T05:04:45.000Z",
+      "sourceId": "commercialista-telematico",
+      "sourceName": "Commercialista Telematico",
+      "category": "fiscale"
+    },
+    {
+      "id": "commercialista-telematico-1dl2b03",
+      "title": "Compensazione IRES nel consolidato fiscale: senza visto per gli acconti prima dell’opzione (con check list operativa e prospetto di riconciliazione))",
+      "url": "https://www.commercialistatelematico.com/articoli/2026/12/compensazione-ires-consolidato-fiscale-visto-conformita.html",
+      "summary": "La compensazione IRES effettuata dalle singole società prima dell’opzione per il consolidato fiscale mantiene natura verticale, anche se la tassazione di gruppo decorre dall’inizio dello stesso periodo d’imposta. L’Agenzia delle Entrate chiarisce quando occorre il doppio visto di conformità per le eccedenze trasferite…",
+      "publishedAt": "2026-12-24T05:02:24.000Z",
+      "sourceId": "commercialista-telematico",
+      "sourceName": "Commercialista Telematico",
+      "category": "fiscale"
+    },
+    {
+      "id": "commercialista-telematico-skgjis",
+      "title": "Responsabilità del commercialista se il cliente non collabora: come tutelarsi – rubrica: Patti Chiari – con check list e facsimili",
+      "url": "https://www.commercialistatelematico.com/articoli/2026/12/responsabilita-del-commercialista-cliente-inadempiente.html",
+      "summary": "Quali responsabilità rischia il commercialista quando il cliente non consegna i documenti o disattende le indicazioni ricevute? Solleciti tempestivi, comunicazione dei rischi, concorso di colpa e rinuncia al mandato: come tutelare lo studio professionale nel rispetto delle norme civilistiche e deontologiche. Allegati:…",
+      "publishedAt": "2026-12-24T05:01:33.000Z",
+      "sourceId": "commercialista-telematico",
+      "sourceName": "Commercialista Telematico",
+      "category": "fiscale"
+    },
+    {
+      "id": "help-net-security-1qkz0ez",
+      "title": "Mobile phishing on employee devices is up 380%",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices",
+      "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices…",
+      "publishedAt": "2026-12-24T05:00:27.000Z",
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "category": "cyber"
+    },
+    {
+      "id": "01net-1nxir6n",
+      "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
+      "url": "https://www.01net.it/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement",
+      "summary": "Nx gives stablecoins safe passage across 30 blockchains, and ecosystems a design they can useDES MOINES, Iowa--(BUSINESS WIRE)--Brale today announced the launch of Nx, a protocol that clears stablecoin transfers in real time using post-quantum signatur... L'articolo Brale Launches Nx, a Post-Quantum Protocol for…",
+      "publishedAt": "2026-12-24T04:57:00.000Z",
+      "sourceId": "01net",
+      "sourceName": "01net",
+      "category": "digitale"
+    },
+    {
+      "id": "italia-oggi-1yuyt9n",
+      "title": "Il Giappone investirà 380 mld in cinque anni per la difesa",
+      "url": "https://www.italiaoggi.it/economia-e-politica/opinioni/il-giappone-investira-380-mld-in-cinque-anni-per-la-difesa-wh1fsyws",
+      "summary": "",
+      "publishedAt": "2026-12-24T04:30:00.000Z",
+      "sourceId": "italia-oggi",
+      "sourceName": "Italia Oggi",
+      "category": "fiscale"
+    },
+    {
+      "id": "sole24ore-norme-1z04kng",
+      "title": "Auto aziendali, dalle tabelle Aci aumento fino all’8% dei costi chilometrici",
+      "url": "https://www.ilsole24ore.com/art/auto-aziendali-tabelle-aci-aumento-fino-all-8percento-costi-chilometrici-AJtdVkvC",
+      "summary": "Rincari più elevati per elettriche e diesel. La maggiorazione per optional e allestimenti porta l’aggravio fino al 14 per cento",
+      "publishedAt": "2026-12-24T04:08:00.000Z",
+      "sourceId": "sole24ore-norme",
+      "sourceName": "Il Sole 24 Ore — Norme e Tributi",
+      "category": "fiscale"
+    },
+    {
+      "id": "sole24ore-economia-1xvzka0",
+      "title": "Amenduni diversifica nell’inox, rilevata Tis",
+      "url": "https://www.ilsole24ore.com/art/amenduni-diversifica-nell-inox-rilevata-tis-AJ441ivC",
+      "summary": "Operazione da 15 milioni, focus su prodotti di nicchiaad alto valore aggiunto",
+      "publishedAt": "2026-12-24T04:06:00.000Z",
+      "sourceId": "sole24ore-economia",
+      "sourceName": "Il Sole 24 Ore — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "sole24ore-norme-phccu4",
+      "title": "#CommercialistiChef, 35 professionisti uniti nella beneficenza in cucina",
+      "url": "https://www.ilsole24ore.com/art/commercialistichef-35-professionisti-uniti-beneficenza-cucina-AJid4VvC",
+      "summary": "Quinta tappa del progetto che mostra il volto più personale degli esperti di fisco e contabilità",
+      "publishedAt": "2026-12-24T04:04:13.000Z",
+      "sourceId": "sole24ore-norme",
+      "sourceName": "Il Sole 24 Ore — Norme e Tributi",
+      "category": "fiscale"
+    },
+    {
+      "id": "sole24ore-norme-1598hgz",
+      "title": "Dal Csm: rinviare di un anno il debutto del gip collegiale",
+      "url": "https://www.ilsole24ore.com/art/dal-csm-rinviare-un-anno-debutto-gip-collegiale-AJbAHhvC",
+      "summary": "Pesano le carenze degli organici e l’assenza di chiarimenti normativi",
+      "publishedAt": "2026-12-24T04:02:01.000Z",
+      "sourceId": "sole24ore-norme",
+      "sourceName": "Il Sole 24 Ore — Norme e Tributi",
+      "category": "fiscale"
+    },
+    {
+      "id": "esg360-1ar3lz3",
+      "title": "Gestione rifiuti e qualità della differenziata: Hera punta sull’Intelligenza artificiale",
+      "url": "https://www.esg360.it/smart-city/gestione-rifiuti-e-qualita-della-differenziata-hera-punta-sullintelligenza-artificiale",
+      "summary": "Con la nuova Control Room di Granarolo dell’Emilia, Hera integra intelligenza artificiale e analisi dei dati per monitorare in tempo reale la raccolta dei rifiuti, ottimizzare lo svuotamento dei cassonetti, migliorare la qualità della differenziata e rendere più efficienti i servizi ambientali urbani The post Gestione…",
+      "publishedAt": "2026-12-24T03:20:00.000Z",
+      "sourceId": "esg360",
+      "sourceName": "ESG360",
+      "category": "compliance"
+    },
+    {
+      "id": "sole24ore-economia-109gyjv",
+      "title": "Ibg (Pepsi Cola) avvia la nuova linea R-Pet",
+      "url": "https://www.ilsole24ore.com/art/ibg-pepsi-cola-avvia-nuova-linea-r-pet-AJNygRvC",
+      "summary": "Ibg SpA, l’azienda con stabilimento a Buccino (Salerno) che produce, imbottiglia e distribuisce al Sud Pepsi Cola e Chinotto Neri, sta completando investimenti per 23 milioni, spalmati su sette anni...",
+      "publishedAt": "2026-12-24T03:02:01.000Z",
+      "sourceId": "sole24ore-economia",
+      "sourceName": "Il Sole 24 Ore — Economia",
+      "category": "economia"
+    },
+    {
+      "id": "01net-edtt9v",
+      "title": "Faraday Future (NASDAQ:FFAI) Announces 1-for-80 Reverse Stock Split Effective at the Open of Trading on December 29, 2026",
+      "url": "https://www.01net.it/faraday-future-nasdaqffai-announces-1-for-80-reverse-stock-split-effective-at-the-open-of-trading-on-december-29-2026",
+      "summary": "LOS ANGELES--(BUSINESS WIRE)--Faraday Future Intelligent Electric Inc. (NASDAQ: FFAI) (“Faraday Future,” “FF” or the “Company”), a California-based global Embodied AI (EAI) ecosystem company, announced today that it will effect a 1-for-80 reverse split... L'articolo Faraday Future (NASDAQ:FFAI) Announces 1-for-80…",
+      "publishedAt": "2026-12-24T01:00:00.000Z",
+      "sourceId": "01net",
+      "sourceName": "01net",
+      "category": "digitale"
+    },
+    {
+      "id": "governo-a0gvlr",
+      "title": "Statement by the Leaders of the E5 and the EU",
+      "url": "https://www.governo.it/it/node/33362",
+      "summary": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission We welcome…",
+      "publishedAt": "2026-12-24T00:30:08.000Z",
+      "sourceId": "governo",
+      "sourceName": "Governo italiano",
+      "category": "compliance"
     },
     {
       "id": "ansa-pmi-sraxey",
@@ -24,103 +954,13 @@
       "category": "economia"
     },
     {
-      "id": "startupbusiness-1r4y147",
-      "title": "Trump firma il Farm Bill, parmesan diventa un nome comune: i rischi per il made in Italy",
-      "url": "https://www.startupbusiness.it/trump-firma-il-farm-bill-parmesan-diventa-un-nome-comune-i-rischi-per-il-made-in-italy/228521",
-      "summary": "(Adnkronos) - Il presidente Usa Donald Trump ha firmato il Farm Bill, il primo piano quinquennale completo per l'agricoltura statunitense dal 2018. La legislazione vale circa 1.400 miliardi di dollari in dieci anni e...",
-      "publishedAt": "2026-12-23T22:53:38.000Z",
-      "sourceId": "startupbusiness",
-      "sourceName": "Startupbusiness",
-      "category": "strategia"
-    },
-    {
-      "id": "01net-1vfidbc",
-      "title": "Riassunto: TestMu AI lancia Revocation Assurance per testare se gli agenti di AI si fermano quando viene revocato loro l’accesso",
-      "url": "https://www.01net.it/riassunto-testmu-ai-lancia-revocation-assurance-per-testare-se-gli-agenti-di-ai-si-fermano-quando-viene-revocato-loro-laccesso",
-      "summary": "La nuova funzionalità Agent Assurance revoca una test key tra due richieste, poi verifica l'eventuale presenza di input passati dopo la chiusura dell'accesso nel registro stesso del sistema targetSAN FRANCISCO e NOIDA, India--(BUSINESS WIRE)--TestMu A... L'articolo Riassunto: TestMu AI lancia Revocation Assurance per…",
-      "publishedAt": "2026-12-23T22:36:00.000Z",
-      "sourceId": "01net",
-      "sourceName": "01net",
-      "category": "digitale"
-    },
-    {
-      "id": "01net-1am3zwd",
-      "title": "Payward and Citi Collaborate to Simplify Money Movement for U.S. Krak Customers",
-      "url": "https://www.01net.it/payward-and-citi-collaborate-to-simplify-money-movement-for-u-s-krak-customers",
-      "summary": "Integration of Citi’s Virtual Account Wallet solution into Payward’s global money app, Krak, enables direct bank account funding, simpler transfers and streamlined multi-rail settlementNEW YORK & CHEYENNE, Wyo.--(BUSINESS WIRE)--Payward, the unified fi... L'articolo Payward and Citi Collaborate to Simplify Money…",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "sourceId": "01net",
-      "sourceName": "01net",
-      "category": "digitale"
-    },
-    {
-      "id": "startupbusiness-10fup9f",
-      "title": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim",
-      "url": "https://www.startupbusiness.it/onu-assemblea-generale-nomina-catherine-pollard-segretaria-generale-ad-interim/228515",
-      "summary": "(Adnkronos) - La diplomatica guyanese, Catherine Pollard, è stata nominata ufficialmente segretaria generale ad interim delle Nazioni Unite per il periodo dal 1 gennaio al 28 febbraio 2027. L'Assemblea generale dell'Onu...",
-      "publishedAt": "2026-12-23T21:57:37.000Z",
-      "sourceId": "startupbusiness",
-      "sourceName": "Startupbusiness",
-      "category": "strategia"
-    },
-    {
-      "id": "startupbusiness-1kwyayy",
-      "title": "Getta gemelline di 3 mesi dell’ex compagna dalla finestra, orrore in Francia",
-      "url": "https://www.startupbusiness.it/getta-gemelline-di-3-mesi-dellex-compagna-dalla-finestra-orrore-in-francia/228517",
-      "summary": "(Adnkronos) - Orrore a Pantin, nella periferia di Parigi, dove un uomo di 48 anni ha gettato da una finestra al terzo piano le due gemelline di tre mesi della sua ex compagna. Le bambine sono in condizioni disperate...",
-      "publishedAt": "2026-12-23T21:39:27.000Z",
-      "sourceId": "startupbusiness",
-      "sourceName": "Startupbusiness",
-      "category": "strategia"
-    },
-    {
-      "id": "startupbusiness-1dgd7n4",
-      "title": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: “Sia l’inizio della de-escalation”",
-      "url": "https://www.startupbusiness.it/ucraina-russia-tregua-di-natale-in-vigore-telefonata-tra-papa-leone-xiv-e-zelensky-sia-linizio-della-de-escalation/228519",
-      "summary": "(Adnkronos) - E' in vigore la tregua di Natale tra Russia e Ucraina. Il cessate il fuoco durerà 48 ore, terminando alle 22:01 ora italiana del 25 dicembre 2026, per poi riprendere alle 22 del 30 dicembre fino alle 22...",
-      "publishedAt": "2026-12-23T21:05:00.000Z",
-      "sourceId": "startupbusiness",
-      "sourceName": "Startupbusiness",
-      "category": "strategia"
-    },
-    {
-      "id": "bleeping-computer-gyxzon",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "publishedAt": "2026-12-23T20:56:29.000Z",
-      "sourceId": "bleeping-computer",
-      "sourceName": "BleepingComputer",
-      "category": "cyber"
-    },
-    {
-      "id": "pmi-it-1chy7vl",
-      "title": "Debiti INPS, salgono interessi sulle rate e sanzioni sui contributi",
-      "url": "https://www.pmi.it/economia/lavoro/390723/sanzioni-e-interessi-sui-contributi-inps-tassi-aggiornati.html",
-      "summary": "Dal 23 dicembre rateazioni INPS al 4,90% e sanzioni per omissione all’8,40%: quanto costa regolarizzare i contributi arretrati e quali tassi salgono nel 2027.",
-      "publishedAt": "2026-12-23T20:55:19.000Z",
-      "sourceId": "pmi-it",
-      "sourceName": "PMI.it",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "01net-p4ro5w",
-      "title": "Insurity’s Ratio Content & Rating Engine Delivers Small Commercial General Liability and BOP Rating in Less Than a Second",
-      "url": "https://www.01net.it/insuritys-ratio-content-rating-engine-delivers-small-commercial-general-liability-and-bop-rating-in-less-than-a-second",
-      "summary": "Ratio Content & Rating Engine delivers the speed carriers need to quote high volumes of small commercial business without sacrificing product logic behind each policyHARTFORD, Conn.--(BUSINESS WIRE)--Insurity, a provider of software and analytics f... L'articolo Insurity’s Ratio Content & Rating Engine Delivers Small…",
-      "publishedAt": "2026-12-23T20:37:00.000Z",
-      "sourceId": "01net",
-      "sourceName": "01net",
-      "category": "digitale"
-    },
-    {
-      "id": "bleeping-computer-1v555al",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "publishedAt": "2026-12-23T20:19:22.000Z",
-      "sourceId": "bleeping-computer",
-      "sourceName": "BleepingComputer",
+      "id": "dark-reading-12kpecv",
+      "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "publishedAt": "2026-12-23T22:51:14.000Z",
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
       "category": "cyber"
     },
     {
@@ -131,16 +971,6 @@
       "publishedAt": "2026-12-23T20:00:16.000Z",
       "sourceId": "dark-reading",
       "sourceName": "Dark Reading",
-      "category": "cyber"
-    },
-    {
-      "id": "hacker-news-1lletog",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15,…",
-      "publishedAt": "2026-12-23T19:36:16.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "The Hacker News",
       "category": "cyber"
     },
     {
@@ -164,74 +994,14 @@
       "category": "bi"
     },
     {
-      "id": "bleeping-computer-1nl35zf",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "publishedAt": "2026-12-23T18:33:14.000Z",
-      "sourceId": "bleeping-computer",
-      "sourceName": "BleepingComputer",
-      "category": "cyber"
-    },
-    {
-      "id": "ansa-pmi-o9yfbf",
-      "title": "Manovra: gestione finanziaria Fondo nuovi nati all'Inps, salta Cdp +Rpt+",
-      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/23/manovra-gestione-finanziaria-fondo-nuovi-nati-allinps-salta-cdp-rpt_8bd11506-7158-44de-b64d-81375a3f3e20.html",
-      "summary": "(ANSA) - ROMA, 23 DIC - La gestione finanziaria del Fondo Valore nuovi nati sarà affidata all'Inps e non più a Cdp, come inizialmente previsto. La modifica è arrivata con l'approvazione di un emendamento alla manovra presentato da Luigi Marattin con il quale la gestione finanziaria delle risorse del Fondo viene…",
-      "publishedAt": "2026-12-23T17:57:37.000Z",
-      "sourceId": "ansa-pmi",
-      "sourceName": "ANSA — PMI",
-      "category": "economia"
-    },
-    {
-      "id": "ansa-pmi-c5veih",
-      "title": "Facciata Camera commercio Firenze si accende con 'F-Litghts Up'",
-      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/23/facciata-camera-commercio-firenze-si-accende-con-f-litghts-up_1e2211b6-67fa-47a8-a092-cca8070fc18b.html",
-      "summary": "(ANSA) - FIRENZE, 23 DIC - La memoria dell'alluvione del 1966, la solidarietà e la capacità di rinascere diventano protagoniste di un nuovo spettacolo di luce nel cuore di Firenze: si accende sulla facciata della Camera di commercio di Firenze 'L'arte di Rinascere', a partire dal 23 dicembre e fino al 6 gennaio del…",
-      "publishedAt": "2026-12-23T17:45:51.000Z",
-      "sourceId": "ansa-pmi",
-      "sourceName": "ANSA — PMI",
-      "category": "economia"
-    },
-    {
-      "id": "bleeping-computer-36avhv",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "publishedAt": "2026-12-23T17:40:49.000Z",
-      "sourceId": "bleeping-computer",
-      "sourceName": "BleepingComputer",
-      "category": "cyber"
-    },
-    {
-      "id": "sole24ore-economia-1ekd1ma",
-      "title": "Cresce l’allarme sulle fabbriche Stellantis, pressing in vista del tavolo auto a gennaio",
-      "url": "https://www.ilsole24ore.com/art/cresce-l-allarme-fabbriche-stellantis-pressing-vista-tavolo-auto-gennaio-AJDJuGvC",
-      "summary": "I presidenti di Piemonte (Cirio) e Molise (Roberti) incontrano il ministro Urso per confrontarsi sulle incognite per Mirafori e Termoli - Anfia, Unrae, Federauto e Motus-E scrivono al Governo: «Nessuna misura nella Manovra a sostegno del settore in una fase critica»",
-      "publishedAt": "2026-12-23T17:29:44.000Z",
-      "sourceId": "sole24ore-economia",
-      "sourceName": "Il Sole 24 Ore — Economia",
-      "category": "economia"
-    },
-    {
-      "id": "ansa-pmi-vt5dn",
-      "title": "Manovra: gestione finanziaria Fondo nuovi nati all'Inps, salta Cdp",
-      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/23/manovra-gestione-finanziaria-fondo-nuovi-nati-allinps-salta-cdp_e730f9d1-71b5-443f-88b4-432d17487f6c.html",
-      "summary": "(ANSA) - ROMA, 23 DIC - La gestione finanziaria del Fondo Valore nuovi nati sarà affidata all'Inps e non più a Cdp, come inizialmente previsto. La modifica è arrivata con l'approvazione di due emendamenti identici alla manovra (presentati da Luigi Marattin del Misto e Ettore Rosato di Azione) con i quali la gestione…",
-      "publishedAt": "2026-12-23T17:24:41.000Z",
-      "sourceId": "ansa-pmi",
-      "sourceName": "ANSA — PMI",
-      "category": "economia"
-    },
-    {
-      "id": "dark-reading-1ruxsss",
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
-      "publishedAt": "2026-12-23T17:05:31.000Z",
-      "sourceId": "dark-reading",
-      "sourceName": "Dark Reading",
-      "category": "cyber"
+      "id": "commissione-ue-12k9xgv",
+      "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of…",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
+      "summary": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+      "publishedAt": "2026-12-23T17:33:49.000Z",
+      "sourceId": "commissione-ue",
+      "sourceName": "Commissione europea — Press corner",
+      "category": "finanziamenti"
     },
     {
       "id": "cybersecurity360-c420ow",
@@ -244,16 +1014,6 @@
       "category": "cyber"
     },
     {
-      "id": "hacker-news-1s9bb66",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending…",
-      "publishedAt": "2026-12-23T16:50:51.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "The Hacker News",
-      "category": "cyber"
-    },
-    {
       "id": "diritto-it-1uf9yhf",
       "title": "Responsabilità dei magistrati: più tutele per i cittadini danneggiati",
       "url": "https://www.diritto.it/responsabilita-dei-magistrati-proposta-legge",
@@ -261,26 +1021,6 @@
       "publishedAt": "2026-12-23T16:49:51.000Z",
       "sourceId": "diritto-it",
       "sourceName": "Diritto.it",
-      "category": "compliance"
-    },
-    {
-      "id": "firstonline-b3fxkm",
-      "title": "Borse 23 dicembre: il calo del petrolio spinge il rally di Natale dell’Europa e anche Wall Street rimbalza. A Milano Stellantis rialza la testa",
-      "url": "https://www.firstonline.info/borse-23-dicembre-il-calo-del-petrolio-spinge-il-rally-di-natale-delleuropa-e-anche-wall-street-rimbalza-a-milano-stellantis-rialza-la-testa",
-      "summary": "Il piano Filosa per rilanciare la redditività di Stellantis anche a costo di tagli produttivi piace al mercato. In rosso Banca Ifis dopo l’esclusiva per la vendita del portafoglio Npl. Il successo della missione Starship Flight 16 fa volare SpaceX sul Nasdaq. Greggio in deciso calo dopo l'incontro Trump-Eisenkot…",
-      "publishedAt": "2026-12-23T16:49:29.000Z",
-      "sourceId": "firstonline",
-      "sourceName": "FIRSTonline",
-      "category": "economia"
-    },
-    {
-      "id": "governo-1pyyu02",
-      "title": "Il Sottosegretario Mantovano a Caivano per l'avvio dei lavori di riqualificazione al Parco Verde",
-      "url": "https://www.governo.it/it/media/il-sottosegretario-mantovano-caivano-lavvio-dei-lavori-di-riqualificazione-al-parco-verde",
-      "summary": "Il Sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano, è stato questa mattina in visita al quartiere Parco Verde di Caivano, in occasione dell'avvio dei lavori di riqualificazione degli edifici residenziali di proprietà del Comune. Lo hanno accompagnato il Commissario straordinario per gli interventi…",
-      "publishedAt": "2026-12-23T16:44:42.000Z",
-      "sourceId": "governo",
-      "sourceName": "Governo italiano",
       "category": "compliance"
     },
     {
@@ -314,126 +1054,6 @@
       "category": "compliance"
     },
     {
-      "id": "diritto-it-nbb9y7",
-      "title": "Condono edilizio 2027: chi può beneficiarne, costi e scadenze",
-      "url": "https://www.diritto.it/condono-edilizio-2027-requisiti-costi-scadenze",
-      "summary": "Condono originario Coefficiente di rivalutazione Percentuale applicata 1985 3,011 50% 1994 1,785 30% 2003 1,478 20% Condono Contributo straordinario Condono 1985 1.505,50 euro Condono 1994 535,50 euro Condono 2003 295,60 euro",
-      "publishedAt": "2026-12-23T16:13:29.000Z",
-      "sourceId": "diritto-it",
-      "sourceName": "Diritto.it",
-      "category": "compliance"
-    },
-    {
-      "id": "hacker-news-1aih1af",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users…",
-      "publishedAt": "2026-12-23T16:09:00.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "The Hacker News",
-      "category": "cyber"
-    },
-    {
-      "id": "economyup-1d66hcs",
-      "title": "2027, bolla o non bolla AI? Che cosa ci insegna la crisi delle internet company del 2000",
-      "url": "https://www.economyup.it/innovazione/bolla-ai-forse-si-ma-non-ferma-la-tecnologia-come-ci-insegna-il-crollo-delle-internet-company-del-2000",
-      "summary": "Dopo settimane di montagne russe a Wall Street, la domanda resta la stessa: sta per scoppiare la bolla dell'intelligenza artificiale? Si avvicina la fine di una promessa? Non è detto. La bolla Internet del 2000 ci ricorda che finanza e industria non sono la stessa cosa: si possono sbagliare le valutazioni, ma la…",
-      "publishedAt": "2026-12-23T16:07:40.000Z",
-      "sourceId": "economyup",
-      "sourceName": "EconomyUp",
-      "category": "strategia"
-    },
-    {
-      "id": "ai4business-djt2qf",
-      "title": "Agenti AI: la nuova costituzione di Claude",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/agenti-ai-la-nuova-costituzione-di-claude",
-      "summary": "La seconda versione afferma come un agente deve trattare ordini e approvazioni che arrivano da altri agenti. Somiglia a un manuale per i dipendenti . La system card di Opus 5.6 racconta che cosa succede quando l'autorità è incerta: 19 agenti e 80 messaggi per fermare una modifica già decisa. Alle aziende tocca…",
-      "publishedAt": "2026-12-23T16:05:45.000Z",
-      "sourceId": "ai4business",
-      "sourceName": "AI4Business",
-      "category": "bi"
-    },
-    {
-      "id": "governo-a0gvl0",
-      "title": "Mattei Plan and the Holy See launch Joint Healthcare Training Project",
-      "url": "https://www.governo.it/it/node/33358",
-      "summary": "Today, at Palazzo Borromeo, the seat of the Italian Embassy to the Holy See, four parties signed an agreement to launch a healthcare training project. The signatories were the Mattei Plan Task Force, the Dicastery for Evangelization, Università Cattolica del Sacro Cuore and the Compagnia di San Paolo Foundation. Under…",
-      "publishedAt": "2026-12-23T15:55:49.000Z",
-      "sourceId": "governo",
-      "sourceName": "Governo italiano",
-      "category": "compliance"
-    },
-    {
-      "id": "forbes-italia-w2hhkl",
-      "title": "Ferrero annuncia conti e nuovo cda. Confermata la centralità dell’Italia, investimenti per 125 milioni di euro",
-      "url": "https://forbes.it/2026/12/23/ferrero-conti-cda-italia-investimenti-giovanni-ferrero",
-      "summary": "Il gruppo Ferrero ha annunciato oggi i risultati al 31 agosto 2026, che hanno confermato la sua traiettoria di crescita. Ferrero Spa, la holding a cui fanno capo le attività italiane,... Leggi tutto L’articolo Ferrero annuncia conti e nuovo cda. Confermata la centralità dell’Italia, investimenti per 125 milioni di…",
-      "publishedAt": "2026-12-23T15:55:03.000Z",
-      "sourceId": "forbes-italia",
-      "sourceName": "Forbes Italia",
-      "category": "strategia"
-    },
-    {
-      "id": "ai4business-xzcxjl",
-      "title": "Transizione 5.0, la circolare Mimit chiarisce gli incentivi per l’AI",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/transizione-5-0-la-circolare-mimit-chiarisce-gli-incentivi-per-lai",
-      "summary": "La circolare del 23 dicembre chiarisce l'accesso all'iperammortamento del nuovo Piano Transizione 5.0 per infrastrutture AI, software e rinnovabili. Perizie cumulative e verifiche da remoto semplificano gli adempimenti; i canoni cloud ordinari restano esclusi. La proroga al 2029 è ancora in Parlamento L'articolo…",
-      "publishedAt": "2026-12-23T15:50:42.000Z",
-      "sourceId": "ai4business",
-      "sourceName": "AI4Business",
-      "category": "bi"
-    },
-    {
-      "id": "firstonline-hrewsx",
-      "title": "Banco Bpm, Crédit Agricole frena sul rilancio: “Discussioni concrete a gennaio”",
-      "url": "https://www.firstonline.info/banco-bpm-credit-agricole-frena-sul-rilancio-discussioni-concrete-a-gennaio",
-      "summary": "L'Agricole sottolinea che Bpm non ha fatto pervenire alcun riscontro. \"Sul tavolo c'è una sola offerta finanziaria\". E sul possibile rilancio: \"La nostra proposta remunera ampiamente anche la presunta perdita di contendibilità\" L'articolo Banco Bpm, Crédit Agricole frena sul rilancio: “Discussioni concrete a gennaio”…",
-      "publishedAt": "2026-12-23T15:45:35.000Z",
-      "sourceId": "firstonline",
-      "sourceName": "FIRSTonline",
-      "category": "economia"
-    },
-    {
-      "id": "hacker-news-svp5a8",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view…",
-      "publishedAt": "2026-12-23T15:43:25.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "The Hacker News",
-      "category": "cyber"
-    },
-    {
-      "id": "key4biz-beetck",
-      "title": "Sparkle, via libera della FCC americana alla cessione a MEF e Retelit",
-      "url": "https://www.key4biz.it/sparkle-via-libera-della-fcc-americana-alla-cessione-a-mef-e-retelit/596351",
-      "summary": "Superato il passaggio finale decisivo nella cessione di Sparkle, la società dei cavi sottomarini del gruppo Tim ceduto di fatto due anni fa. La Federal Communications Commission (Fcc), l’autorità statunitense per le comunicazioni, ha autorizzato il trasferimento delle licenze detenute da Tim al veicolo BoostBidco,…",
-      "publishedAt": "2026-12-23T15:20:28.000Z",
-      "sourceId": "key4biz",
-      "sourceName": "Key4biz",
-      "category": "digitale"
-    },
-    {
-      "id": "agi-economia-1u6lfrn",
-      "title": "Ferrari festeggia 80 anni con un nuovo logo celebrativo",
-      "url": "https://www.agi.it/economia/news/2026-12-23/ferrari-80-anni-nuovo-logo-40592257",
-      "summary": "AGI - Ferrari festeggia gli 80 anni con un nuovo logo celebrativo. Nel 2027 infatti la Casa di Maranello spegnerà 80 candeline: la ricorrenza cade il 12 marzo, giorno in cui nel 1947 dal portone di Via Abetone Inferiore a Maranello usci' la prima vettura con il Cavallino Rampante sulla livrea, la 125 S. &nbsp; &nbsp;…",
-      "publishedAt": "2026-12-23T15:19:54.000Z",
-      "sourceId": "agi-economia",
-      "sourceName": "AGI — Economia",
-      "category": "economia"
-    },
-    {
-      "id": "ai4business-exawzo",
-      "title": "Robotica di frontiera, sei proposte per rilanciare l’Europa",
-      "url": "https://www.ai4business.it/robotica/robotica-di-frontiera-sei-proposte-per-rilanciare-leuropa",
-      "summary": "L'AI Office europeo presenta sei proposte degli esperti del progetto Grail per sviluppare la robotica di frontiera: ricerca, dati condivisi, investimenti industriali e sicurezza. L'UE ha competenze avanzate, ma sconta il divario con Cina e Stati Uniti nell'impiego e nella crescita delle imprese L'articolo Robotica di…",
-      "publishedAt": "2026-12-23T15:13:39.000Z",
-      "sourceId": "ai4business",
-      "sourceName": "AI4Business",
-      "category": "bi"
-    },
-    {
       "id": "wall-street-italia-4kjdq3",
       "title": "Wall Street apre contrastata: Pce sopra le attese, Nvidia sotto pressione",
       "url": "https://www.wallstreetitalia.com/news/wall-street-apre-contrastata-pce-sopra-le-attese-nvidia-sotto-pressione",
@@ -441,16 +1061,6 @@
       "publishedAt": "2026-12-23T15:09:56.000Z",
       "sourceId": "wall-street-italia",
       "sourceName": "Wall Street Italia",
-      "category": "economia"
-    },
-    {
-      "id": "finanza-operativa-1ghbqhv",
-      "title": "Mercati e investimenti, da Pimco una serie di grafici che valgono più di mille parole",
-      "url": "https://www.bluerating.com/mercati/883952/mercati-e-investimenti-da-pimco-una-serie-di-grafici-che-valgono-piu-di-mille-parole",
-      "summary": "Il 2026 è stato un anno straordinario per i mercati e l’economia globale, un anno in cui l’intelligenza artificiale ha smesso di essere un semplice motore di crescita degli utili per trasformarsi in una vera e propria forza macroeconomica. I finanziamenti destinati all’IA hanno superato i 1.000 miliardi di dollari,…",
-      "publishedAt": "2026-12-23T15:01:43.000Z",
-      "sourceId": "finanza-operativa",
-      "sourceName": "Finanza Operativa",
       "category": "economia"
     },
     {
@@ -462,76 +1072,6 @@
       "sourceId": "kdnuggets",
       "sourceName": "KDnuggets",
       "category": "bi"
-    },
-    {
-      "id": "forbes-italia-nzjnfb",
-      "title": "Dopo vent’anni all’estero questo imprenditore è tornato in Italia per rivoluzionare la diagnostica molecolare",
-      "url": "https://forbes.it/2026/12/23/helyx-industries-stefano-lo-priore-biotech-italiano",
-      "summary": "Con ricavi in crescita del 293,6% nel primo semestre 2026, Helyx Industries punta sulla diagnostica molecolare e sui mercati internazionali L’articolo Dopo vent’anni all’estero questo imprenditore è tornato in Italia per rivoluzionare la diagnostica molecolare è tratto da Forbes Italia .",
-      "publishedAt": "2026-12-23T14:58:44.000Z",
-      "sourceId": "forbes-italia",
-      "sourceName": "Forbes Italia",
-      "category": "strategia"
-    },
-    {
-      "id": "ai4business-1l4ulim",
-      "title": "AI: nel 2027 agenti, chip e investimenti alla prova dei ricavi",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-nel-2027-agenti-chip-e-investimenti-alla-prova-dei-ricavi",
-      "summary": "Secondo le TMT Predictions 2027, l’intelligenza artificiale ridisegna il mercato del software, spinge la spesa per la sicurezza e assorbe la capacità dei chip avanzati. Le imprese devono misurare i ritorni degli agenti, mentre telco e pubblicità cercano ricavi sostenibili L'articolo AI: nel 2027 agenti, chip e…",
-      "publishedAt": "2026-12-23T14:53:54.000Z",
-      "sourceId": "ai4business",
-      "sourceName": "AI4Business",
-      "category": "bi"
-    },
-    {
-      "id": "key4biz-1jwrfc1",
-      "title": "Agenti AI, non solo Muse. Abbiamo provato Rossmobile",
-      "url": "https://www.key4biz.it/agenti-ai-non-solo-muse-abbiamo-provato-rossmobile/596335",
-      "summary": "Agenti AI, non solo Muse. Abbiamo provato Rossmobile che si basa su AI sovrana di Fastweb. Privacy, eSIM e verifica dell’età tra i vantaggi. The post Agenti AI, non solo Muse. Abbiamo provato Rossmobile appeared first on Key4biz .",
-      "publishedAt": "2026-12-23T14:08:48.000Z",
-      "sourceId": "key4biz",
-      "sourceName": "Key4biz",
-      "category": "digitale"
-    },
-    {
-      "id": "firstonline-1fkyi6z",
-      "title": "Gruppo Fs, il Natale 2026 passa dalle voci dei dipendenti: il nuovo spot girato a Milano Centrale",
-      "url": "https://www.firstonline.info/gruppo-fs-il-natale-2026-passa-dalle-voci-dei-dipendenti-il-nuovo-spot-girato-a-milano-centrale",
-      "summary": "Oltre cinquanta dipendenti, professioni diverse e un coro nella stazione di Milano Centrale: il Gruppo Fs affida ai propri lavoratori la campagna televisiva per il Natale 2026, in onda dal 24 dicembre L'articolo Gruppo Fs, il Natale 2026 passa dalle voci dei dipendenti: il nuovo spot girato a Milano Centrale proviene…",
-      "publishedAt": "2026-12-23T14:04:16.000Z",
-      "sourceId": "firstonline",
-      "sourceName": "FIRSTonline",
-      "category": "economia"
-    },
-    {
-      "id": "firstonline-1a87q0x",
-      "title": "Fideuram, debutta su Etfplus l’Etf D-X S&P 500 Aristocrats Secular Income",
-      "url": "https://www.firstonline.info/fideuram-debutta-su-etfplus-letf-d-x-sp-500-aristocrats-secular-income",
-      "summary": "Il nuovo Etf mira a distribuire proventi trimestrali attraverso una strategia sull’azionario statunitense. La gamma D-X sale a 9 Etf e raggiunge 8 miliardi di euro di masse L'articolo Fideuram, debutta su Etfplus l’Etf D-X S&P 500 Aristocrats Secular Income proviene da FIRSTonline .",
-      "publishedAt": "2026-12-23T14:03:46.000Z",
-      "sourceId": "firstonline",
-      "sourceName": "FIRSTonline",
-      "category": "economia"
-    },
-    {
-      "id": "forbes-italia-351zo1",
-      "title": "Il Mozambico potrebbe diventare uno dei più grandi esportatori di gas al mondo",
-      "url": "https://forbes.it/2026/12/23/mozambico-potrebbe-diventare-maggiori-esportatori-gas-mondo",
-      "summary": "Le sue risorse, tra cui enormi riserve di grafite, attirano investimenti cinesi e occidentali. Ma l'80% della popolazione vive in povertà L’articolo Il Mozambico potrebbe diventare uno dei più grandi esportatori di gas al mondo è tratto da Forbes Italia .",
-      "publishedAt": "2026-12-23T14:03:21.000Z",
-      "sourceId": "forbes-italia",
-      "sourceName": "Forbes Italia",
-      "category": "strategia"
-    },
-    {
-      "id": "finanza-operativa-fxdd2x",
-      "title": "Mercati emergenti, il ciclo d’investimento si allarga: nel 2027 opportunità oltre il tech",
-      "url": "https://www.bluerating.com/mercati/883943/mercati-emergenti-il-ciclo-dinvestimento-si-allarga-nel-2027-opportunita-oltre-il-tech",
-      "summary": "Dopo un decennio dominato dall’azionario statunitense, gli investimenti in intelligenza artificiale sono finiti sotto esame. Debiti elevati, tassi in aumento, ostacoli ai data center e incertezze su colossi come Nvidia hanno riportato l’attenzione sui rischi di un’elevata concentrazione e sulla necessità di guardare…",
-      "publishedAt": "2026-12-23T14:01:47.000Z",
-      "sourceId": "finanza-operativa",
-      "sourceName": "Finanza Operativa",
-      "category": "economia"
     },
     {
       "id": "wall-street-italia-15xd587",
@@ -554,36 +1094,6 @@
       "category": "cyber"
     },
     {
-      "id": "key4biz-16s9djw",
-      "title": "Nucleare, Pichetto Fratin: “Decreto attuativo al Mef, c’è interesse di sindaci e Regioni”",
-      "url": "https://www.key4biz.it/nucleare-pichetto-fratin-decreto-attuativo-al-mef-ce-interesse-di-sindaci-e-regioni/596326",
-      "summary": "Decreti attuativi inviati, parte l’iter per l’approvazione della legge Il decreto attuativo della legge delega sul nucleare è stato trasmesso ieri al ministero dell’Economia e delle finanze (Mef). Lo ha dichiarato il ministro dell’Ambiente e della Sicurezza energetica, Gilberto Pichetto Fratin, ospite del programma di…",
-      "publishedAt": "2026-12-23T13:58:26.000Z",
-      "sourceId": "key4biz",
-      "sourceName": "Key4biz",
-      "category": "digitale"
-    },
-    {
-      "id": "agenda-digitale-1ie2i5",
-      "title": "L’AI ci cambia le parole: in gioco c’è la sovranità della mente",
-      "url": "https://www.agendadigitale.eu/cultura-digitale/lai-ci-cambia-le-parole-in-gioco-ce-la-sovranita-della-mente",
-      "summary": "Nuovi studi mostrano che i chatbot stanno plasmando il linguaggio spontaneo degli utenti e riducono la varietà della scrittura. C'è un rischio di influenza profonda e omologazione, che per noi utenti europei è anche una questione di sovranità L'articolo L’AI ci cambia le parole: in gioco c’è la sovranità della mente…",
-      "publishedAt": "2026-12-23T13:31:22.000Z",
-      "sourceId": "agenda-digitale",
-      "sourceName": "Agenda Digitale",
-      "category": "bi"
-    },
-    {
-      "id": "forbes-italia-1rxj8xb",
-      "title": "Stellantis, le azioni recuperano ma il free cash flow resta il grande rischio del 2027",
-      "url": "https://forbes.it/2026/12/23/azioni-stellantis-minimi-storici-filosa-auto",
-      "summary": "Prosegue senza sosta il recupero delle azioni Stellantis che, dopo aver aggiornato con cadenza quasi quotidiana i minimi della storia, hanno imboccato da un po’ di sessioni la strada della ripresa.... Leggi tutto L’articolo Stellantis, le azioni recuperano ma il free cash flow resta il grande rischio del 2027 è tratto…",
-      "publishedAt": "2026-12-23T13:30:17.000Z",
-      "sourceId": "forbes-italia",
-      "sourceName": "Forbes Italia",
-      "category": "strategia"
-    },
-    {
       "id": "data-manager-1r98l65",
       "title": "L’AI ha trainato l’economia mondiale. Nel 2027 arriva la prova dei ricavi",
       "url": "https://www.datamanager.it/2026/12/investimenti-ai-2027-crescita-rischi-allianz",
@@ -604,36 +1114,6 @@
       "category": "economia"
     },
     {
-      "id": "finanza-operativa-1dey932",
-      "title": "Metalli strategici, IA ed energia: le opportunità nelle società minerarie",
-      "url": "https://www.bluerating.com/mercati/883969/metalli-strategici-ia-ed-energia-le-opportunita-nelle-societa-minerarie",
-      "summary": "Elettrificazione, intelligenza artificiale e reindustrializzazione alimentano una domanda sempre crescente di metalli strategici. L’offerta resta tuttavia limitata da lunghi tempi di sviluppo, ingenti fabbisogni di capitale e una pipeline ridotta di nuovi progetti. Questo squilibrio strutturale sta creando opportunità…",
-      "publishedAt": "2026-12-23T13:08:15.000Z",
-      "sourceId": "finanza-operativa",
-      "sourceName": "Finanza Operativa",
-      "category": "economia"
-    },
-    {
-      "id": "wall-street-italia-1v06tz7",
-      "title": "Bdm Banca passa a Credem, concluso il risanamento dell’ex Banca Popolare di Bari",
-      "url": "https://www.wallstreetitalia.com/bdm-banca-passa-a-credem-concluso-il-risanamento-dellex-banca-popolare-di-bari",
-      "summary": "La cessione di Bdm Banca a Credem conclude il risanamento dell’ex Popolare di Bari, avviato nel 2021 da Mediocredito Centrale con Invitalia.",
-      "publishedAt": "2026-12-23T13:05:56.000Z",
-      "sourceId": "wall-street-italia",
-      "sourceName": "Wall Street Italia",
-      "category": "economia"
-    },
-    {
-      "id": "finanza-operativa-13zp3f0",
-      "title": "Bond, azioni e valute: le prospettive 2027 secondo Swiss Life AM",
-      "url": "https://www.bluerating.com/mercati/883936/bond-azioni-e-valute-le-prospettive-2027-secondo-swiss-life-am",
-      "summary": "Il 2026 si chiude con rendimenti in rialzo sui titoli di Stato e curve dei rendimenti più piatte. Negli Stati Uniti il decennale è salito, spinte da inflazione più alta, politica monetaria più restrittiva, aspettative di crescita robusta e maggiore offerta di bond nel contesto del boom di investimenti in intelligenza…",
-      "publishedAt": "2026-12-23T13:01:15.000Z",
-      "sourceId": "finanza-operativa",
-      "sourceName": "Finanza Operativa",
-      "category": "economia"
-    },
-    {
       "id": "kdnuggets-73a5zn",
       "title": "Top 6 Python Libraries for Structured LLM Outputs",
       "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
@@ -642,36 +1122,6 @@
       "sourceId": "kdnuggets",
       "sourceName": "KDnuggets",
       "category": "bi"
-    },
-    {
-      "id": "economyup-1xa0xv9",
-      "title": "Chip, stavolta Trump ha ragione: vietare le esportazioni rischia di dare alla Cina la leadership tecnologica",
-      "url": "https://www.economyup.it/innovazione/chip-stavolta-trump-ha-ragione-vietare-le-esportazioni-rischia-di-dare-alla-cina-la-leadership-tecnologica",
-      "summary": "Il presidente USA ha espresso dubbi sui nuovi limiti alle esportazioni di chip in Cina. Per le imprese americane perdere clienti potrebbe significare avere meno risorse per la ricerca. Per i produttori cinesi si aprirebbe un mercato interno in cui crescere e finanziare lo sviluppo di alternative. La leadership…",
-      "publishedAt": "2026-12-23T12:47:32.000Z",
-      "sourceId": "economyup",
-      "sourceName": "EconomyUp",
-      "category": "strategia"
-    },
-    {
-      "id": "governo-a0gvkz",
-      "title": "President Meloni presents honours to the first responders to the explosion in Via dei Gordiani in Rome",
-      "url": "https://www.governo.it/it/node/33357",
-      "summary": "The President of the Council of Ministers, Giorgia Meloni, presented ‘Order of Merit of the Italian Republic’ honours to men and women of Rome’s public security forces, fire service, local police and civil protection department, as well as staff from the Villa De Sanctis sports centre, at Palazzo Chigi today. The…",
-      "publishedAt": "2026-12-23T12:08:41.000Z",
-      "sourceId": "governo",
-      "sourceName": "Governo italiano",
-      "category": "compliance"
-    },
-    {
-      "id": "governo-br20qt",
-      "title": "Caivano, il Sottosegretario Mantovano a Parco Verde per l'avvio dei lavori di riqualificazione",
-      "url": "https://www.governo.it/it/articolo/caivano-il-sottosegretario-mantovano-parco-verde-lavvio-dei-lavori-di-riqualificazione",
-      "summary": "Il Sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano, è stato questa mattina in visita al quartiere Parco Verde di Caivano, in occasione dell'avvio dei lavori di riqualificazione degli edifici residenziali di proprietà del Comune. Lo hanno accompagnato il Commissario straordinario per gli interventi…",
-      "publishedAt": "2026-12-23T12:02:26.000Z",
-      "sourceId": "governo",
-      "sourceName": "Governo italiano",
-      "category": "compliance"
     },
     {
       "id": "schneier-12ao0k5",
@@ -684,26 +1134,6 @@
       "category": "cyber"
     },
     {
-      "id": "key4biz-1i4nmet",
-      "title": "L’AI sta già riducendo le assunzioni dei giovani. Il rischio? Non riuscire a entrare nel mercato del lavoro",
-      "url": "https://www.key4biz.it/lai-sta-gia-riducendo-le-assunzioni-dei-giovani-il-rischio-non-riuscire-a-entrare-nel-mercato-del-lavoro/596282",
-      "summary": "Mentre il dibattito pubblico continua a concentrarsi sul numero di lavoratori che potrebbero perdere la propria occupazione a causa dell’automazione, alcuni dei primi effetti dell’AI sembrano manifestarsi in maniera decisamente meno visibile, attraverso la progressiva riduzione delle assunzioni. È quanto emerge dai…",
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "sourceId": "key4biz",
-      "sourceName": "Key4biz",
-      "category": "digitale"
-    },
-    {
-      "id": "agi-economia-wtripe",
-      "title": "Natale, niente regali per un italiano su 4: ma per viaggi e tecnologia i soldi si trovano",
-      "url": "https://www.agi.it/economia/news/2026-12-23/natale-niente-regali-viaggi-40587938",
-      "summary": "AGI - A Natale un italiano su quattro non farà regali. Secondo l' Osservatorio mensile Findomestic di dicembre il 26% dichiara di non prevedere regali quest'anno, contro il 23% del 2025 . Un segnale di prudenza che si accompagna al settimo calo consecutivo delle intenzioni d'acquisto per i prossimi tre mesi, in…",
-      "publishedAt": "2026-12-23T11:58:07.000Z",
-      "sourceId": "agi-economia",
-      "sourceName": "AGI — Economia",
-      "category": "economia"
-    },
-    {
       "id": "mimit-notizie-10kn5h6",
       "title": "Automotive: Urso incontra presidente Roberti, focus su sito Stellantis di Termoli",
       "url": "https://www.mimit.gov.it/it/notizie-stampa/automotive-urso-incontra-presidente-roberti-focus-su-sito-stellantis-di-termoli",
@@ -712,26 +1142,6 @@
       "sourceId": "mimit-notizie",
       "sourceName": "MIMIT — Notizie e stampa",
       "category": "finanziamenti"
-    },
-    {
-      "id": "agenda-digitale-gh10z4",
-      "title": "Project Nimbus, cosa succede quando le Big Tech rinunciano a dire no",
-      "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/project-nimbus-cosa-succede-quando-le-big-tech-rinunciano-a-dire-no",
-      "summary": "Il caso Project Nimbus riapre il confronto sui limiti dei contratti cloud con gli Stati: la continuità dei servizi è essenziale, ma le clausole negoziate possono restringere la capacità delle aziende di verificare i rischi e intervenire quando cambiano le circostanze L'articolo Project Nimbus, cosa succede quando le…",
-      "publishedAt": "2026-12-23T11:38:00.000Z",
-      "sourceId": "agenda-digitale",
-      "sourceName": "Agenda Digitale",
-      "category": "bi"
-    },
-    {
-      "id": "agenda-digitale-1nj9392",
-      "title": "L’AI può replicare la voce degli artisti, ma chi incasserà i ricavi?",
-      "url": "https://www.agendadigitale.eu/mercati-digitali/lai-puo-replicare-la-voce-degli-artisti-ma-chi-incassera-i-ricavi",
-      "summary": "L’intelligenza artificiale trasforma la voce e l’immagine degli artisti in nuove fonti di ricavo. Accanto ai diritti sulle registrazioni e sulle composizioni emerge un mercato dell’identità digitale che potrebbe ridisegnare i rapporti di forza tra musicisti, case discografiche e piattaforme L'articolo L’AI può…",
-      "publishedAt": "2026-12-23T11:17:40.000Z",
-      "sourceId": "agenda-digitale",
-      "sourceName": "Agenda Digitale",
-      "category": "bi"
     },
     {
       "id": "corcom-2woy55",
@@ -754,16 +1164,6 @@
       "category": "digitale"
     },
     {
-      "id": "italia-oggi-1nhv0qd",
-      "title": "Cybersicurezza: Italia e Ue insieme con il Cyber Solidarity Act. Un nuovo ruolo per l’Acn",
-      "url": "https://www.italiaoggi.it/economia-e-politica/cybersicurezza-italia-e-ue-insieme-con-il-cyber-solidarity-act-un-nuovo-ruolo-per-lacn-r5lkze71",
-      "summary": "",
-      "publishedAt": "2026-12-23T11:08:00.000Z",
-      "sourceId": "italia-oggi",
-      "sourceName": "Italia Oggi",
-      "category": "fiscale"
-    },
-    {
       "id": "cybersecitalia-ny6e0v",
       "title": "Difesa, la Groenlandia vuole sfruttare la presenza militare degli Usa (e della Danimarca) per generare nuove entrate, diversificando la propria economia",
       "url": "https://www.cybersecitalia.it/difesa-la-groenlandia-vuole-sfruttare-la-presenza-militare-degli-usa-e-della-danimarca-per-generare-nuove-entrate/74245",
@@ -774,46 +1174,6 @@
       "category": "cyber"
     },
     {
-      "id": "italia-oggi-w14lxy",
-      "title": "Ex Ilva, via libera al piano per Taranto: che cosa succede adesso a fabbrica e lavoratori",
-      "url": "https://www.italiaoggi.it/economia-e-politica/ex-ilva-via-libera-al-piano-per-taranto-che-cosa-succede-adesso-a-fabbrica-e-lavoratori-eihqtx7w",
-      "summary": "",
-      "publishedAt": "2026-12-23T11:01:00.000Z",
-      "sourceId": "italia-oggi",
-      "sourceName": "Italia Oggi",
-      "category": "fiscale"
-    },
-    {
-      "id": "economyup-1nozu4q",
-      "title": "Shopping agentico, con Google Gemini l’AI chiama i negozi per conto del cliente",
-      "url": "https://www.economyup.it/retail/shopping-agentico-google-gemini-prezzi-acquisti-retail",
-      "summary": "Google potenzia Gemini con funzioni per monitorare le offerte, acquistare al prezzo desiderato e telefonare ai negozi per verificare disponibilità e preventivi. Lo shopping agentico entra in una nuova fase: i retailer devono conquistare la preferenza degli algoritmi, oltre a quella dei consumatori. La funzione, per…",
-      "publishedAt": "2026-12-23T11:00:00.000Z",
-      "sourceId": "economyup",
-      "sourceName": "EconomyUp",
-      "category": "strategia"
-    },
-    {
-      "id": "cybersecurity360-1xeqazl",
-      "title": "Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza",
-      "url": "https://www.cybersecurity360.it/quantum-computing/quantum-computing-la-doppia-agenda-dei-ceo-tra-investimenti-e-sicurezza",
-      "summary": "Il mercato del quantum computing potrebbe raggiungere i 5 miliardi di dollari nel 2030 secondo Bcg. Per le imprese si apre una doppia agenda: sperimentare le applicazioni che generano valore e accelerare la migrazione post-quantistica per proteggere dati e infrastrutture L'articolo Quantum computing, la doppia agenda…",
-      "publishedAt": "2026-12-23T11:00:00.000Z",
-      "sourceId": "cybersecurity360",
-      "sourceName": "Cybersecurity360",
-      "category": "cyber"
-    },
-    {
-      "id": "agenda-digitale-9jsktk",
-      "title": "Digital Fairness Act, il design delle piattaforme diventa una questione di diritti",
-      "url": "https://www.agendadigitale.eu/mercati-digitali/digital-fairness-act-il-design-delle-piattaforme-diventa-una-questione-di-diritti",
-      "summary": "Dalle disdette online ai rinnovi automatici, il Digital Fairness Act punta a contrastare le interfacce che condizionano le scelte dei consumatori. Per le imprese, anche la posizione di un pulsante e il numero di passaggi necessari per uscire da un contratto potrebbero diventare fonte di rischio legale L'articolo…",
-      "publishedAt": "2026-12-23T10:53:37.000Z",
-      "sourceId": "agenda-digitale",
-      "sourceName": "Agenda Digitale",
-      "category": "bi"
-    },
-    {
       "id": "commissione-ue-1vdk0v4",
       "title": "Daily News 23 / 12 / 2026",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
@@ -822,36 +1182,6 @@
       "sourceId": "commissione-ue",
       "sourceName": "Commissione europea — Press corner",
       "category": "finanziamenti"
-    },
-    {
-      "id": "sole24ore-economia-byipbn",
-      "title": "Ferrero Italia cresce del 4,4% e aumenta le quote di mercato grazie ai nuovi prodotti",
-      "url": "https://www.ilsole24ore.com/art/ferrero-italia-cresce-44percento-e-aumenta-quote-mercato-grazie-nuovi-prodotti-AJMd88uC",
-      "summary": "Il bilancio chiuso al 31 agosto scorso registra ricavi pari a 1.933 milioni di euro e 125 milioni di investimenti nei quattro stabilimenti italiani del Gruppo",
-      "publishedAt": "2026-12-23T10:35:00.000Z",
-      "sourceId": "sole24ore-economia",
-      "sourceName": "Il Sole 24 Ore — Economia",
-      "category": "economia"
-    },
-    {
-      "id": "cybersecurity360-1sudwo",
-      "title": "Decreto Cyber Resilience Act: responsabilità dei fabbricanti e multe",
-      "url": "https://www.cybersecurity360.it/legal/decreto-cyber-resilience-act-responsabilita-dei-fabbricanti-e-multe",
-      "summary": "Il Consiglio dei ministri ha approvato il decreto italiano sul Cyber Resilience Act e, in via preliminare, quello sul Cyber Solidarity Act: autorità designate, sanzioni per i fabbricanti, scadenze europee e il nodo del raccordo tra i CSIRT regionali e la Polizia postale L'articolo Decreto Cyber Resilience Act:…",
-      "publishedAt": "2026-12-23T10:33:17.000Z",
-      "sourceId": "cybersecurity360",
-      "sourceName": "Cybersecurity360",
-      "category": "cyber"
-    },
-    {
-      "id": "sole24ore-economia-1ssqf2x",
-      "title": "Natale a tavola, un italiano su tre fatica a evitare gli sprechi alimentari: le strategie anti-spreco",
-      "url": "https://www.ilsole24ore.com/art/natale-2026-strategie-anti-spreco-e-tradizione-dell-abbondanza-AJfwEHuC",
-      "summary": "Le famiglie numerose sono le più esposte agli eccessi, mentre cresce l’interesse per le applicazioni digitali e l’intelligenza artificiale",
-      "publishedAt": "2026-12-23T10:33:00.000Z",
-      "sourceId": "sole24ore-economia",
-      "sourceName": "Il Sole 24 Ore — Economia",
-      "category": "economia"
     },
     {
       "id": "pmi-finanziamenti-jvs06w",
@@ -872,336 +1202,6 @@
       "sourceId": "mimit-notizie",
       "sourceName": "MIMIT — Notizie e stampa",
       "category": "finanziamenti"
-    },
-    {
-      "id": "italia-oggi-apc6o6",
-      "title": "Marina militare, da Leonardo e Intermarine la sesta unità cacciamine",
-      "url": "https://www.italiaoggi.it/economia-e-politica/marina-militare-da-leonardo-e-intermarine-la-sesta-unita-cacciamine-hwd7ouja",
-      "summary": "",
-      "publishedAt": "2026-12-23T10:00:00.000Z",
-      "sourceId": "italia-oggi",
-      "sourceName": "Italia Oggi",
-      "category": "fiscale"
-    },
-    {
-      "id": "help-net-security-1hpwglm",
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged",
-      "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy…",
-      "publishedAt": "2026-12-23T09:58:27.000Z",
-      "sourceId": "help-net-security",
-      "sourceName": "Help Net Security",
-      "category": "cyber"
-    },
-    {
-      "id": "commissione-ue-a3zb3i",
-      "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-      "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the European Commission disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland to support key investments and reforms included in their national recovery and resilience plans.",
-      "publishedAt": "2026-12-23T09:53:25.000Z",
-      "sourceId": "commissione-ue",
-      "sourceName": "Commissione europea — Press corner",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "corcom-dhrn71",
-      "title": "AI sovrana, Almaviva accelera con Velvet2: quattro modelli per la sfida agentica",
-      "url": "https://www.corrierecomunicazioni.it/digital-economy/ai-sovrana-almaviva-accelera-con-velvet2-quattro-modelli-per-la-sfida-agentica",
-      "summary": "Sviluppati da Almawave Labs e addestrati sul supercomputer Leonardo, i nuovi sistemi multilingue e multimodali sono disponibili con licenza aperta. Focus su efficienza computazionale, controllo dei dati e indipendenza tecnologica di imprese e pubbliche amministrazioni L'articolo AI sovrana, Almaviva accelera con…",
-      "publishedAt": "2026-12-23T09:52:24.000Z",
-      "sourceId": "corcom",
-      "sourceName": "CorCom",
-      "category": "digitale"
-    },
-    {
-      "id": "corcom-1mvzkbm",
-      "title": "Sparkle, disco verde dagli Usa alla cessione. Si sblocca il dossier Mef-Retelit",
-      "url": "https://www.corrierecomunicazioni.it/telco/sparkle-via-libera-dagli-usa-alla-cessione-si-sblocca-il-dossier-mef-retelit",
-      "summary": "La Federal Communications Commission autorizza il trasferimento delle licenze al veicolo controllato dal Tesoro. Atteso il closing entro il primo trimestre 2027, resta aperta la partita sulla valutazione economica dell’operatore dei cavi sottomarini L'articolo Sparkle, disco verde dagli Usa alla cessione. Si sblocca…",
-      "publishedAt": "2026-12-23T09:40:27.000Z",
-      "sourceId": "corcom",
-      "sourceName": "CorCom",
-      "category": "digitale"
-    },
-    {
-      "id": "economyup-10d5lpv",
-      "title": "Quando a fare la spesa è un agente AI: cosa è successo durante il Black Friday 2026?",
-      "url": "https://www.economyup.it/retail/quando-a-fare-la-spesa-e-un-agente-ai-cosa-e-successo-durante-il-black-friday-2026",
-      "summary": "Durante Black Friday 2026 più della metà degli acquisti sono stati facilitati da un agente AI ma solo l'1% sono stati completati dagli assistenti digitali. Per i brand la partita si gioca prima del pagamento, che resta sotto il controllo umano. Tre verifiche per capire se e come le AI trovano, comprendono e…",
-      "publishedAt": "2026-12-23T09:34:46.000Z",
-      "sourceId": "economyup",
-      "sourceName": "EconomyUp",
-      "category": "strategia"
-    },
-    {
-      "id": "industry4business-os8owb",
-      "title": "Iperammortamento per industria 4.0 2026-2029, il testo definitivo spiegato comma per comma e tutti gli aggiornamenti",
-      "url": "https://www.innovationpost.it/attualita/incentivi/iperammortamento-per-industria-4-0-2026-2028-il-testo-definitivo-spiegato-comma-per-comma",
-      "summary": "La guida all’iperammortamento 2026-2029 per gli investimenti nella trasformazione digitale ed energetica delle imprese: la normativa comma per comma, il decreto attuativo, le procedure del GSE, i chiarimenti della circolare MIMIT e la proroga al 30 giugno 2029 prevista dalla legge di bilancio 2027. L'articolo…",
-      "publishedAt": "2026-12-23T09:30:49.000Z",
-      "sourceId": "industry4business",
-      "sourceName": "Industry4Business",
-      "category": "digitale"
-    },
-    {
-      "id": "commissione-ue-woeovq",
-      "title": "Factsheet: Europe chooses science - 2026 in review",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919",
-      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
-      "publishedAt": "2026-12-23T09:26:54.000Z",
-      "sourceId": "commissione-ue",
-      "sourceName": "Commissione europea — Press corner",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "commissione-ue-woeovp",
-      "title": "Factsheet: A strong Europe in a volatile world",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918",
-      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
-      "publishedAt": "2026-12-23T09:25:58.000Z",
-      "sourceId": "commissione-ue",
-      "sourceName": "Commissione europea — Press corner",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "help-net-security-11chzug",
-      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
-      "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and…",
-      "publishedAt": "2026-12-23T09:18:19.000Z",
-      "sourceId": "help-net-security",
-      "sourceName": "Help Net Security",
-      "category": "cyber"
-    },
-    {
-      "id": "sole24ore-management-xtyxe1",
-      "title": "Dalle competenze tecniche alle competenze relazionali: la leva invisibile della crescita manageriale",
-      "url": "https://www.ilsole24ore.com/art/dalle-competenze-tecniche-competenze-relazionali-leva-invisibile-crescita-manageriale-AJBJz5uC",
-      "summary": "Ogni percorso professionale prende avvio da una progressiva specializzazione delle competenze tecniche. Conoscenze finanziarie, tecnologiche, ingegneristiche o linguistiche rappresentano le fondamenta su cui costruire la propria professionalità e raggiungere livelli...",
-      "publishedAt": "2026-12-23T09:15:06.000Z",
-      "sourceId": "sole24ore-management",
-      "sourceName": "Il Sole 24 Ore — Management",
-      "category": "strategia"
-    },
-    {
-      "id": "help-net-security-1qyellm",
-      "title": "Google DeepMind adds security checks between AI agents and their actions",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent",
-      "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout…",
-      "publishedAt": "2026-12-23T09:06:57.000Z",
-      "sourceId": "help-net-security",
-      "sourceName": "Help Net Security",
-      "category": "cyber"
-    },
-    {
-      "id": "industry4business-1iriikq",
-      "title": "Iperammortamento, la circolare del MIMIT: tutti i chiarimenti sui beni agevolabili, le procedure e gli esempi pratici",
-      "url": "https://www.innovationpost.it/attualita/incentivi/iperammortamento-la-circolare-del-mimit-tutti-i-chiarimenti-sui-beni-agevolabili-le-procedure-e-gli-esempi-pratici",
-      "summary": "La circolare del MIMIT sull’iperammortamento conferma la validità della precedente prassi 4.0 e offre chiarimenti su perimetro dei beni agevolabili, requisiti tecnologici, regole per le perizie e procedure GSE. Il documento contiene anche 29 esempi applicativi. Disponibili anche gli schemi di perizia, analisi tecnica…",
-      "publishedAt": "2026-12-23T09:05:04.000Z",
-      "sourceId": "industry4business",
-      "sourceName": "Industry4Business",
-      "category": "digitale"
-    },
-    {
-      "id": "agi-economia-svrgbs",
-      "title": "Pesce per la Vigilia, occhio all'etichetta: come riconoscere quello fresco",
-      "url": "https://www.agi.it/economia/news/2026-12-23/pesce-vigilia-etichetta-come-riconoscerlo-fresco-40582088",
-      "summary": "AGI - Alla cena della Vigilia il pesce sarà presente in sette case su dieci , nonostante il caro bollette e le tensioni internazionali che pesano sulla spesa quotidiana. Lo rileva un'indagine Coldiretti-Ixè sul Natale degli italiani. Un italiano su tre ( 32% ) rispetterà rigorosamente la tradizione del \"magro\" , con…",
-      "publishedAt": "2026-12-23T09:04:48.000Z",
-      "sourceId": "agi-economia",
-      "sourceName": "AGI — Economia",
-      "category": "economia"
-    },
-    {
-      "id": "cybersecitalia-ilqs1x",
-      "title": "Cyberattacchi con AI agentica, le raccomandazioni di ACN in vista delle festività natalizie",
-      "url": "https://www.cybersecitalia.it/cyberattacchi-con-ai-agentica-le-raccomandazioni-di-acn-in-vista-delle-festivita-natalizie/74228",
-      "summary": "L’intelligenza artificiale sta rendendo le minacce informatiche più rapide, sofisticate e difficili da riconoscere. La prevenzione, la consapevolezza e la tempestività della risposta rappresentano la prima linea di difesa. In occasione delle festività natalizie l’Agenzia per la cybersicurezza (ACN) rilancia e rinnova…",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "sourceId": "cybersecitalia",
-      "sourceName": "Cybersec Italia",
-      "category": "cyber"
-    },
-    {
-      "id": "mimit-notizie-1b540pe",
-      "title": "Nuovo Piano Transizione 5.0: pubblicata la circolare del Mimit",
-      "url": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit",
-      "summary": "Urso, “Accesso più semplice all’iperammortamento, 11 miliardi sino al 2029”",
-      "publishedAt": "2026-12-23T08:51:42.000Z",
-      "sourceId": "mimit-notizie",
-      "sourceName": "MIMIT — Notizie e stampa",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "pmi-it-y9a80s",
-      "title": "Transito ai ruoli civili, con la pensione privilegiata gli anni non si sommano",
-      "url": "https://www.pmi.it/pubblica-amministrazione/pubblico-impiego/esperto/504064/transito-ruoli-civili-pensione-privilegiata.html",
-      "summary": "Sono un ex ispettore della Guardia di finanza in fase di transito ai ruoli civili del MEF. Con 27 anni di servizio e quasi 49 di età, se chiedo pensione privilegiata (visto che ho una causa di servizio in tabella A 8^ categoria), al raggiungimento dei 67 anni di età mi ritrovo con 18 anni[...]",
-      "publishedAt": "2026-12-23T08:30:24.000Z",
-      "sourceId": "pmi-it",
-      "sourceName": "PMI.it",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "pmi-it-1idb7p2",
-      "title": "Fondo di Garanzia PMI 2027, proroga a marzo e nuove coperture allo studio",
-      "url": "https://www.pmi.it/finanza/investimenti-pmi/483436/fondo-garanzia-pmi-regole.html",
-      "summary": "Garanzia pubblica fino al 50% sulla liquidità e all’80% sugli investimenti: quanto copre il Fondo sui prestiti alle PMI e chi rischia una riduzione con la riforma.",
-      "publishedAt": "2026-12-23T08:26:22.000Z",
-      "sourceId": "pmi-it",
-      "sourceName": "PMI.it",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "italia-oggi-y88dex",
-      "title": "Commercio estero: +6,3% export extra Ue e -1,3% import a novembre su mese",
-      "url": "https://www.italiaoggi.it/economia-e-politica/commercio-estero-6-3-export-extra-ue-e-1-3-import-a-novembre-su-mese-rh4abahy",
-      "summary": "",
-      "publishedAt": "2026-12-23T08:22:00.000Z",
-      "sourceId": "italia-oggi",
-      "sourceName": "Italia Oggi",
-      "category": "fiscale"
-    },
-    {
-      "id": "pmi-it-aaqi6z",
-      "title": "Net Zero Industry Act, approvato il decreto: sportello unico per le fabbriche green",
-      "url": "https://www.pmi.it/economia/green-economy/500788/net-zero-industry-act-italia.html",
-      "summary": "Autorizzazioni per pannelli, batterie e pompe di calore: a chi va la domanda, i mesi risparmiati con lo status strategico e la regola per Brindisi-Taranto",
-      "publishedAt": "2026-12-23T08:13:54.000Z",
-      "sourceId": "pmi-it",
-      "sourceName": "PMI.it",
-      "category": "finanziamenti"
-    },
-    {
-      "id": "help-net-security-n7nc38",
-      "title": "Defending against agentic attacks without replacing your security stack",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks",
-      "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously,…",
-      "publishedAt": "2026-12-23T08:08:56.000Z",
-      "sourceId": "help-net-security",
-      "sourceName": "Help Net Security",
-      "category": "cyber"
-    },
-    {
-      "id": "cybersecitalia-umd9z7",
-      "title": "OpenAI presenta GPT-6.2 Cyber per ricerca autonoma di exploit e patch",
-      "url": "https://www.cybersecitalia.it/openai-presenta-gpt-6-2-cyber-per-ricerca-autonoma-di-exploit-e-patch/74227",
-      "summary": "Il nuovo modello è in grado di individuare vulnerabilità, sviluppare exploit funzionanti, correggere i bug e verificare l’efficacia delle patch in autonomia, anche senza disporre del codice sorgente. L’accesso sarà riservato a soggetti selezionati per limitare il rischio di utilizzi offensivi. OpenAI ha presentato…",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "sourceId": "cybersecitalia",
-      "sourceName": "Cybersec Italia",
-      "category": "cyber"
-    },
-    {
-      "id": "esgnews-1yflfai",
-      "title": "Dal second hand agli imballaggi, come ridurre gli sprechi legati ai regali di Natale",
-      "url": "https://esgnews.it/environmental/sprechi-regali-natale-acquisti-resi-packaging",
-      "summary": "Nell’Unione europea, fino al 44% dei capi restituiti dopo un acquisto online può uscire dal circuito del riutilizzo. A Natale i doppioni e le taglie sbagliate si possono anche donare o rivendere, e … L'articolo Dal second hand agli imballaggi, come ridurre gli sprechi legati ai regali di Natale proviene da ESG News .",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "sourceId": "esgnews",
-      "sourceName": "ESG News",
-      "category": "compliance"
-    },
-    {
-      "id": "sole24ore-economia-36hxus",
-      "title": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
-      "url": "https://www.ilsole24ore.com/art/niente-piu-barbabietole-rischia-chiusura-l-ultimo-zuccherificio-rimasto-italia-AJNKeduC",
-      "summary": "Tra cambiamento climatico e boom dei costi energetici produzione non più sostenibile. Corsa contro il tempo per evitare la chiusura dell’impianto e salvare 200 posti di lavoro",
-      "publishedAt": "2026-12-23T07:29:11.000Z",
-      "sourceId": "sole24ore-economia",
-      "sourceName": "Il Sole 24 Ore — Economia",
-      "category": "economia"
-    },
-    {
-      "id": "commercialista-telematico-1d2m5dc",
-      "title": "Imprese familiari e società di persone: gli atti da fare entro il 31 dicembre 2026 (con checklist operativa)",
-      "url": "https://www.commercialistatelematico.com/articoli/2026/12/imprese-familiari-e-societa-di-persone-atti-31-dicembre-2026.html",
-      "summary": "Imprese familiari e società di persone: quali atti stipulare entro il 31 dicembre 2026? L'ingresso o l'uscita di collaboratori e soci, la variazione delle quote di partecipazione agli utili e gli effetti fiscali dal 2027. Le verifiche da effettuare, anche in presenza di concordato preventivo biennale, con esempi…",
-      "publishedAt": "2026-12-23T05:06:38.000Z",
-      "sourceId": "commercialista-telematico",
-      "sourceName": "Commercialista Telematico",
-      "category": "fiscale"
-    },
-    {
-      "id": "commercialista-telematico-1am734v",
-      "title": "Chiusura d’ufficio della partita IVA: nuovi criteri e modalità di opposizione (con check list operativa)",
-      "url": "https://www.commercialistatelematico.com/articoli/2026/12/chiusura-dufficio-della-partita-iva.html",
-      "summary": "Chiusura d’ufficio della partita IVA: l’Agenzia delle Entrate aggiorna i criteri per individuare i contribuenti inattivi e introduce nuove modalità di comunicazione preventiva. Come evitare la cessazione, quali elementi documentali produrre e come ottenere la riattivazione retroattiva della partita IVA anche dopo il…",
-      "publishedAt": "2026-12-23T05:04:45.000Z",
-      "sourceId": "commercialista-telematico",
-      "sourceName": "Commercialista Telematico",
-      "category": "fiscale"
-    },
-    {
-      "id": "commercialista-telematico-qt5vw6",
-      "title": "Cessione d’azienda: chi paga la parcella del commercialista?",
-      "url": "https://www.commercialistatelematico.com/articoli/2026/12/cessione-azienda-parcella-del-commercialista.html",
-      "summary": "Chi deve pagare la parcella del commercialista in caso di cessione d’azienda? La Cassazione affronta il subentro dell’acquirente negli incarichi professionali pendenti e la decorrenza della prescrizione dei compensi. Le conseguenze per professionisti, cedenti e cessionari e le tutele da adottare nella due diligence.",
-      "publishedAt": "2026-12-23T05:03:42.000Z",
-      "sourceId": "commercialista-telematico",
-      "sourceName": "Commercialista Telematico",
-      "category": "fiscale"
-    },
-    {
-      "id": "commercialista-telematico-193uz8j",
-      "title": "Scatti di anzianità nel CCNL Porti: rivalutazione dal 1° novembre 2026 (con checklist operativa)",
-      "url": "https://www.commercialistatelematico.com/articoli/2026/12/scatti-di-anzianita-nel-ccnl-porti-rivalutazione.html",
-      "summary": "Scatti di anzianità nel CCNL Porti: dal 1° novembre 2026 cambia il trattamento degli aumenti maturati nei precedenti livelli di inquadramento. Quali dipendenti delle imprese private hanno diritto alla rivalutazione progressiva, come calcolarla e quali verifiche effettuare nell'elaborazione delle buste paga.",
-      "publishedAt": "2026-12-23T05:02:08.000Z",
-      "sourceId": "commercialista-telematico",
-      "sourceName": "Commercialista Telematico",
-      "category": "fiscale"
-    },
-    {
-      "id": "sole24ore-norme-5yzoou",
-      "title": "Patrimoni Unesco, traino economico rilevante ma servono strategie condivise",
-      "url": "https://www.ilsole24ore.com/art/patrimoni-unesco-traino-economico-rilevante-ma-servono-strategie-condivise-AJ81lOuC",
-      "summary": "Occorre implementare la regolamentazione normativa per contenere i rischi e fare rete per garantire una protezione efficace",
-      "publishedAt": "2026-12-23T04:17:28.000Z",
-      "sourceId": "sole24ore-norme",
-      "sourceName": "Il Sole 24 Ore — Norme e Tributi",
-      "category": "fiscale"
-    },
-    {
-      "id": "sole24ore-norme-1y5zns6",
-      "title": "Procuratore sanzionato anche per l’intervista informale",
-      "url": "https://www.ilsole24ore.com/art/procuratore-sanzionato-anche-l-intervista-informale-AJ62qfuC",
-      "summary": "Non conta la convinzione che il colloquio con il giornalista non sarebbe stato pubblicato",
-      "publishedAt": "2026-12-23T04:08:40.000Z",
-      "sourceId": "sole24ore-norme",
-      "sourceName": "Il Sole 24 Ore — Norme e Tributi",
-      "category": "fiscale"
-    },
-    {
-      "id": "sole24ore-norme-r355x8",
-      "title": "Spotify, TikTok e Google nel mirino del Fisco italiano per l’Iva",
-      "url": "https://www.ilsole24ore.com/art/spotify-tiktok-e-google-mirino-fisco-italiano-l-iva-AJGdFeuC",
-      "summary": "Si allarga l’offensiva sulle Big tech mentre l’Unione europea sta rivedendo le sue posizioni fiscali",
-      "publishedAt": "2026-12-23T04:06:27.000Z",
-      "sourceId": "sole24ore-norme",
-      "sourceName": "Il Sole 24 Ore — Norme e Tributi",
-      "category": "fiscale"
-    },
-    {
-      "id": "sole24ore-norme-g7xp4l",
-      "title": "Orfani di femminicidio, il registro nazionale diventa legge",
-      "url": "https://www.ilsole24ore.com/art/orfani-femminicidio-registro-nazionale-diventa-legge-AJczcPuC",
-      "summary": "Il ddl che lo istituisce, dopo l’ok della Camera, è stato approvato all’unanimità anche dal Senato. Interverrà su censimento e tutele",
-      "publishedAt": "2026-12-23T04:04:15.000Z",
-      "sourceId": "sole24ore-norme",
-      "sourceName": "Il Sole 24 Ore — Norme e Tributi",
-      "category": "fiscale"
-    },
-    {
-      "id": "esg360-1ko0ant",
-      "title": "ESG 2026: meno compliance, più sostenibilità nel business",
-      "url": "https://www.esg360.it/esg-world/esg-2026-meno-compliance-piu-sostenibilita-nel-business",
-      "summary": "Il 2026 segna un cambio di paradigma per la sostenibilità: diminuisce il peso della compliance e cresce l’integrazione dei criteri ESG nelle strategie industriali. Sicurezza energetica, gestione del rischio climatico e intelligenza artificiale diventano leve di competitività, innovazione e resilienza The post ESG…",
-      "publishedAt": "2026-12-23T03:50:00.000Z",
-      "sourceId": "esg360",
-      "sourceName": "ESG360",
-      "category": "compliance"
     }
   ],
   "sources": [
@@ -1259,7 +1259,7 @@
       "homepage": "https://www.agi.it/economia/",
       "category": "economia",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 17
     },
     {
       "sourceId": "ai4business",
@@ -1283,7 +1283,7 @@
       "homepage": "https://www.ansa.it/sito/notizie/economia/pmi/pmi.html",
       "category": "economia",
       "status": "ok",
-      "itemCount": 65
+      "itemCount": 57
     },
     {
       "sourceId": "aodv231",
@@ -1380,7 +1380,7 @@
       "homepage": "https://www.cybersecitalia.it/",
       "category": "cyber",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 9
     },
     {
       "sourceId": "cybersecurity360",
@@ -1396,7 +1396,7 @@
       "homepage": "https://www.darkreading.com/",
       "category": "cyber",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 12
     },
     {
       "sourceId": "data-manager",
@@ -1404,7 +1404,7 @@
       "homepage": "https://www.datamanager.it/",
       "category": "bi",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 4
     },
     {
       "sourceId": "digital4-executive",
@@ -1444,7 +1444,7 @@
       "homepage": "https://www.esgnews.it/",
       "category": "compliance",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "sourceId": "esg360",
@@ -1452,7 +1452,7 @@
       "homepage": "https://www.esg360.it/",
       "category": "compliance",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 4
     },
     {
       "sourceId": "esma",
@@ -1476,7 +1476,7 @@
       "homepage": "https://www.finanzaoperativa.com/",
       "category": "economia",
       "status": "ok",
-      "itemCount": 30
+      "itemCount": 29
     },
     {
       "sourceId": "firstonline",
@@ -1556,7 +1556,7 @@
       "homepage": "https://www.ilsole24ore.com/sez/management",
       "category": "strategia",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "sourceId": "sole24ore-norme",
@@ -1581,7 +1581,7 @@
       "homepage": "https://www.industry4business.it/",
       "category": "digitale",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 10
     },
     {
       "sourceId": "invitalia",
@@ -1613,7 +1613,7 @@
       "homepage": "https://www.italiaoggi.it/",
       "category": "fiscale",
       "status": "ok",
-      "itemCount": 115
+      "itemCount": 110
     },
     {
       "sourceId": "kdnuggets",
@@ -1629,7 +1629,7 @@
       "homepage": "https://www.key4biz.it/",
       "category": "digitale",
       "status": "ok",
-      "itemCount": 35
+      "itemCount": 36
     },
     {
       "sourceId": "mckinsey",
@@ -1775,7 +1775,7 @@
       "homepage": "https://thehackernews.com/",
       "category": "cyber",
       "status": "ok",
-      "itemCount": 33
+      "itemCount": 34
     },
     {
       "sourceId": "uni",
@@ -1783,7 +1783,7 @@
       "homepage": "https://www.uni.com/",
       "category": "compliance",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 2
     },
     {
       "sourceId": "wall-street-italia",

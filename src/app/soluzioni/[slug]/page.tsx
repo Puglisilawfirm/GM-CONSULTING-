@@ -79,7 +79,7 @@ export default function SolutionLandingPage({ params }: { params: { slug: string
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
-          { "@type": "ListItem", position: 2, name: "Servizi", item: `${baseUrl}/soluzioni` },
+          { "@type": "ListItem", position: 2, name: "Soluzioni", item: `${baseUrl}/soluzioni` },
           { "@type": "ListItem", position: 3, name: landing.h1, item: url },
         ],
       },

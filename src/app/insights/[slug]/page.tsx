@@ -26,6 +26,8 @@ interface Frontmatter {
   /** Anteprima social propria: senza, la condivisione ricade su quella istituzionale. */
   ogImage?: string
   ogImageAlt?: string
+  /** Titolo più piccolo sul telefono, per titoli con parole molto lunghe. */
+  compactTitle?: boolean
 }
 
 const SITE_URL = "https://www.gmconsulting.one"
@@ -217,7 +219,7 @@ export default function InsightArticlePage({
       />
       <Hero
         variant="compact"
-        titleClassName="max-sm:text-[32px] max-sm:leading-[1.2]"
+        titleClassName={frontmatter.compactTitle ? "max-sm:text-[32px] max-sm:leading-[1.2]" : undefined}
         eyebrow="Insights"
         title={frontmatter.title}
         lead={frontmatter.lead || ""}

@@ -6,7 +6,7 @@ import { pragmaDisAutomotive } from "@/lib/pragma-product"
 const navigazione = [
   { href: "/azienda", label: "Azienda" },
   { href: "/metodo", label: "Metodo" },
-  { href: "/soluzioni", label: "Servizi" },
+  { href: "/soluzioni", label: "Soluzioni" },
   { href: "/aree-di-intervento", label: "Aree di intervento" },
   { href: "/compliance", label: "Compliance" },
   { href: "/insights", label: "Insights" },
@@ -28,15 +28,15 @@ const complianceLinks = [
 ]
 
 const soluzioniLinks = [
-  { href: "/soluzioni/presidio-cybersecurity", label: "Presidio Cybersecurity" },
+  { href: pragmaDisAutomotive.href, label: pragmaDisAutomotive.name },
+  { href: "/compliance-suite", label: "Compliance Suite" },
+  { href: "/protocollo-23", label: "Protocollo 23" },
   { href: "/soluzioni/finanziamenti-pubblici-investimenti", label: "Finanziamenti per investimenti" },
   { href: "/soluzioni/pianificazione-strategica", label: "Pianificazione strategica" },
   { href: "/soluzioni/business-intelligence-dati", label: "Business intelligence" },
   { href: "/soluzioni/cybersecurity-nis2", label: "Cybersecurity e NIS2" },
   { href: "/nis2/calcolatore", label: "Calcolatore NIS2" },
-  { href: "/compliance-suite", label: "Compliance Suite" },
-  { href: pragmaDisAutomotive.href, label: pragmaDisAutomotive.name },
-  { href: "/protocollo-23", label: "Protocollo 23" },
+  { href: "/soluzioni/presidio-cybersecurity", label: "Presidio Cybersecurity" },
 ]
 
 const legalLinks = [

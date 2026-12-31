@@ -4,12 +4,12 @@ import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: { absolute: "GM Consulting S.r.l. — Cybersecurity, efficienza e futuro" },
-  description: "Cybersecurity di app, assistenti e agenti IA, compliance, governance e automazione: servizi per l'impresa gestiti da GM Consulting, a Catania dal 2002.",
+  title: { absolute: "GM Consulting S.r.l. — Architettura di rischio d'impresa" },
+  description: "Consulenza direzionale a Catania: compliance strategica, governance, finanza-controllo e automazione dei processi. Sei aree integrate, dieci standard.",
   alternates: { canonical: "https://www.gmconsulting.one/" },
   openGraph: {
-    title: "GM Consulting — Il futuro è efficiente solo se è sicuro.",
-    description: "Cybersecurity di app, assistenti e agenti IA, sei aree di intervento integrate, dieci standard di compliance presidiati. Servizi professionali per imprese e organizzazioni complesse, in convenzione con Studio Legale Avv. Maria Puglisi.",
+    title: "GM Consulting — Architettura di rischio. Tecnicamente abilitata.",
+    description: "Sei aree di intervento integrate, dieci standard di compliance presidiati. Consulenza professionale per imprese e organizzazioni complesse, in convenzione con Studio Legale Avv. Maria Puglisi.",
     type: "website",
     locale: "it_IT",
     siteName: "GM Consulting",
@@ -103,34 +103,12 @@ const stats = [
   },
   {
     value: "4",
-    label: "PROGETTI DEDICATI",
+    label: "PRODOTTI VERTICALI",
     caption: "Pragma DIS Automotive, Compliance Suite e Protocollo 23 disponibili; Healthcare Continuity Toolkit work in progress.",
   },
 ]
 
-const pilastri = [
-  {
-    title: "Cybersecurity",
-    text: "Censiamo app, assistenti e agenti, ne limitiamo i permessi e ne controlliamo le azioni, dal momento dell’installazione.",
-  },
-  {
-    title: "Efficienza",
-    text: "La stessa mappa che rivela i permessi superflui mostra programmi duplicati, abbonamenti inutilizzati e passaggi da automatizzare.",
-  },
-  {
-    title: "Futuro",
-    text: "Chi governa i propri strumenti può adottare l’intelligenza artificiale sapendo che cosa le affida e come riprenderlo.",
-  },
-]
-
 const articles = [
-  {
-    title: "Cybersecurity: il fuoco amico dei nostri assistenti e delle nostre app",
-    date: "31 DICEMBRE 2026",
-    category: "CYBERSECURITY",
-    href: "/insights/cybersecurity-fuoco-amico-assistenti-app",
-    excerpt: "Perché antivirus e firewall non bastano più, e quale figura specialistica serve all’impresa dal momento dell’installazione.",
-  },
   {
     title: "Rapporto Clusit 2026: analisi dei dati e architettura di presidio per le PMI",
     date: "4 NOVEMBRE 2026",
@@ -144,6 +122,13 @@ const articles = [
     category: "COMPLIANCE INTEGRATA",
     href: "/insights/iso-37001-37301-dlgs-231-architettura-integrata",
     excerpt: "Architettura unica per tre sistemi sovrapposti: compliance anticorruzione, conformità normativa e responsabilità amministrativa degli enti.",
+  },
+  {
+    title: "Certificazione UNI/PdR 125:2022 e premialità PNRR",
+    date: "20 MAGGIO 2026",
+    category: "PARITÀ DI GENERE",
+    href: "/insights/uni-pdr-125-2022-premialita-pnrr",
+    excerpt: "Guida tecnica all’accesso agli sgravi contributivi e ai bandi pubblici attraverso la certificazione della parità di genere.",
   },
 ]
 
@@ -163,14 +148,14 @@ export default function HomePage() {
             url: "https://www.gmconsulting.one/",
             logo: "https://www.gmconsulting.one/logo-gmconsulting-512.png",
             image: "https://www.gmconsulting.one/logo-gmconsulting-512.png",
-            description: "Società di consulenza italiana specializzata in cybersecurity, compliance strategica, governance, finanza-controllo, legal tech, automazione di processo e healthcare/emergency management.",
+            description: "Società di consulenza italiana specializzata in compliance strategica, governance, finanza-controllo, legal tech, automazione di processo e healthcare/emergency management.",
             foundingDate: "2002-10-30",
             vatID: "IT04006730875",
             taxID: "04006730875",
             address: { "@type": "PostalAddress", streetAddress: "Via Nuovalucello 81/C", addressLocality: "Catania", addressRegion: "CT", postalCode: "95126", addressCountry: "IT" },
             email: "info@gmconsulting.one",
             areaServed: "IT",
-            knowsAbout: ["Cybersecurity", "Governo degli agenti di intelligenza artificiale", "Compliance Strategica", "Modello 231", "GDPR", "NIS2", "ISO 27001", "ISO 37001", "UNI 11871:2022", "Governance", "Business Continuity", "Healthcare Emergency Management"],
+            knowsAbout: ["Compliance Strategica", "Modello 231", "GDPR", "NIS2", "ISO 27001", "ISO 37001", "UNI 11871:2022", "Governance", "Business Continuity", "Healthcare Emergency Management"],
           }),
         }}
       />
@@ -196,20 +181,21 @@ export default function HomePage() {
           </p>
 
           <h1 className="mt-6 font-display font-bold text-display-xl max-[374px]:text-[32px] break-words text-paper-50">
-            <span className="block">Il futuro è efficiente</span>
-            <span className="block italic text-gold-400">solo se è sicuro.</span>
+            <span className="block">Architettura di rischio.</span>
+            <span className="block italic text-gold-400">Tecnicamente abilitata.</span>
+            <span className="block italic text-gold-400">Continuamente verificabile.</span>
           </h1>
 
           <p className="mt-8 max-w-2xl text-body-lg text-paper-200">
-            App, assistenti e agenti di intelligenza artificiale lavorano già dentro le imprese. Li installiamo, li configuriamo e li teniamo sotto controllo, perché la cybersecurity diventi efficienza e l&apos;efficienza apra al futuro. Servizi, non software.
+            Sei aree di intervento integrate, dieci standard di compliance presidiati, prodotti verticali in continua evoluzione. Una società di consulenza che progetta architetture di rischio per imprese e organizzazioni complesse.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
             <a
-              href="/soluzioni/presidio-cybersecurity"
+              href="/aree-di-intervento"
               className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-6 py-3 rounded-md transition-colors"
             >
-              Scopri il Presidio Cybersecurity
+              Esplora le aree di intervento
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
@@ -220,10 +206,10 @@ export default function HomePage() {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
-              href="/soluzioni"
+              href="/compliance-suite"
               className="inline-flex items-center gap-2 border border-gold-500/60 text-gold-300 hover:bg-gold-500/10 font-semibold px-6 py-3 rounded-md transition-colors"
             >
-              Tutti i servizi
+              Compliance Suite
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
@@ -239,65 +225,66 @@ export default function HomePage() {
         </span>
       </section>
 
-      {/* 6.1-ter — Cybersecurity, efficienza, futuro */}
-      <section className="bg-navy-950 py-20 md:py-28 text-paper-100" aria-labelledby="presidio-home">
-        <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14">
-          <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-400">
-            PRESIDIO CYBERSECURITY &middot; PER OGNI IMPRESA
-          </p>
-          <h2 id="presidio-home" className="mt-4 max-w-3xl font-display font-bold text-display-md text-paper-50">
-            Un servizio che resta sotto il nostro controllo.
-          </h2>
-          <p className="mt-6 max-w-3xl text-body-lg text-paper-200">
-            L&apos;impresa non riceve un programma da imparare, ma un risultato: sapere quali strumenti operano al suo interno, con quali permessi e con quali limiti. Lo chiamiamo Service as a Software.
-          </p>
-          <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-8">
-            {pilastri.map((pilastro) => (
-              <div key={pilastro.title} className="border-t-2 border-gold-500 pt-6">
-                <h3 className="font-display font-semibold text-h3 text-gold-300">{pilastro.title}</h3>
-                <p className="mt-3 text-body text-paper-200">{pilastro.text}</p>
-              </div>
-            ))}
+      {/* 6.1-ter — Nuovo servizio: Presidio Cybersecurity */}
+      <section className="bg-navy-900 text-paper-100 border-t border-gold-500/30" aria-labelledby="presidio-home">
+        <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14 py-14 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-8">
+            <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-400">
+              NUOVO SERVIZIO &middot; PRESIDIO CYBERSECURITY
+            </p>
+            <h2 id="presidio-home" className="mt-4 font-display font-bold text-display-md text-paper-50">
+              Il futuro è efficiente <span className="italic text-gold-400">solo se è sicuro.</span>
+            </h2>
+            <p className="mt-4 max-w-2xl text-body-lg text-paper-200">
+              App, assistenti e agenti di intelligenza artificiale lavorano già dentro le imprese, con le nostre credenziali e in nostro nome. Li censiamo, li configuriamo dal momento dell&apos;installazione e ne verifichiamo il comportamento nel tempo. Un servizio, non un altro software.
+            </p>
           </div>
-          <div className="mt-12">
+          <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4">
             <a
               href="/soluzioni/presidio-cybersecurity"
-              className="inline-flex items-center gap-2 text-gold-400 font-semibold hover:text-gold-300 transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-6 py-3 rounded-md transition-colors"
             >
-              Come funziona il Presidio
+              Scopri il servizio
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href="/insights/cybersecurity-fuoco-amico-assistenti-app"
+              className="inline-flex items-center justify-center gap-2 border border-paper-200 text-paper-100 hover:bg-paper-50/10 font-semibold px-6 py-3 rounded-md transition-colors"
+            >
+              Leggi: il fuoco amico
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
         </div>
       </section>
 
-      {/* 6.1-bis — In evidenza: Fuoco amico */}
-      <section className="bg-paper-100 border-y border-gold-500/30" aria-labelledby="insight-evidenza">
+      {/* 6.1-bis — In evidenza: Rapporto Clusit 2026 */}
+      <section className="bg-paper-100 border-y border-gold-500/30" aria-labelledby="clusit-evidenza">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-14 py-12 md:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-8">
             <p className="font-mono text-mono-label uppercase tracking-[0.22em] text-gold-800">
-              IN EVIDENZA &middot; CYBERSECURITY
+              IN EVIDENZA &middot; RAPPORTO CLUSIT 2026
             </p>
-            <h2 id="insight-evidenza" className="mt-4 font-display font-bold text-display-md text-navy-950">
-              Il fuoco amico dei nostri assistenti e delle nostre app
+            <h2 id="clusit-evidenza" className="mt-4 font-display font-bold text-display-md text-navy-950">
+              Rapporto Clusit 2026: analisi dei dati e architettura di presidio per le PMI
             </h2>
             <p className="mt-4 max-w-2xl text-body-lg text-ink-scale-700">
-              Abbiamo difeso l&apos;impresa da chi voleva entrare; oggi una parte del rischio lavora già con noi, con le nostre credenziali e in nostro nome. Perché antivirus e firewall non bastano più, che cosa insegnano due casi del 2026 e quale figura specialistica serve, a partire dal momento dell&apos;installazione.
+              507 incidenti gravi in Italia nel 2025 e 245 nel primo semestre 2026, con il manifatturiero al primo posto fra le vittime e il cybercrime all&apos;82%. La valutazione indipendente di GM Consulting sui limiti dell&apos;approccio centrato sulla rilevazione e l&apos;architettura di presidio a sei strati — identità, superficie esposta, OT, rilevazione, ripristino, catena di fornitura — con un indicatore di esito per ciascuno.
             </p>
           </div>
           <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4">
             <a
-              href="/insights/cybersecurity-fuoco-amico-assistenti-app"
+              href="/insights/rapporto-clusit-2026-pmi-presidio-cybersecurity"
               className="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-paper-50 font-semibold px-6 py-3 rounded-md transition-colors"
             >
-              Leggi l&apos;articolo
+              Leggi l&apos;analisi
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
-              href="/assessment"
+              href="/nis2/calcolatore"
               className="inline-flex items-center justify-center gap-2 border border-navy-900 text-navy-900 hover:bg-navy-900/5 font-semibold px-6 py-3 rounded-md transition-colors"
             >
-              Richiedi un colloquio
+              Verifica se rientri nella NIS2
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>

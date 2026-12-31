@@ -18,17 +18,6 @@ interface Prodotto {
 
 const PRODOTTI: Prodotto[] = [
   {
-    slug: "presidio-cybersecurity",
-    nome: "Presidio Cybersecurity",
-    claim: "Il futuro è efficiente solo se è sicuro",
-    subclaim: null,
-    tagline: "App, assistenti e agenti IA governati dall'installazione in avanti",
-    eyebrow: null,
-    statoLabel: "Servizio",
-    statoTone: "attivo",
-    href: "/soluzioni/presidio-cybersecurity",
-  },
-  {
     slug: "pragma-dis-automotive",
     nome: pragmaDisAutomotive.name,
     claim: null,
@@ -71,6 +60,17 @@ const PRODOTTI: Prodotto[] = [
     statoLabel: "Disponibile",
     statoTone: "attivo",
     href: "/protocollo-23",
+  },
+  {
+    slug: "presidio-cybersecurity",
+    nome: "Presidio Cybersecurity",
+    claim: null,
+    subclaim: null,
+    tagline: "Agenti IA e applicazioni sotto controllo, dall'installazione in avanti",
+    eyebrow: null,
+    statoLabel: "Servizio",
+    statoTone: "attivo",
+    href: "/soluzioni/presidio-cybersecurity",
   },
   {
     slug: "healthcare-continuity",
@@ -138,8 +138,8 @@ function LayersIcon() {
 }
 
 const glyphs: Record<string, () => React.JSX.Element> = {
-  "presidio-cybersecurity": PresidioIcon,
   "pragma-dis-automotive": RadarIcon,
+  "presidio-cybersecurity": PresidioIcon,
   "nis2-perimetro": RadarIcon,
   "compliance-suite": LayersIcon,
   "protocollo-23": ShieldIcon,
@@ -203,7 +203,7 @@ export function BannerProdottiAnimato() {
 
   return (
     <section
-      aria-label="Servizi e progetti di GM Consulting"
+      aria-label="Prodotti verticali di GM Consulting"
       tabIndex={0}
       className="product-banner relative min-h-32 py-3 md:min-h-0 md:h-28 md:py-0 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 border-y border-gold-700/40 overflow-x-auto md:overflow-hidden focus-within:overflow-x-auto group"
     >

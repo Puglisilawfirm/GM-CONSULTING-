@@ -17,10 +17,10 @@ export interface InsightEntry {
 export const insights: InsightEntry[] = [
   {
     slug: "cybersecurity-fuoco-amico-assistenti-app",
-    title: "Cybersecurity: il fuoco amico dei nostri assistenti e delle nostre app",
+    title: "Fuoco amico: il rischio cybersecurity dei nostri assistenti e delle nostre app",
     subtitle:
       "Perché antivirus e firewall non bastano più, e quale figura specialistica serve all'impresa dal momento dell'installazione",
-    readingTime: "8 min",
+    readingTime: "5 min",
     date: "31 dicembre 2026",
     datePublished: "2026-12-31",
   },

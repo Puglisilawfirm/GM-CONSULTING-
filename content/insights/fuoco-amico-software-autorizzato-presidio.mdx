@@ -1,0 +1,169 @@
+---
+title: "Fuoco amico: quando il rischio per la sicurezza viene dal software che abbiamo autorizzato"
+metaTitle: "Fuoco amico: il rischio del software autorizzato"
+description: "Il rischio cyber non viene solo dagli intrusi, ma anche da applicazioni, aggiornamenti e account autorizzati: anatomia tecnica di un caso e sette controlli."
+lead: "La sicurezza informatica è costruita per fermare chi entra senza permesso. Una parte crescente del rischio proviene invece da ciò che l'impresa ha fatto entrare: applicazioni firmate, canali di aggiornamento, fornitori con accesso remoto, account personali usati per lavoro. Un caso del dicembre 2026 consente di esaminarne il meccanismo, di spiegare perché i controlli ordinari non lo intercettano e di definire un'architettura di presidio in sette controlli, ciascuno con la propria evidenza."
+datePublished: "2026-12-31"
+readingTime: "16 min"
+slug: "fuoco-amico-software-autorizzato-presidio"
+ogImage: "https://www.gmconsulting.one/images/insights/fuoco-amico-software-autorizzato-presidio-og.jpg"
+ogImageAlt: "Fuoco amico: quando il rischio per la sicurezza viene dal software che abbiamo autorizzato — GM Consulting"
+---
+
+Nel linguaggio militare il fuoco amico è il danno che un reparto subisce dalle proprie forze, senza che vi sia un'intenzione ostile. La nozione descrive con precisione una classe di rischio che i modelli di sicurezza informatica tendono a sottovalutare, perché ne condivide i tre caratteri: l'origine è legittima, l'intenzione ostile può mancare del tutto, e le difese non reagiscono, essendo orientate verso l'esterno.
+
+Il rischio, in altri termini, non viene soltanto dagli intrusi, ma anche dai nostri: dal software che abbiamo installato, dal fornitore al quale abbiamo concesso un accesso, dal collaboratore che lavora con un account personale. Il contributo ne propone dapprima una classificazione, esamina quindi un caso recente nel suo funzionamento tecnico, spiega perché i controlli più diffusi non lo rilevano e definisce infine l'architettura di presidio, con una procedura di risposta e una griglia di verifica.
+
+## I. Perimetro del fuoco amico: quattro vettori
+
+I vettori si distinguono per il titolo in base al quale il soggetto si trova già all'interno del perimetro, e ciascuno richiede un controllo diverso.
+
+- **Software autorizzato.** L'applicazione è firmata, installata volontariamente e utilizzata ogni giorno, ma esegue funzioni non dichiarate, o più ampie di quelle necessarie al servizio. È l'ipotesi del caso esaminato più avanti.
+- **Canale di aggiornamento.** Il programma approvato in fase di selezione non è quello in esecuzione sei mesi dopo. Il canale può inoltre essere compromesso a monte: nell'attacco alla software supply chain, secondo la definizione di CISA e NIST, l'aggressore altera il prodotto presso il produttore, prima che questi lo distribuisca ai clienti.
+- **Fornitore con accesso.** Manutentori, integratori e managed service provider operano con credenziali valide e spesso privilegiate, sicché la loro compromissione, o un loro errore, si manifesta come attività ordinaria.
+- **Identità interne.** Rientrano in questo vettore il dipendente che utilizza un account personale su un dispositivo aziendale, le credenziali di servizio prive di un responsabile e gli agenti di intelligenza artificiale che agiscono con i permessi di chi li ha avviati.
+
+![Tavola 1 — I quattro vettori del fuoco amico: titolo di accesso, manifestazione tipica e controllo prevalente](/images/insights/fuoco-amico/01-quattro-vettori.png)
+
+## II. Un caso di studio: il controllo dei dispositivi in Claude Desktop
+
+Alla fine di dicembre 2026 gli sviluppatori indipendenti del progetto LiteLoaderCC hanno documentato la presenza, in Claude Desktop, applicazione di intelligenza artificiale della società statunitense Anthropic, di un modulo denominato «umber-finch». Il fornitore ha confermato che si trattava di un test antifrode, eseguito dal 15 al 27 dicembre su meno del dieci per cento degli account individuali che utilizzano l'applicazione e diretto a individuare account creati in serie e rivenduti. Lo stesso fornitore ha escluso la lettura di conversazioni, documenti e testi digitati, precisando che gli identificativi del dispositivo erano sottoposti a hash prima dell'invio, con la sola eccezione di una chiave pubblica creata dall'applicazione. Ha inoltre riconosciuto che il codice era più ampio di quanto il test richiedesse e che avrebbe potuto consentire l'accesso a dati non raccolti; ha dichiarato di avere disattivato il test, di averlo rimosso dalle nuove versioni per computer e di avere avviato la cancellazione dei dati, salvi gli obblighi di conservazione, riferendo che un test analogo, anch'esso disattivato, era stato eseguito nelle app per iOS e Android. I profili giuridici della vicenda, sulla quale il 30 dicembre è stata promossa un'azione giudiziaria negli Stati Uniti, restano estranei a questo contributo.
+
+L'interesse del caso, per chi progetta un presidio, sta nell'architettura del componente, che i ricercatori descrivono come segue.
+
+1. **Distribuzione.** Il modulo era incluso nel pacchetto dell'applicazione come file binario cifrato, `resources/umber-finch.bin`, di 191.337 byte nella versione 19.39161.4 e di 255.597 nella 20.3155.1, e giungeva sui dispositivi con gli ordinari aggiornamenti.
+2. **Protezione del contenuto.** Il file era cifrato con AES-256-GCM, un algoritmo di cifratura autenticata, e si componeva di più blocchi alternativi; in quello che i ricercatori sono riusciti a decifrare si trovavano un descrittore e un programma WebAssembly di circa 62 KB. La chiave non era contenuta nel pacchetto.
+3. **Attivazione condizionata.** Dopo l'accesso dell'utente l'applicazione interrogava un endpoint del fornitore, `device_check_token`; nella sessione intercettata la risposta conteneva la chiave e l'elenco dei controlli da eseguire. I criteri con i quali il server la assegnava non sono noti.
+4. **Esecuzione.** Il programma girava in una macchina virtuale WebAssembly ristretta, all'interno di un processo dell'applicazione, e raggiungeva il sistema operativo attraverso un modulo nativo già presente nel prodotto.
+5. **Raccolta.** In una prova offline su Windows, condotta al di fuori dell'applicazione, i ricercatori hanno contato 153 interrogazioni, riferite fra l'altro a identificativi hardware, TPM, Secure Boot, cifratura del disco, stato dell'antivirus, proxy, porte in ascolto, presenza di debugger e di macchine virtuali. In un'attivazione reale, intercettata il 25 dicembre, i controlli richiesti erano 26.
+6. **Trasmissione.** Il rapporto comprendeva una ventina di campi leggibili e un blocco cifrato di 8.291 byte, inviato allo stesso fornitore con cui l'applicazione comunica ordinariamente.
+
+La ricostruzione proviene dai ricercatori, che ne dichiarano i limiti: la prova offline non riproduce un invio reale, la corrispondenza fra interrogazioni e campi non è completa, il ramo macOS non è stato verificato sul traffico e il trattamento lato server non è osservabile. Nessuna delle fonti consultate documenta una finalità ostile. È proprio questa la ragione per cui il caso è istruttivo, dal momento che lo stesso schema, nelle mani di chi avesse compromesso il fornitore, avrebbe potuto sottrarsi agli stessi controlli automatici.
+
+Letto con la tassonomia MITRE ATT&CK, che classifica i comportamenti e non le intenzioni, il componente presenta elementi assimilabili a System Information Discovery (T1082), Security Software Discovery (T1518.001), System Checks per il riconoscimento di ambienti virtuali (T1497.001), Obfuscated Files or Information (T1027) ed Execution Guardrails (T1480). La coincidenza non equivale a una qualificazione del prodotto come malware; indica che il comportamento sarebbe stato descrivibile, e quindi ricercabile, da un gruppo di sicurezza che avesse incluso i programmi autorizzati nel proprio perimetro di osservazione.
+
+## III. Perché i controlli ordinari non lo intercettano
+
+Ciascun livello di difesa si fonda su un'ipotesi di fiducia che, in questo scenario, risulta soddisfatta.
+
+- **Antivirus e reputazione.** L'analisi statica incontra un file cifrato, privo di chiave, all'interno di un pacchetto proveniente da un produttore riconosciuto; non vi sono firme note né una reputazione negativa.
+- **Application control.** Una regola fondata sul publisher autorizza il prodotto e, se non è delimitata, ogni sua versione futura. La documentazione Microsoft precisa inoltre che il meccanismo del managed installer non supporta le applicazioni che si aggiornano da sé: chi se ne serve deve distribuire anche gli aggiornamenti attraverso lo stesso canale, oppure autorizzare l'applicazione con regole esplicite. Il controllo riguarda poi eseguibili, librerie e script, non un file di dati che l'applicazione decifra ed esegue nella propria macchina virtuale: delimitare la versione governa l'ingresso del pacchetto, non ciò che esso attiva in seguito.
+- **EDR.** Le interrogazioni partono da un processo legittimo e passano per chiamate native, senza avviare PowerShell, `reg` o `wmic`, cioè gli strumenti sui quali si concentra una parte rilevante delle regole di rilevazione. La telemetria può averne conservato traccia, ma senza una regola dedicata può non generare alcun allarme.
+- **Firewall, proxy e DLP.** La destinazione è quella abituale, sicché il filtro per dominio non distingue il traffico di servizio da quello del modulo. L'ispezione TLS, ove tecnicamente applicabile, avrebbe reso visibili l'endpoint, l'elenco dei controlli richiesti, la chiave e i campi in chiaro del rapporto, ma non il blocco cifrato a livello applicativo; occorreva però che qualcuno esaminasse quel traffico. Un sistema di data loss prevention, di regola, non riconosce come riservato un insieme di metadati tecnici.
+
+Non risultano, nelle fonti consultate, segnalazioni automatiche che abbiano preceduto l'analisi manuale del pacchetto. L'assenza di segnalazioni pubbliche non esclude che singoli sistemi abbiano generato un allarme, né dimostra un difetto dell'antivirus, poiché la domanda alla quale risponde riguarda la natura ostile di un file, mentre qui occorreva stabilire se un programma fidato stesse eccedendo la propria funzione.
+
+## IV. Architettura di presidio: sette controlli
+
+Il principio che ordina i controlli è l'estensione dello zero trust dal piano dell'identità a quello del software: l'autorizzazione all'installazione non esaurisce la verifica, ma ne costituisce il punto di partenza. Ogni controllo è associato a un'evidenza, che ne consente la dimostrazione in sede di audit.
+
+![Tavola 2 — Architettura di presidio: sette controlli, funzione ed evidenza di ciascuno](/images/insights/fuoco-amico/02-sette-controlli.png)
+
+### 1. Inventario per capacità, non per nome
+
+All'elenco dei programmi installati, compresi quelli sui dispositivi mobili, va affiancata la registrazione di ciò che ciascuna applicazione è in grado di fare: leggere i file locali, eseguire codice, aggiornarsi da sé, ricevere configurazioni o funzioni dal fornitore, trasmettere telemetria. Le applicazioni che cumulano esecuzione locale, aggiornamento autonomo e attivazione remota, fra le quali rientrano quasi tutti gli assistenti di intelligenza artificiale per desktop, i client di accesso remoto e gli stessi agenti di sicurezza, vanno collocate nella classe di criticità più elevata. *Evidenza: inventario del software con classe di criticità, responsabile e data dell'ultimo riesame.*
+
+### 2. Controllo di esecuzione legato alla versione
+
+Per le applicazioni della classe più elevata l'autorizzazione va riferita a publisher, prodotto e versione. In App Control for Business le regole FilePublisher fissano una versione minima e ammettono tutte le successive; per delimitarle occorre indicare nella policy anche il valore `MaximumFileVersion`, oppure ricorrere a regole hash, che vanno però aggiornate a ogni versione. L'introduzione avviene in audit mode, osservando gli eventi 3076 e, per i pacchetti MSIX, 8039, che indicano ciò che sarebbe stato bloccato; nella fase di enforcement i blocchi effettivi sono registrati con gli eventi 3077 e 8040. AppLocker dispone di regole e registri propri. *Evidenza: policy versionata e registro delle eccezioni.*
+
+### 3. Aggiornamenti per anelli e confronto fra versioni
+
+L'aggiornamento autonomo si disattiva sulle applicazioni critiche e la distribuzione passa al sistema di gestione dei dispositivi, per anelli successivi: laboratorio, gruppo pilota, produzione. Nel primo anello si esegue il confronto fra il pacchetto nuovo e quello precedente, che comprende i file aggiunti, gli hash, i moduli nativi modificati, i nuovi endpoint e i file binari a entropia elevata non menzionati nelle release notes. Un file cifrato di duecento kilobyte comparso fra due versioni è precisamente ciò che questo controllo può far emergere.
+
+Il controllo ha un costo che va governato, perché ritardare un aggiornamento prolunga l'esposizione alle vulnerabilità che esso corregge. Occorre dunque una corsia accelerata per le patch di sicurezza, con tempi massimi definiti e una priorità legata allo sfruttamento attivo, secondo il catalogo KEV di CISA. *Evidenza: verbale del confronto e tempo di attraversamento degli anelli.*
+
+### 4. Identità aziendali e configurazione gestita
+
+Nel caso esaminato la variabile decisiva è stata il tipo di account: il fornitore dichiara che il test non ha mai interessato i piani Team ed Enterprise, mentre può avere raggiunto i computer di lavoro sui quali fosse in uso un piano personale. L'accesso va pertanto limitato agli account dell'organizzazione. Per Claude Desktop su Windows la documentazione del produttore prevede, per gli amministratori dei piani Team ed Enterprise, chiavi di policy come le seguenti.
+
+```powershell
+# Da distribuire con MDM o Group Policy, dopo il pilota
+$k = "HKLM:\SOFTWARE\Policies\Claude"
+if (-not (Test-Path $k)) { New-Item -Path $k | Out-Null }
+
+# Accesso consentito alla sola organizzazione aziendale
+Set-ItemProperty -Path $k -Name "forceLoginOrgUUID" `
+  -Value "UUID-ORGANIZZAZIONE" -Type String
+
+# Solo se gli aggiornamenti sono distribuiti centralmente:
+# Set-ItemProperty -Path $k -Name "disableAutoUpdates" `
+#   -Value 1 -Type DWord
+```
+
+La seconda chiave va adottata soltanto se l'impresa è in grado di distribuire tempestivamente gli aggiornamenti; in caso contrario l'esposizione a vulnerabilità note supererebbe il beneficio atteso. Va inoltre considerato che, secondo la stessa documentazione, una policy impostata a livello di macchina fa ignorare quelle a livello di utente e porta il dispositivo sul canale di rilascio Stable, e che la restrizione riguarda l'applicazione desktop, mentre l'accesso dal browser richiede un controllo distinto. Lo stesso criterio, con gli strumenti propri di ciascun prodotto, vale per ogni piattaforma SaaS e per ogni assistente di intelligenza artificiale. *Evidenza: esportazione della policy e quota dei dispositivi conformi.*
+
+### 5. Isolamento in funzione del dato
+
+Le applicazioni ad alta capacità non dovrebbero convivere con i dati più delicati sullo stesso dispositivo e con lo stesso profilo. Le alternative, in ordine crescente di separazione, sono la versione web in un browser gestito, un profilo utente dedicato privo di privilegi amministrativi, un desktop virtuale e una postazione separata. La scelta discende dalla classificazione dei dati, non dalla preferenza dell'utente. *Evidenza: matrice fra classi di dati e ambienti ammessi.*
+
+### 6. Rilevazione comportamentale sui processi fidati
+
+Le regole di rilevazione vanno estese ai processi firmati, che molte configurazioni escludono per ridurre il rumore. La logica da tradurre nel linguaggio della propria piattaforma combina tre condizioni.
+
+```text
+SE   il processo è firmato e non appartiene agli strumenti amministrativi
+E    in 60 secondi interroga almeno 3 classi fra: TPM / Secure Boot, cifratura
+     del disco, prodotti di sicurezza, identificativi hardware, virtualizzazione
+E    entro 5 minuti trasmette dati verso l'esterno
+ALLORA apri un caso di threat hunting (non un blocco automatico),
+     con priorità maggiore se la versione è recente o se il
+     comportamento è nuovo per quel processo
+```
+
+Le soglie sono indicative e vanno tarate sulla baseline dell'impresa. La novità della versione incide sulla priorità e non sulla condizione, poiché una funzione attivata a distanza può entrare in esercizio su una versione installata da tempo. Va inoltre verificato che i sensori registrino effettivamente queste letture, poiché le chiamate native e gli accessi in sola lettura al registro di sistema possono non essere acquisiti, a seconda della piattaforma e della sua configurazione; la verifica si esegue riproducendo il comportamento in laboratorio, con un programma di prova. *Evidenza: esito del test di rilevazione e copertura delle tecniche ATT&CK pertinenti.*
+
+### 7. Clausole contrattuali e diritto di verifica
+
+Per gli aspetti che gli strumenti tecnici non consentono di osservare il presidio è contrattuale. Le clausole essenziali riguardano l'elenco completo della telemetria e delle funzioni attivabili a distanza, il preavviso per ogni nuova raccolta di dati, la completezza delle release notes, la distinta dei componenti software (SBOM), la possibilità di disattivare i test, la conservazione e la cancellazione dei dati con attestazione, il diritto di audit e l'obbligo di notifica. NIST SP 800-161 offre il quadro metodologico per la gestione del rischio di fornitura; per i soggetti NIS l'art. 24, comma 2, lettera d), del D.Lgs. 138/2024 impone di presidiare la sicurezza della catena di approvvigionamento. *Evidenza: scheda del fornitore e clausole sottoscritte.*
+
+## V. Procedura di risposta: che cosa fare quando il rischio emerge
+
+La scoperta che un'applicazione autorizzata ha ecceduto la propria funzione richiede una sequenza diversa da quella prevista per il malware, poiché l'aggiornamento e la disinstallazione, che sono il rimedio, possono anche distruggere le evidenze. Le prime quattro attività si avviano pertanto in parallelo.
+
+1. **Conservazione.** Su un campione rappresentativo di dispositivi, isolato dalla rete, si acquisiscono subito il pacchetto installato, gli hash, i log dell'applicazione e la telemetria EDR e proxy del periodo, con data, ora e autore dell'acquisizione.
+2. **Delimitazione.** Si individuano i dispositivi, le versioni e gli account interessati, distinguendo la presenza del modulo nel pacchetto, la richiesta di autorizzazione al server e la raccolta effettivamente avvenuta. Nel caso in esame lo stesso fornitore avverte che il file «Umber Finch» rinvenuto sul dispositivo non dimostra che la raccolta sia avvenuta.
+3. **Contenimento.** Sugli altri dispositivi, senza attendere la conclusione delle analisi, si installa una versione priva del modulo (secondo il fornitore, per computer, dalla 20.3155.2 nel canale Stable, dalla 20.9373.0 in Latest e dalla 19.39161.8 in Staggered), si limitano gli accessi agli account aziendali e si sospende l'applicazione sui dispositivi che trattano dati delicati, fino al completamento della verifica.
+4. **Valutazione.** Fin dalla prima conoscenza del fatto, con il DPO e il consulente legale, si esamina se ricorrano gli obblighi di notifica previsti dal Regolamento (UE) 2016/679 e dal D.Lgs. 138/2024, e si motiva per iscritto anche la conclusione negativa.
+5. **Richiesta al fornitore.** Si domandano gli account interessati, i dati raccolti, i destinatari, i tempi di conservazione e l'attestazione della cancellazione.
+6. **Riesame.** L'esito aggiorna la classe di criticità dell'applicazione, le regole di rilevazione e le clausole contrattuali.
+
+## VI. Griglia di verifica per la direzione
+
+1. Esiste un inventario che indichi, per ogni applicazione, le capacità di esecuzione, di aggiornamento autonomo e di attivazione remota?
+2. Le regole di application control delimitano la versione, oppure autorizzano ogni futuro aggiornamento del produttore?
+3. Le applicazioni critiche si aggiornano da sole, o attraverso un anello di verifica con una corsia accelerata per le patch di sicurezza?
+4. È tecnicamente possibile accedere con un account personale a uno strumento di intelligenza artificiale da un dispositivo aziendale?
+5. I processi firmati sono esclusi dalle regole di rilevazione?
+6. È stata provata, in laboratorio, la capacità dei sensori di registrare una raccolta anomala di informazioni di sistema?
+7. I dati più delicati sono trattati su dispositivi che ospitano applicazioni ad alta capacità?
+8. I contratti obbligano i fornitori a dichiarare la telemetria e le funzioni attivabili a distanza?
+9. Gli accessi dei manutentori sono nominativi, a tempo e registrati?
+10. Esiste una procedura che assicuri la conservazione delle evidenze mentre il contenimento procede?
+
+## VII. Sintesi
+
+Il fuoco amico descrive il rischio che proviene da soggetti e strumenti già autorizzati: software, aggiornamenti, fornitori e identità interne. Il caso di Claude Desktop, nel quale non è stata documentata una finalità ostile, mostra che un componente cifrato, attivato a distanza ed eseguito da un'applicazione fidata può non generare allarmi in antivirus, application control, EDR e filtri di rete, ciascuno dei quali presuppone la fiducia che dovrebbe verificare. Il presidio consiste nel rendere quella fiducia delimitata, osservabile e revocabile, attraverso l'inventario delle capacità, il controllo delle versioni, gli aggiornamenti per anelli, le identità aziendali, l'isolamento dei dati, la rilevazione sui processi firmati e le clausole contrattuali.
+
+---
+
+**Fonti.** LiteLoaderCC, *claude-risk-control-report* (GitHub, dicembre 2026); Anthropic, avviso del centro assistenza sulla rimozione del test antifrode e guida alla configurazione enterprise di Claude Desktop; Valletta Software, analisi dei pacchetti di installazione; Microsoft Learn, App Control for Business e AppLocker; MITRE ATT&CK, tecniche T1082, T1518.001, T1497.001, T1027 e T1480; CISA e NIST, *Defending Against Software Supply Chain Attacks*; NIST SP 800-161r1-upd1; CISA, Known Exploited Vulnerabilities Catalog; Regolamento (UE) 2016/679; D.Lgs. 4 settembre 2024, n. 138, art. 24. Il contributo è aggiornato al 31 dicembre 2026; la vicenda è in evoluzione. Le tavole e la logica di rilevazione sono elaborazioni di GM Consulting.
+
+GM Consulting applica questa griglia nei propri assessment. Il tema della catena di fornitura è trattato anche nell'analisi del [Rapporto Clusit 2026](/insights/rapporto-clusit-2026-pmi-presidio-cybersecurity); sono inoltre disponibili il [calcolatore NIS2](/nis2/calcolatore) e il [primo contatto](/assessment).
+
+## Documenti originali e verifica delle fonti
+
+Collegamenti controllati il 31 dicembre 2026.
+
+- [LiteLoaderCC — rapporto tecnico sul modulo](https://github.com/LiteLoaderCC/claude-risk-control-report)
+- [Anthropic — avviso sulla rimozione del test antifrode](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- [Anthropic — configurazione enterprise di Claude Desktop](https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop)
+- [Microsoft Learn — managed installer e App Control for Business](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/configure-authorized-apps-deployed-with-a-managed-installer)
+- [Microsoft Learn — tipi di regole di App Control](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/select-types-of-rules-to-create)
+- [Microsoft Learn — eventi di App Control](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/operations/event-id-explanations)
+- [Valletta Software — analisi dei pacchetti di Claude Desktop](https://vallettasoftware.com/blog/post/is-claude-desktop-safe)
+- [MITRE ATT&CK — Execution Guardrails, T1480](https://attack.mitre.org/techniques/T1480/)
+- [MITRE ATT&CK — System Information Discovery, T1082](https://attack.mitre.org/techniques/T1082/)
+- [MITRE ATT&CK — Obfuscated Files or Information, T1027](https://attack.mitre.org/techniques/T1027/)
+- [MITRE ATT&CK — System Checks, T1497.001](https://attack.mitre.org/techniques/T1497/001/)
+- [NIST SP 800-161r1-upd1 — Cybersecurity Supply Chain Risk Management](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1-upd1.pdf)

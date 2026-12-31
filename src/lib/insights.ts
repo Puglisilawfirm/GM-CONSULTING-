@@ -16,6 +16,15 @@ export interface InsightEntry {
 
 export const insights: InsightEntry[] = [
   {
+    slug: "fuoco-amico-software-autorizzato-presidio",
+    title: "Fuoco amico: quando il rischio per la sicurezza viene dal software che abbiamo autorizzato",
+    subtitle:
+      "Non soltanto gli intrusi: applicazioni, aggiornamenti, fornitori e account interni. Anatomia tecnica di un caso e architettura di presidio in sette controlli",
+    readingTime: "16 min",
+    date: "31 dicembre 2026",
+    datePublished: "2026-12-31",
+  },
+  {
     slug: "rapporto-clusit-2026-pmi-presidio-cybersecurity",
     title: "Rapporto Clusit 2026: analisi dei dati e architettura di presidio per le PMI",
     subtitle:

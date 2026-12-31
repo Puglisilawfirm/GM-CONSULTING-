@@ -16,6 +16,15 @@ export interface InsightEntry {
 
 export const insights: InsightEntry[] = [
   {
+    slug: "fuoco-amico-chiavi-dimenticate",
+    title: "Fuoco amico: le chiavi che abbiamo dimenticato in giro",
+    subtitle:
+      "Dal furto di codice subito da Google agli accessi che nessuno controlla più in azienda: dove cercarli e come chiuderli",
+    readingTime: "5 min",
+    date: "31 dicembre 2026",
+    datePublished: "2026-12-31",
+  },
+  {
     slug: "cybersecurity-fuoco-amico-assistenti-app",
     title: "Fuoco amico: il rischio cybersecurity dei nostri assistenti e delle nostre app",
     subtitle:

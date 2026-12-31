@@ -6,9 +6,10 @@ interface HeroProps {
   title: string
   lead: string
   children?: React.ReactNode
+  titleClassName?: string
 }
 
-export function Hero({ variant, eyebrow, title, lead, children }: HeroProps) {
+export function Hero({ variant, eyebrow, title, lead, children, titleClassName }: HeroProps) {
   return (
     <section
       className={cn(
@@ -23,7 +24,8 @@ export function Hero({ variant, eyebrow, title, lead, children }: HeroProps) {
         <h1
           className={cn(
             "text-ink [overflow-wrap:anywhere]",
-            variant === "full" ? "text-display" : "text-h1"
+            variant === "full" ? "text-display" : "text-h1",
+            titleClassName
           )}
         >
           {title}

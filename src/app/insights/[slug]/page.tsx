@@ -217,6 +217,7 @@ export default function InsightArticlePage({
       />
       <Hero
         variant="compact"
+        titleClassName="max-sm:text-[32px] max-sm:leading-[1.2]"
         eyebrow="Insights"
         title={frontmatter.title}
         lead={frontmatter.lead || ""}

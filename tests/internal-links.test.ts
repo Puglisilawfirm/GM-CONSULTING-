@@ -3,6 +3,8 @@ import { existsSync, readFileSync } from "node:fs"
 import path from "node:path"
 import { describe, it } from "node:test"
 
+import { solutionSlugs } from "../src/lib/landings/solutions"
+
 const linkSources = [
   "src/app/page.tsx",
   "src/components/banner-prodotti-animato.tsx",
@@ -27,6 +29,12 @@ function targetFileFor(href: string): string {
       "insights",
       `${pathname.slice(insightPrefix.length)}.mdx`,
     )
+  }
+
+  // Le pagine di servizio nascono dall'elenco delle landing: lo slug deve esistere lì.
+  const solutionPrefix = "/soluzioni/"
+  if (pathname.startsWith(solutionPrefix) && solutionSlugs.includes(pathname.slice(solutionPrefix.length))) {
+    return path.join(process.cwd(), "src", "app", "soluzioni", "[slug]", "page.tsx")
   }
 
   return path.join(

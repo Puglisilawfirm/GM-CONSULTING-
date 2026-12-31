@@ -33,6 +33,102 @@ export interface SolutionLanding {
 
 export const solutionLandings: SolutionLanding[] = [
   {
+    slug: "presidio-cybersecurity",
+    metaTitle: "Presidio Cybersecurity per app e agenti IA",
+    metaDescription:
+      "Il servizio che governa app, assistenti e agenti IA dell'impresa, dall'installazione al controllo nel tempo: cybersecurity, efficienza e futuro insieme.",
+    eyebrow: "Presidio Cybersecurity",
+    h1: "Il futuro è efficiente solo se è sicuro",
+    intro:
+      "App, assistenti e agenti di intelligenza artificiale lavorano ogni giorno con le credenziali dell'impresa. Il Presidio Cybersecurity li censisce, li configura e li tiene sotto controllo, dal momento dell'installazione in avanti. È un servizio e non un software: metodo, strumenti e controllo restano a nostro carico, all'impresa arriva il risultato.",
+    cardSummary:
+      "Governo di app, assistenti e agenti IA: censimento, installazione, configurazione, controllo nel tempo e formazione. Un servizio per ogni impresa.",
+    serviceType: "Servizio di governo della cybersecurity di applicazioni, assistenti e agenti di intelligenza artificiale",
+    targetQueries: [
+      "sicurezza agenti intelligenza artificiale azienda",
+      "configurazione sicura assistenti IA imprese",
+      "controllo app e permessi aziendali",
+      "servizio cybersecurity PMI Catania",
+    ],
+    sections: [
+      {
+        heading: "Il rischio che entra con il nostro consenso",
+        paragraphs: [
+          "La sicurezza tradizionale è costruita per fermare gli intrusi. Una parte crescente del rischio proviene però da strumenti che l'impresa ha scelto: l'app collegata alla posta, l'assistente che ascolta le riunioni, il programma di assistenza a distanza, l'agente che opera sul gestionale. Lo chiamiamo fuoco amico, perché può produrre un danno senza che alcuno abbia forzato la porta.",
+          "Ogni delega, presa da sola, è ragionevole. È la loro somma, concessa da persone diverse in momenti diversi, a creare i varchi e a far perdere il quadro di chi può leggere, modificare, pagare o cancellare.",
+        ],
+      },
+      {
+        heading: "Un servizio, non un software: Service as a Software",
+        paragraphs: [
+          "L'impresa non acquista un programma da installare e da imparare. Affida a noi un risultato: sapere in ogni momento quali strumenti operano al suo interno, con quali permessi e con quali limiti. Persone, metodo e strumenti di lavoro sono di GM Consulting, e nostro è il controllo continuo.",
+          "Lavoriamo in raccordo con chi già segue i sistemi aziendali e, per gli interventi tecnici specialistici, con i partner del progetto.",
+        ],
+      },
+      {
+        heading: "Che cosa facciamo: prima, durante e dopo l'installazione",
+        bullets: [
+          "Mappa di app, estensioni, assistenti e agenti già in uso, compresi quelli non dichiarati, con i permessi di ciascuno.",
+          "Esame preventivo di ogni nuovo strumento: dati raggiunti, luogo di conservazione, informazioni trasmesse al produttore, condizioni contrattuali.",
+          "Installazione assistita, con account aziendali, permessi minimi e credenziali separate per ciascun agente.",
+          "Regole per gli agenti: ambienti di prova distinti da quelli reali e conferma di una persona prima di cancellare, pagare o inviare.",
+          "Controllo degli aggiornamenti, registrazione delle azioni degli agenti e revoca degli accessi non più necessari.",
+          "Procedura provata per sospendere uno strumento, conservare le evidenze e ripristinare i dati.",
+          "Formazione delle persone, perché riconoscano una richiesta di permesso eccessiva prima di accettarla.",
+        ],
+      },
+      {
+        heading: "Cybersecurity, efficienza e futuro nello stesso progetto",
+        paragraphs: [
+          "La cybersecurity è il punto di partenza, perché senza controllo nessun vantaggio è stabile. L'efficienza ne è la conseguenza: la stessa mappa che rivela i permessi superflui mostra anche i programmi duplicati, gli abbonamenti inutilizzati e i passaggi che si possono automatizzare.",
+          "Il futuro è la ragione per farlo adesso. Un'impresa che sa governare i propri strumenti può adottare l'intelligenza artificiale con maggiore rapidità, perché sa che cosa le affida e come riprenderlo.",
+        ],
+      },
+      {
+        heading: "Come si comincia",
+        bullets: [
+          "Colloquio iniziale sugli strumenti già in uso e sui dati che contano di più.",
+          "Mappa e priorità: che cosa mantenere, che cosa limitare, che cosa sostituire.",
+          "Messa in sicurezza degli strumenti prioritari, senza interrompere il lavoro ove le condizioni tecniche lo consentano.",
+          "Presidio nel tempo, con un resoconto periodico in linguaggio comprensibile a chi dirige l'impresa.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Abbiamo già antivirus e firewall: perché non bastano?",
+        answer:
+          "Restano necessari e non vanno sostituiti. Cercano però programmi ostili e traffico anomalo, mentre un'app autorizzata usa permessi che le sono stati concessi. Il Presidio risponde a una domanda diversa: se quei permessi siano ancora giustificati e che cosa accadrebbe se venissero usati male.",
+      },
+      {
+        question: "Il servizio sostituisce il nostro tecnico informatico?",
+        answer:
+          "No. Lavora accanto a chi gestisce i sistemi e aggiunge una competenza che di rado è compresa nell'assistenza ordinaria: valutare che cosa un'app o un agente possano fare, con quali dati e con quali limiti.",
+      },
+      {
+        question: "Dobbiamo rinunciare agli assistenti di intelligenza artificiale?",
+        answer:
+          "No. L'obiettivo è continuare a usarli con regole chiare: account aziendali, permessi minimi, conferma umana per le azioni irreversibili e possibilità di sospenderli in qualunque momento.",
+      },
+      {
+        question: "È adatto anche a una piccola impresa?",
+        answer:
+          "Sì. L'ampiezza dell'intervento dipende dal numero di strumenti e dal tipo di dati, e si definisce dopo la mappa iniziale. Le imprese più piccole sono spesso quelle che hanno delegato molto senza disporre di una funzione interna dedicata.",
+      },
+      {
+        question: "Nessun rischio, dunque?",
+        answer:
+          "Nessun servizio serio può prometterlo. Il Presidio riduce i permessi superflui, rende visibili le azioni degli strumenti e accorcia i tempi di reazione; una quota di rischio residuo rimane e viene dichiarata.",
+      },
+    ],
+    related: [
+      { href: "/insights", label: "Il fuoco amico: gli approfondimenti" },
+      { href: "/soluzioni/cybersecurity-nis2", label: "Cybersecurity e adempimenti NIS2" },
+      { href: "/nis2/calcolatore", label: "Calcolatore del perimetro NIS2" },
+      { href: "/compliance#iso-27001", label: "ISO/IEC 27001" },
+    ],
+  },
+  {
     slug: "finanziamenti-pubblici-investimenti",
     metaTitle: "Finanziamenti pubblici per investimenti",
     metaDescription:

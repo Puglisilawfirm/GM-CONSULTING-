@@ -8,7 +8,7 @@ import { ArrowRight, Menu, X } from "lucide-react"
 const NAV_ITEMS = [
   { href: "/azienda", label: "Azienda" },
   { href: "/metodo", label: "Metodo" },
-  { href: "/soluzioni", label: "Soluzioni" },
+  { href: "/soluzioni", label: "Servizi" },
   { href: "/aree-di-intervento", label: "Aree di intervento" },
   { href: "/compliance", label: "Compliance" },
   { href: "/insights", label: "Insights" },

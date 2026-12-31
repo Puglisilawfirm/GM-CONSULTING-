@@ -9,8 +9,9 @@ const footerSource = readFileSync(path.join(process.cwd(), "src/components/site-
 const headerSource = readFileSync(path.join(process.cwd(), "src/components/site-header.tsx"), "utf8")
 
 describe("pagine verticali /soluzioni", () => {
-  it("copre le quattro linee di intervento richieste", () => {
+  it("copre le linee di intervento richieste, con il Presidio Cybersecurity in testa", () => {
     assert.deepEqual(solutionSlugs, [
+      "presidio-cybersecurity",
       "finanziamenti-pubblici-investimenti",
       "pianificazione-strategica",
       "business-intelligence-dati",

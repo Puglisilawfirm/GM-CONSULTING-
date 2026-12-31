@@ -154,8 +154,8 @@ export default function AziendaPage() {
             <p className="text-body text-graphite">
               Dal 2002 progettiamo architetture di rischio per imprese e
               organizzazioni complesse: sei aree di intervento integrate,
-              {complianceReferenceCount} standard di compliance presidiati, prodotti verticali in
-              continua evoluzione. Il tutto reso con un metodo in quattro
+              {complianceReferenceCount} standard di compliance presidiati, progetti dedicati a
+              singoli settori. Il tutto reso con un metodo in quattro
               fasi che produce, a ogni passaggio, documentazione verificabile.
             </p>
           </div>
